@@ -11,28 +11,12 @@ const nextConfig: NextConfig = {
   // Set output file tracing root to silence lockfile warning
   outputFileTracingRoot: path.join(__dirname),
   images: {
+    // Only the site's own picture host. Never use a wildcard host here: the optimizer would
+    // fetch and decode files from any server a visitor names.
     remotePatterns: [
       {
-        protocol: 'http',
-        hostname: 'localhost',
-        port: '1337',
-        pathname: '/uploads/**',
-      },
-      {
         protocol: 'https',
-        hostname: 'localhost',
-        port: '1337',
-        pathname: '/uploads/**',
-      },
-      // For production Strapi instance - allow both HTTP and HTTPS
-      {
-        protocol: 'https',
-        hostname: '**',
-        pathname: '/uploads/**',
-      },
-      {
-        protocol: 'http',
-        hostname: '**',
+        hostname: 'api.autovibe.es',
         pathname: '/uploads/**',
       },
     ],

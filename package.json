@@ -11,13 +11,13 @@
     "dev:strapi": "cd autovibe-strapi && npm run develop"
   },
   "dependencies": {
-    "axios": "^1.13.2",
+    "axios": "^1.23.0",
     "framer-motion": "^11.0.0",
     "lucide-react": "^0.562.0",
-    "next": "16.0.10",
-    "react": "19.2.1",
-    "react-dom": "19.2.1",
-    "sharp": "^0.34.5",
+    "next": "^16.5.3",
+    "react": "^19.2.9",
+    "react-dom": "^19.2.9",
+    "sharp": "^0.35.6",
     "yarn": "^1.22.22"
   },
   "devDependencies": {
@@ -27,7 +27,7 @@
     "@types/react-dom": "^19",
     "baseline-browser-mapping": "^2.9.19",
     "eslint": "^9",
-    "eslint-config-next": "16.0.10",
+    "eslint-config-next": "^16.5.3",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
