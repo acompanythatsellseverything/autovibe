@@ -67,10 +67,12 @@ release() { # commit
 
   say "checking on port $CHECK_PORT"
   ok=yes
-  (cd "$new" && exec node node_modules/next/dist/bin/next start -p "$CHECK_PORT" -H 127.0.0.1) >>"$new/release.log" 2>&1 &
+  # Started like the live site: with a host name (-H) Next.js would send the home page to itself.
+  # The firewall keeps the port closed for visitors.
+  (cd "$new" && exec node node_modules/next/dist/bin/next start -p "$CHECK_PORT") >>"$new/release.log" 2>&1 &
   check_pid=$!
   { wait_for "$CHECK_PORT" && (cd "$new" && node ops/check-site.mjs "http://127.0.0.1:$CHECK_PORT"); } || ok=no
-  if grep -q '^NEXT_PUBLIC_GTM_ID=..' "$SOURCE/.env.production" && ! curl -s "http://127.0.0.1:$CHECK_PORT/" | grep -q 'GTM-'; then
+  if grep -q '^NEXT_PUBLIC_GTM_ID=..' "$SOURCE/.env.production" && [[ $(curl -s "http://127.0.0.1:$CHECK_PORT/") != *GTM-* ]]; then
     echo "- the tracking tag is missing" >&2; ok=no
   fi
   kill "$check_pid" 2>/dev/null || true

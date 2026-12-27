@@ -73,7 +73,8 @@ run() {
   pm2 stop strapi >/dev/null
   # Stopped, so the database file is complete
   tar -czf "$archive/autovibe-strapi.tar.gz" -C "$SOURCE" autovibe-strapi
-  if [ "$(tar -tzf "$archive/autovibe-strapi.tar.gz" | grep -vc '/$')" != "$(find "$SERVICE" ! -type d | wc -l | tr -d ' ')" ] || ! tar -tzf "$archive/autovibe-strapi.tar.gz" | grep -q '/\.tmp/data\.db$'; then
+  tar -tzf "$archive/autovibe-strapi.tar.gz" > "$archive/files.txt"
+  if [ "$(grep -vc '/$' "$archive/files.txt")" != "$(find "$SERVICE" ! -type d | wc -l | tr -d ' ')" ] || ! grep -q '/\.tmp/data\.db$' "$archive/files.txt"; then
     pm2 restart strapi >/dev/null
     fail "the archive is not complete. Strapi runs again"
   fi
