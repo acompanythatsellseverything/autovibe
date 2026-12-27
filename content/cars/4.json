@@ -1,0 +1,93 @@
+{
+  "id": 4,
+  "status": "published",
+  "placeholder": true,
+  "name": "Audi A1",
+  "brand": "Audi",
+  "model": "Audi A1 Sportback 30 TFSI S line",
+  "category": "hatchback",
+  "location": "Valencia",
+  "featured": true,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": true
+  },
+  "prices": {
+    "subscriptionBase": 659,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 80,
+    "purchase": 19900,
+    "financing": [
+      {
+        "months": 120,
+        "monthly": 219,
+        "total": 19900
+      }
+    ],
+    "minMonths": 1
+  },
+  "texts": {
+    "es": {
+      "summary": "Hot hatch ágil, cómodo y con estilo",
+      "description": "##Motor y rendimiento##\nMotor 1.0 TFSI de 3 cilindros turbo con 116 CV y 200 Nm de par motor. Transmisión manual de 6 velocidades o automática S tronic de 7 velocidades. Tracción delantera. Aceleración 0-100 km/h en 9,7 segundos, velocidad máxima de 203 km/h.\n\n##Multimedia y conectividad##\n• Pantalla digital de instrumentos de 10,25\"\n• MMI con pantalla táctil\n• Smartphone interface (Apple CarPlay y Android Auto)\n• Bluetooth\n• Sistema de control por voz\n• Audi connect (llamada de emergencia y servicios)\n• Reconocimiento de señales de tráfico por cámara\n\n##Confort##\n• Control de crucero con limitador de velocidad\n• Climatizador automático electrónico\n• Volante deportivo multifunción forrado en cuero con logo S line\n• Asientos deportivos delanteros\n• Elevalunas eléctricos delanteros y traseros\n• Retrovisores exteriores eléctricos, térmicos y plegables con intermitentes LED integrados\n• Sensor de lluvia y luces\n• Sistema start-stop con recuperación de energía\n• Audi drive select (modos de conducción)\n\n##Seguridad##\n• Audi pre-sense front con reconocimiento de peatones y ciclistas\n• Asistente de mantenimiento de carril\n• Sensor de aparcamiento trasero\n• Sistema de control de estabilidad (ESC) con ABS, EBD, ASR y EDL\n• Asistente de arranque en pendiente\n• Airbags frontales, laterales y de cortina\n• Control de presión de neumáticos\n• Alarma antirrobo e inmovilizador\n• Frenado de emergencia en colisión secundaria\n\n##Diseño S-Line##\n• Faros LED con luces diurnas LED y control de alcance\n• Luces traseras LED con intermitentes dinámicos\n• Parachoques S line con entradas de aire delanteras\n• Marco del radiador en aluminio mate\n• Difusor trasero en antracita mate\n• Llantas de aleación\n• Cristales traseros tintados (privacidad)\n• Umbral de puertas con inserciones de aluminio y logo S line\n• Asientos deportivos con logo S line\n• Pomo de la palanca de cambios específico 'S'\n• Pedales en acero inoxidable\n• Pack de iluminación LED interior (manijas, luz de cortesía, espejos iluminados, luz ambiental)\n• Volante deportivo de 3 radios forrado en cuero perforado con costuras contrastadas\n• Tapicería específica S line \n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del modelo se indican con finalidad meramente ejemplificativa, por lo que están sujetos a variaciones y, en consecuencia, no suponen oferta vinculante para AutoVibe. Es posible que el vehículo no esté disponible en su ciudad."
+    },
+    "en": {
+      "summary": "Agile, comfortable and stylish hot hatch",
+      "description": "##Engine and performance##\n1.0 TFSI 3-cylinder turbo engine with 116 hp and 200 Nm of torque. 6-speed manual or 7-speed S tronic automatic gearbox. Front-wheel drive. 0-100 km/h in 9.7 seconds, top speed 203 km/h.\n\n##Multimedia and connectivity##\n• 10.25\" digital instrument display\n• MMI with touchscreen\n• Smartphone interface (Apple CarPlay and Android Auto)\n• Bluetooth\n• Voice control system\n• Audi connect (emergency call and services)\n• Camera-based traffic sign recognition\n\n##Comfort##\n• Cruise control with speed limiter\n• Electronic automatic climate control\n• Leather-trimmed multifunction sports steering wheel with S line logo\n• Front sports seats\n• Front and rear electric windows\n• Electric, heated and folding exterior mirrors with integrated LED indicators\n• Rain and light sensor\n• Start-stop system with energy recovery\n• Audi drive select (driving modes)\n\n##Safety##\n• Audi pre-sense front with pedestrian and cyclist detection\n• Lane keeping assist\n• Rear parking sensor\n• Electronic stability control (ESC) with ABS, EBD, ASR and EDL\n• Hill start assist\n• Front, side and curtain airbags\n• Tyre pressure monitoring\n• Anti-theft alarm and immobiliser\n• Secondary collision emergency braking\n\n##Design S-Line##\n• LED headlights with LED daytime running lights and range control\n• LED rear lights with dynamic indicators\n• S line bumper with front air intakes\n• Radiator surround in matt aluminium\n• Rear diffuser in matt anthracite\n• Alloy wheels\n• Tinted rear windows (privacy)\n• Door sills with aluminium inserts and S line logo\n• Sports seats with S line logo\n• Specific 'S' gear knob\n• Stainless steel pedals\n• LED interior lighting pack (handles, courtesy light, illuminated mirrors, ambient light)\n• 3-spoke leather-trimmed sports steering wheel\n• Specific S line upholstery\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "Маневрений, зручний і стильний хот-хетч",
+      "description": "##Двигун і динаміка##\n3-циліндровий турбодвигун 1.0 TFSI потужністю 116 к. с. із крутним моментом 200 Нм. 6-ступенева механічна або 7-ступенева автоматична коробка передач S tronic. Передній привід. Розгін 0-100 км/год за 9,7 секунди, максимальна швидкість 203 км/год.\n\n##Мультимедіа та підключення##\n• Цифрова панель приладів 10,25\"\n• MMI із сенсорним екраном\n• Smartphone interface (Apple CarPlay та Android Auto)\n• Bluetooth\n• Система голосового керування\n• Audi connect (екстрений виклик і сервіси)\n• Розпізнавання дорожніх знаків камерою\n\n##Комфорт##\n• Круїз-контроль з обмежувачем швидкості\n• Електронний автоматичний клімат-контроль\n• Спортивне багатофункціональне кермо зі шкіряним оздобленням і логотипом S line\n• Передні спортивні сидіння\n• Передні та задні електросклопідйомники\n• Зовнішні дзеркала з електроприводом, обігрівом і складанням, із вбудованими світлодіодними покажчиками повороту\n• Датчик дощу та світла\n• Система старт-стоп із рекуперацією енергії\n• Audi drive select (режими водіння)\n\n##Безпека##\n• Audi pre-sense front із розпізнаванням пішоходів і велосипедистів\n• Асистент утримання в смузі\n• Задній парктронік\n• Система стабілізації (ESC) з ABS, EBD, ASR та EDL\n• Асистент рушання на підйомі\n• Фронтальні, бокові подушки та шторки безпеки\n• Контроль тиску в шинах\n• Протиугінна сигналізація та імобілайзер\n• Екстрене гальмування при вторинному зіткненні\n\n##Дизайн S-Line##\n• Світлодіодні фари з денними ходовими вогнями LED і регулюванням дальності\n• Світлодіодні задні ліхтарі з динамічними покажчиками повороту\n• Бампер S line з передніми повітрозабірниками\n• Рамка радіатора з матового алюмінію\n• Задній дифузор у матовому антрациті\n• Легкосплавні диски\n• Тоновані задні стекла (приватність)\n• Пороги дверей з алюмінієвими вставками та логотипом S line\n• Спортивні сидіння з логотипом S line\n• Особлива ручка важеля передач 'S'\n• Педалі з нержавної сталі\n• Пакет світлодіодного освітлення салону (ручки, підсвітка входу, дзеркала з підсвіткою, фонове освітлення)\n• 3-спицеве спортивне кермо зі шкіряним оздобленням\n• Особлива оббивка S line\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "Манёвренный, удобный и стильный хот-хэтч",
+      "description": "##Двигатель и динамика##\n3-цилиндровый турбодвигатель 1.0 TFSI мощностью 116 л. с. с крутящим моментом 200 Нм. 6-ступенчатая механическая или 7-ступенчатая автоматическая коробка передач S tronic. Передний привод. Разгон 0-100 км/ч за 9,7 секунды, максимальная скорость 203 км/ч.\n\n##Мультимедиа и подключения##\n• Цифровая приборная панель 10,25\"\n• MMI с сенсорным экраном\n• Smartphone interface (Apple CarPlay и Android Auto)\n• Bluetooth\n• Система голосового управления\n• Audi connect (экстренный вызов и сервисы)\n• Распознавание дорожных знаков камерой\n\n##Комфорт##\n• Круиз-контроль с ограничителем скорости\n• Электронный автоматический климат-контроль\n• Спортивный многофункциональный руль с кожаной отделкой и логотипом S line\n• Передние спортивные сиденья\n• Передние и задние электростеклоподъёмники\n• Наружные зеркала с электроприводом, обогревом и складыванием, со встроенными светодиодными поворотниками\n• Датчик дождя и света\n• Система старт-стоп с рекуперацией энергии\n• Audi drive select (режимы вождения)\n\n##Безопасность##\n• Audi pre-sense front с распознаванием пешеходов и велосипедистов\n• Ассистент удержания в полосе\n• Задний парктроник\n• Система стабилизации (ESC) с ABS, EBD, ASR и EDL\n• Ассистент трогания на подъёме\n• Фронтальные, боковые подушки и шторки безопасности\n• Контроль давления в шинах\n• Противоугонная сигнализация и иммобилайзер\n• Экстренное торможение при вторичном столкновении\n\n##Дизайн S-Line##\n• Светодиодные фары с дневными ходовыми огнями LED и регулировкой дальности\n• Светодиодные задние фонари с динамическими поворотниками\n• Бампер S line с передними воздухозаборниками\n• Рамка радиатора из матового алюминия\n• Задний диффузор в матовом антраците\n• Легкосплавные диски\n• Тонированные задние стёкла (приватность)\n• Пороги дверей с алюминиевыми вставками и логотипом S line\n• Спортивные сиденья с логотипом S line\n• Особая ручка рычага передач 'S'\n• Педали из нержавеющей стали\n• Пакет светодиодной подсветки салона (ручки, подсветка входа, зеркала с подсветкой, фоновая подсветка)\n• 3-спицевый спортивный руль с кожаной отделкой\n• Особая обивка S line\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "AUDI_A1_3_5d180fdba0.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "compra": {
+        "file": "Group_155_47e6befb9e.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "empresas": {
+        "file": "Group_134_131bbb9180.png",
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "gallery": [
+      {
+        "file": "9cc1de978bcdcae0be101a2fdce5dd7f9528d3a4_cf07b85678.jpg",
+        "width": 1920,
+        "height": 1072
+      },
+      {
+        "file": "bd058d1602ccd914d81557dd77291599b9e925cb_a61d6f2988.jpg",
+        "width": 1920,
+        "height": 1434
+      },
+      {
+        "file": "dd1c822840e54a207f347fb8f84cc78172226809_c5feb423bc.jpg",
+        "width": 1920,
+        "height": 1434
+      },
+      {
+        "file": "972574e4d7fd199eb6f6dc75cc342643265f4768_969df45770.jpg",
+        "width": 1920,
+        "height": 1434
+      }
+    ]
+  },
+  "updated": "2026-04-29"
+}

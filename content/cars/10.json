@@ -1,0 +1,93 @@
+{
+  "id": 10,
+  "status": "published",
+  "placeholder": true,
+  "name": "Peugeot 2008",
+  "brand": "Peugeot",
+  "model": "Peugeot 2008 Allure Pack PureTech 2023",
+  "category": "suv",
+  "location": "Valencia",
+  "featured": false,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": true
+  },
+  "prices": {
+    "subscriptionBase": 459,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 65,
+    "purchase": 14500,
+    "financing": [
+      {
+        "months": 120,
+        "monthly": 169,
+        "total": 14500
+      }
+    ],
+    "minMonths": 1
+  },
+  "texts": {
+    "es": {
+      "summary": "SUV compacto potente y muy completo",
+      "description": "##Motor y rendimiento##\nMotor gasolina 1.2 PureTech turbo de 3 cilindros con 131 CV y 230 Nm, con sistema Stop/Start. Cambio manual de 6 velocidades y tracción delantera. Aceleración 0-100 km/h en 8,9 s, velocidad máxima de 198 km/h y consumo WLTP combinado de 5,5 l/100 km (CO₂ 125 g/km).\n\n##Multimedia y conectividad##\n• Peugeot i-Cockpit 3D digital\n• Pantalla multimedia central\n• Conectividad smartphone\n\n##Confort##\n• Climatizador monozona\n• Luces automáticas y limpiaparabrisas automático\n• Freno de estacionamiento automático\n• Retrovisores exteriores orientables y plegables eléctricamente\n• Suelo de maletero regulable en altura\n• Maletero de 434 litros, ampliable hasta 1.496 litros con una fila disponible\n\n##Seguridad##\n• Frenos de disco en ambos ejes (delanteros ventilados) y dirección asistida eléctrica\n• Advanced Grip Control y control de descenso de pendientes\n\n##Diseño Allure Pack##\n• Llantas de aleación de 17\" (215/60 R17) y barras de techo en negro brillante\n• Luces traseras LED y lunas traseras sobretintadas\n• Detalles interiores tipo “carbono”, molduras Glossy Black y volante de cuero\n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del modelo se indican con finalidad meramente ejemplificativa, por lo que están sujetos a variaciones y, en consecuencia, no suponen oferta vinculante para AutoVibe. Es posible que el vehículo no esté disponible en su ciudad."
+    },
+    "en": {
+      "summary": "Powerful and very complete compact SUV",
+      "description": "##Engine and performance##\n1.2 PureTech 3-cylinder turbo petrol engine with 131 hp and 230 Nm, with Stop/Start system. 6-speed manual gearbox and front-wheel drive. 0-100 km/h in 8.9 s, top speed 198 km/h and combined WLTP consumption of 5.5 l/100 km (CO₂ 125 g/km).\n\n##Multimedia and connectivity##\n• Peugeot i-Cockpit 3D digital\n• Central multimedia screen\n• Smartphone connectivity\n\n##Comfort##\n• Single-zone climate control\n• Automatic lights and automatic windscreen wipers\n• Automatic parking brake\n• Electrically adjustable and folding exterior mirrors\n• Height-adjustable boot floor\n• 434-litre boot, expandable to 1,496 litres with one row of seats in use\n\n##Safety##\n• Disc brakes on both axles (ventilated at the front) and electric power steering\n• Advanced Grip Control and hill descent control\n\n##Design Allure Pack##\n• 17\" alloy wheels (215/60 R17) and roof bars in gloss black\n• LED rear lights and tinted rear windows\n• “Carbon” style interior details, Glossy Black trim and leather steering wheel\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "Потужний і дуже оснащений компактний SUV",
+      "description": "##Двигун і динаміка##\n3-циліндровий бензиновий турбодвигун 1.2 PureTech потужністю 131 к. с. і 230 Нм, система Stop/Start. 6-ступенева механічна коробка передач і передній привід. Розгін 0-100 км/год за 8,9 с, максимальна швидкість 198 км/год, змішана витрата WLTP 5,5 л/100 км (CO₂ 125 г/км).\n\n##Мультимедіа та підключення##\n• Peugeot i-Cockpit 3D digital\n• Центральний мультимедійний екран\n• Підключення смартфона\n\n##Комфорт##\n• Однозонний клімат-контроль\n• Автоматичне світло та автоматичні склоочисники\n• Автоматичне стоянкове гальмо\n• Зовнішні дзеркала з електрорегулюванням та електроскладанням\n• Регульована за висотою підлога багажника\n• Багажник 434 літри, до 1496 літрів з одним рядом сидінь\n\n##Безпека##\n• Дискові гальма на обох осях (передні вентильовані) та електропідсилювач керма\n• Advanced Grip Control і контроль спуску зі схилу\n\n##Дизайн Allure Pack##\n• Легкосплавні диски 17\" (215/60 R17) та рейлінги на даху в глянцевому чорному кольорі\n• Світлодіодні задні ліхтарі та тоновані задні стекла\n• Деталі салону в стилі «карбон», накладки Glossy Black і шкіряне кермо\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "Мощный и очень оснащённый компактный SUV",
+      "description": "##Двигатель и динамика##\n3-цилиндровый бензиновый турбодвигатель 1.2 PureTech мощностью 131 л. с. и 230 Нм, система Stop/Start. 6-ступенчатая механическая коробка передач и передний привод. Разгон 0-100 км/ч за 8,9 с, максимальная скорость 198 км/ч, смешанный расход WLTP 5,5 л/100 км (CO₂ 125 г/км).\n\n##Мультимедиа и подключения##\n• Peugeot i-Cockpit 3D digital\n• Центральный мультимедийный экран\n• Подключение смартфона\n\n##Комфорт##\n• Однозонный климат-контроль\n• Автоматический свет и автоматические стеклоочистители\n• Автоматический стояночный тормоз\n• Наружные зеркала с электрорегулировкой и электроскладыванием\n• Регулируемый по высоте пол багажника\n• Багажник 434 литра, до 1496 литров с одним рядом сидений\n\n##Безопасность##\n• Дисковые тормоза на обеих осях (передние вентилируемые) и электроусилитель руля\n• Advanced Grip Control и контроль спуска со склона\n\n##Дизайн Allure Pack##\n• Легкосплавные диски 17\" (215/60 R17) и рейлинги на крыше в глянцевом чёрном цвете\n• Светодиодные задние фонари и тонированные задние стёкла\n• Детали салона в стиле «карбон», накладки Glossy Black и кожаный руль\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "Group_95_4caf8733c5.png",
+        "width": 1920,
+        "height": 1920
+      },
+      "compra": {
+        "file": "Group_148_829cb9b35e.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "empresas": {
+        "file": "Group_127_a9674faf6e.png",
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "gallery": [
+      {
+        "file": "Mask_group_712ee5601c.png",
+        "width": 1920,
+        "height": 1072
+      },
+      {
+        "file": "Mask_group_1_39a8a374ba.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "Mask_group_2_cfc267a6a7.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "Mask_group_3_6447e01be2.png",
+        "width": 1920,
+        "height": 1433
+      }
+    ]
+  },
+  "updated": "2026-04-29"
+}

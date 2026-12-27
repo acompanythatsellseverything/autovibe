@@ -1,0 +1,93 @@
+{
+  "id": 11,
+  "status": "published",
+  "placeholder": true,
+  "name": "Peugeot 208",
+  "brand": "Peugeot",
+  "model": "Peugeot 208 XAD Active BlueHDi 100 S&S",
+  "category": "hatchback",
+  "location": "Valencia",
+  "featured": false,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": true
+  },
+  "prices": {
+    "subscriptionBase": 429,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 45,
+    "purchase": 12500,
+    "financing": [
+      {
+        "months": 120,
+        "monthly": 149,
+        "total": 12500
+      }
+    ],
+    "minMonths": 1
+  },
+  "texts": {
+    "es": {
+      "summary": "Diésel compacto, eficiente y listo",
+      "description": "##Motor y rendimiento##\nMotor diésel 1.5 BlueHDi de 4 cilindros con 100 CV y 250 Nm. Cambio manual de 5 velocidades y tracción delantera. Aceleración 0-100 km/h en 10,5 s y velocidad máxima de 175 km/h.\n\n##Multimedia y conectividad##\n• Pantalla táctil central para el sistema multimedia\n• Apple CarPlay y Android Auto\n• Bluetooth\n• Conexión USB\n\n##Confort##\n• Control de crucero y limitador de velocidad\n• Volante multifunción\n• Toma de 12V delantera\n\n##Seguridad##\n• Control de estabilidad (ESP) y control de tracción\n• Frenos con ABS\n\n##Diseño / enfoque XAD##\nUn 208 con planteamiento más funcional para trabajar: compacto para moverse y aparcar fácil, y con diésel de buen par para el uso diario.\n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del modelo se indican con finalidad meramente ejemplificativa, por lo que están sujetos a variaciones y, en consecuencia, no suponen oferta vinculante para AutoVibe. Es posible que el vehículo no esté disponible en su ciudad."
+    },
+    "en": {
+      "summary": "Compact, efficient and ready diesel",
+      "description": "##Engine and performance##\n1.5 BlueHDi 4-cylinder diesel engine with 100 hp and 250 Nm. 5-speed manual gearbox and front-wheel drive. 0-100 km/h in 10.5 s and top speed 175 km/h.\n\n##Multimedia and connectivity##\n• Central touchscreen for the multimedia system\n• Apple CarPlay and Android Auto\n• Bluetooth\n• USB connection\n\n##Comfort##\n• Cruise control and speed limiter\n• Multifunction steering wheel\n• 12V socket at the front\n\n##Safety##\n• Stability control (ESP) and traction control\n• Brakes with ABS\n\n##Design / XAD approach##\nA 208 with a more functional approach for work: compact for getting around and parking easily, with a diesel that has good torque for daily use.\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "Компактний, економічний дизель, готовий до роботи",
+      "description": "##Двигун і динаміка##\n4-циліндровий дизельний двигун 1.5 BlueHDi потужністю 100 к. с. і 250 Нм. 5-ступенева механічна коробка передач і передній привід. Розгін 0-100 км/год за 10,5 с і максимальна швидкість 175 км/год.\n\n##Мультимедіа та підключення##\n• Центральний сенсорний екран мультимедійної системи\n• Apple CarPlay та Android Auto\n• Bluetooth\n• Роз’єм USB\n\n##Комфорт##\n• Круїз-контроль та обмежувач швидкості\n• Багатофункціональне кермо\n• Передня розетка 12 В\n\n##Безпека##\n• Система стабілізації (ESP) та антипробуксувальна система\n• Гальма з ABS\n\n##Дизайн / концепція XAD##\nPeugeot 208 з більш функціональним підходом для роботи: компактний, щоб легко пересуватися й паркуватися, і з дизелем із хорошою тягою на кожен день.\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "Компактный, экономичный дизель, готовый к работе",
+      "description": "##Двигатель и динамика##\n4-цилиндровый дизельный двигатель 1.5 BlueHDi мощностью 100 л. с. и 250 Нм. 5-ступенчатая механическая коробка передач и передний привод. Разгон 0-100 км/ч за 10,5 с и максимальная скорость 175 км/ч.\n\n##Мультимедиа и подключения##\n• Центральный сенсорный экран мультимедийной системы\n• Apple CarPlay и Android Auto\n• Bluetooth\n• Разъём USB\n\n##Комфорт##\n• Круиз-контроль и ограничитель скорости\n• Многофункциональный руль\n• Передняя розетка 12 В\n\n##Безопасность##\n• Система стабилизации (ESP) и антипробуксовочная система\n• Тормоза с ABS\n\n##Дизайн / концепция XAD##\nPeugeot 208 с более функциональным подходом для работы: компактный, чтобы легко передвигаться и парковаться, и с дизелем с хорошей тягой на каждый день.\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "Group_105_14f7320018.png",
+        "width": 1920,
+        "height": 1920
+      },
+      "compra": {
+        "file": "Group_156_9bf3717acb.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "empresas": {
+        "file": "Group_135_27c73a7204.png",
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "gallery": [
+      {
+        "file": "Mask_group_bd902b0e7c.png",
+        "width": 1920,
+        "height": 1072
+      },
+      {
+        "file": "Mask_group_1_3b364d5216.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "Mask_group_2_f7d7aa42d1.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "Mask_group_3_ddc04d5dfa.png",
+        "width": 1920,
+        "height": 1433
+      }
+    ]
+  },
+  "updated": "2026-04-29"
+}

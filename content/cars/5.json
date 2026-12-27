@@ -1,0 +1,93 @@
+{
+  "id": 5,
+  "status": "published",
+  "placeholder": true,
+  "name": "Fiat 500",
+  "brand": "Fiat",
+  "model": "Fiat 500 Monotrim 1.0 Hybrid 70 CV",
+  "category": "hatchback",
+  "location": "Valencia",
+  "featured": true,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": true
+  },
+  "prices": {
+    "subscriptionBase": 439,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 55,
+    "purchase": 11000,
+    "financing": [
+      {
+        "months": 120,
+        "monthly": 119,
+        "total": 11000
+      }
+    ],
+    "minMonths": 1
+  },
+  "texts": {
+    "es": {
+      "summary": "Estilo italiano con consumo económico",
+      "description": "##Motor y rendimiento##\nMotor gasolina 1.0 Hybrid (mild hybrid) de 999 cm³ y 3 cilindros con 70 CV (51 kW) y 92 Nm. Tracción delantera y cambio manual de 6 velocidades. Aceleración 0-100 km/h en 13,8 s, velocidad máxima de 167 km/h y consumo WLTP combinado de 4,8 l/100 km.\n\n##Multimedia y conectividad##\n• Equipo de audio con radio AM/FM, RDS, radio digital y pantalla táctil (según ficha de acabado).\n• Cuatro altavoces.\n• Mandos de audio en el volante.\n\n##Confort##\n• Aire acondicionado.\n• Dirección asistida eléctrica con dureza variable según velocidad.\n• Control de crucero.\n• Maletero de 185 litros (hasta 550 litros con asientos plegados).\n\n##Seguridad##\n• ABS, control de tracción y control de estabilidad.\n• Airbags frontales, laterales y de cortina.\n• ISOFIX.\n\nDiseño Monotrim\nEl Fiat 500 Monotrim mantiene el diseño icónico de 3 puertas con un enfoque muy urbano: compacto por fuera, fácil de maniobrar y con el extra de la etiqueta ECO gracias al sistema híbrido suave.\n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del modelo se indican con finalidad meramente ejemplificativa, por lo que están sujetos a variaciones y, en consecuencia, no suponen oferta vinculante para AutoVibe. Es posible que el vehículo no esté disponible en su ciudad."
+    },
+    "en": {
+      "summary": "Italian style with low consumption",
+      "description": "##Engine and performance##\n1.0 Hybrid petrol engine (mild hybrid), 999 cm³ and 3 cylinders, with 70 hp (51 kW) and 92 Nm. Front-wheel drive and 6-speed manual gearbox. 0-100 km/h in 13.8 s, top speed 167 km/h and combined WLTP consumption of 4.8 l/100 km.\n\n##Multimedia and connectivity##\n• Audio system with AM/FM radio, RDS, digital radio and touchscreen (according to the trim data sheet).\n• Four speakers.\n• Audio controls on the steering wheel.\n\n##Comfort##\n• Air conditioning.\n• Electric power steering with speed-dependent weight.\n• Cruise control.\n• 185-litre boot (up to 550 litres with the seats folded).\n\n##Safety##\n• ABS, traction control and stability control.\n• Front, side and curtain airbags.\n• ISOFIX.\n\nMonotrim design\nThe Fiat 500 Monotrim keeps the iconic 3-door design with a very urban approach: compact on the outside, easy to manoeuvre and with the extra of the ECO label thanks to the mild hybrid system.\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "Італійський стиль та економна витрата",
+      "description": "##Двигун і динаміка##\nБензиновий двигун 1.0 Hybrid (м’який гібрид), 999 см³, 3 циліндри, 70 к. с. (51 кВт) і 92 Нм. Передній привід і 6-ступенева механічна коробка передач. Розгін 0-100 км/год за 13,8 с, максимальна швидкість 167 км/год, змішана витрата WLTP 4,8 л/100 км.\n\n##Мультимедіа та підключення##\n• Аудіосистема з радіо AM/FM, RDS, цифровим радіо та сенсорним екраном (згідно з описом комплектації).\n• Чотири динаміки.\n• Керування аудіосистемою на кермі.\n\n##Комфорт##\n• Кондиціонер.\n• Електропідсилювач керма із зусиллям, що залежить від швидкості.\n• Круїз-контроль.\n• Багажник 185 літрів (до 550 літрів зі складеними сидіннями).\n\n##Безпека##\n• ABS, антипробуксувальна система та система стабілізації.\n• Фронтальні, бокові подушки та шторки безпеки.\n• ISOFIX.\n\nДизайн Monotrim\nFiat 500 Monotrim зберігає культовий 3-дверний дизайн і дуже міський характер: компактний зовні, легкий у маневрах і з додатковою перевагою — екологічним маркуванням ECO завдяки системі м’якого гібрида.\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "Итальянский стиль и экономичный расход",
+      "description": "##Двигатель и динамика##\nБензиновый двигатель 1.0 Hybrid (мягкий гибрид), 999 см³, 3 цилиндра, 70 л. с. (51 кВт) и 92 Нм. Передний привод и 6-ступенчатая механическая коробка передач. Разгон 0-100 км/ч за 13,8 с, максимальная скорость 167 км/ч, смешанный расход WLTP 4,8 л/100 км.\n\n##Мультимедиа и подключения##\n• Аудиосистема с радио AM/FM, RDS, цифровым радио и сенсорным экраном (согласно описанию комплектации).\n• Четыре динамика.\n• Управление аудиосистемой на руле.\n\n##Комфорт##\n• Кондиционер.\n• Электроусилитель руля с усилием, зависящим от скорости.\n• Круиз-контроль.\n• Багажник 185 литров (до 550 литров со сложенными сиденьями).\n\n##Безопасность##\n• ABS, антипробуксовочная система и система стабилизации.\n• Фронтальные, боковые подушки и шторки безопасности.\n• ISOFIX.\n\nДизайн Monotrim\nFiat 500 Monotrim сохраняет культовый 3-дверный дизайн и очень городской характер: компактный снаружи, лёгкий в манёврах и с дополнительным плюсом — экологической маркировкой ECO благодаря системе мягкого гибрида.\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "Group_86_a9293c9196.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "compra": {
+        "file": "Group_151_63a260d08c.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "empresas": {
+        "file": "Group_130_18f542f682.png",
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "gallery": [
+      {
+        "file": "Mask_group_3_9afb711511.png",
+        "width": 1920,
+        "height": 1072
+      },
+      {
+        "file": "Mask_group_2_4c0ff72fc8.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "Mask_group_1_46c4d72645.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "Mask_group_e3fab05b4d.png",
+        "width": 1920,
+        "height": 1433
+      }
+    ]
+  },
+  "updated": "2026-04-29"
+}

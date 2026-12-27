@@ -1,0 +1,62 @@
+car,name,page,json_ld_price,computed
+2,Range Rover Velar ,suscripcion,{939},939
+2,Range Rover Velar ,compra,{29900},29900
+2,Range Rover Velar ,empresas,{99},99
+3,BMW 330 Cabrio,suscripcion,{759},759
+3,BMW 330 Cabrio,compra,{12000},12000
+3,BMW 330 Cabrio,empresas,{74},74
+4,Audi A1,suscripcion,{659},659
+4,Audi A1,compra,{19900},19900
+4,Audi A1,empresas,{66},66
+5,Fiat 500,suscripcion,{439},439
+5,Fiat 500,compra,{11000},11000
+5,Fiat 500,empresas,{45},45
+6,Hyundai Kona,suscripcion,{449},449
+6,Hyundai Kona,compra,{19900},19900
+6,Hyundai Kona,empresas,{54},54
+7,BMW X4,suscripcion,{1200},1200
+7,BMW X4,compra,{26900},26900
+7,BMW X4,empresas,{74},74
+8,Iveco Daily,suscripcion,{889},889
+8,Iveco Daily,compra,{19900},19900
+8,Iveco Daily,empresas,{99},99
+9,Renault Captur,suscripcion,{449},449
+9,Renault Captur,compra,{19900},19900
+9,Renault Captur,empresas,{54},54
+10,Peugeot 2008,suscripcion,{459},459
+10,Peugeot 2008,compra,{14500},14500
+10,Peugeot 2008,empresas,{54},54
+11,Peugeot 208,suscripcion,{429},429
+11,Peugeot 208,compra,{12500},12500
+11,Peugeot 208,empresas,{37},37
+12,Citroën C3,suscripcion,{469},469
+12,Citroën C3,compra,{12300},12300
+12,Citroën C3,empresas,{50},50
+13,Toyota Auris,suscripcion,{409},409
+13,Toyota Auris,compra,{16500},16500
+13,Toyota Auris,empresas,{54},54
+14,Citroën C4,suscripcion,{469},469
+14,Citroën C4,compra,{14900},14900
+14,Citroën C4,empresas,{50},50
+15,Peugeot 308 GT,suscripcion,{369},369
+15,Peugeot 308 GT,compra,{14500},14500
+15,Peugeot 308 GT,empresas,{45},45
+16,Peugeot 3008 GT,suscripcion,{649},649
+16,Peugeot 3008 GT,compra,{12500},12500
+16,Peugeot 3008 GT,empresas,{54},54
+17,Citroën C5 Aircross,suscripcion,{509},509
+17,Citroën C5 Aircross,compra,{16500},16500
+17,Citroën C5 Aircross,empresas,{54},54
+18,BMW X1,suscripcion,{829},829
+18,BMW X1,compra,{39900},39900
+18,BMW X1,empresas,{74},74
+19,Volvo EX30,suscripcion,{729},729
+19,Volvo EX30,compra,{27900},27900
+19,Volvo EX30,empresas,{99},99
+20,Benelli TRK502,suscripcion,{509},509
+20,Benelli TRK502,compra,{12500},12500
+21,Hyundai i10,suscripcion,{339},339
+21,Hyundai i10,compra,{12500},12500
+21,Hyundai i10,empresas,{37},37
+22,Kia XCeed,suscripcion,{650},650
+22,Kia XCeed,empresas,{50},50

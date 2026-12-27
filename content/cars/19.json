@@ -1,0 +1,93 @@
+{
+  "id": 19,
+  "status": "published",
+  "placeholder": true,
+  "name": "Volvo EX30",
+  "brand": "Volvo",
+  "model": "Volvo EX30",
+  "category": "suv",
+  "location": "Valencia",
+  "featured": true,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": true
+  },
+  "prices": {
+    "subscriptionBase": 729,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 120,
+    "purchase": 27900,
+    "financing": [
+      {
+        "months": 96,
+        "monthly": 379,
+        "total": 27900
+      }
+    ],
+    "minMonths": 6
+  },
+  "texts": {
+    "es": {
+      "summary": "Eléctrico premium, rápido y eficiente",
+      "description": "##Motor y rendimiento##\nVersión Single Motor con 272 CV y 343 Nm. Aceleración 0-100 km/h en 5,7 s y velocidad máxima limitada a 180 km/h. Consumo WLTP combinado de 13,1 kWh/100 km.\n\n##Multimedia y conectividad##\n• Gran pantalla central con enfoque digital\n• Servicios conectados e integración con smartphone\n\n##Confort##\n• Formato SUV compacto: 4.233 mm de largo, 1.837 mm de ancho y 1.555 mm de alto\n• Conducción con recuperación de energía y modo “one pedal”\n\n##Seguridad##\n• Asistencias de prevención de colisiones y asistente de velocidad inteligente\n• Frenos de disco y ABS\n\n##Diseño##\nDiseño escandinavo minimalista y moderno, muy urbano por tamaño y muy tecnológico por planteamiento interior.\n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del modelo se indican con finalidad meramente ejemplificativa, por lo que están sujetos a variaciones y, en consecuencia, no suponen oferta vinculante para AutoVibe. Es posible que el vehículo no esté disponible en su ciudad."
+    },
+    "en": {
+      "summary": "Premium electric car, fast and efficient",
+      "description": "##Engine and performance##\nSingle Motor version with 272 hp and 343 Nm. 0-100 km/h in 5.7 s and top speed limited to 180 km/h. Combined WLTP consumption of 13.1 kWh/100 km.\n\n##Multimedia and connectivity##\n• Large central screen with a digital approach\n• Connected services and smartphone integration\n\n##Comfort##\n• Compact SUV format: 4,233 mm long, 1,837 mm wide and 1,555 mm high\n• Driving with energy recovery and “one pedal” mode\n\n##Safety##\n• Collision prevention assistants and intelligent speed assistant\n• Disc brakes and ABS\n\n##Design##\nMinimalist and modern Scandinavian design, very urban in size and very technological in its interior.\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "Преміальний електромобіль, швидкий та економічний",
+      "description": "##Двигун і динаміка##\nВерсія Single Motor потужністю 272 к. с. і 343 Нм. Розгін 0-100 км/год за 5,7 с, максимальна швидкість обмежена 180 км/год. Змішана витрата WLTP 13,1 кВт·год/100 км.\n\n##Мультимедіа та підключення##\n• Великий центральний екран із цифровим підходом\n• Онлайн-сервіси та інтеграція зі смартфоном\n\n##Комфорт##\n• Формат компактного SUV: довжина 4233 мм, ширина 1837 мм і висота 1555 мм\n• Рух із рекуперацією енергії та режим «one pedal»\n\n##Безпека##\n• Системи запобігання зіткненням та інтелектуальний асистент швидкості\n• Дискові гальма та ABS\n\n##Дизайн##\nМінімалістичний і сучасний скандинавський дизайн, дуже міський за розміром і дуже технологічний усередині.\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "Премиальный электромобиль, быстрый и экономичный",
+      "description": "##Двигатель и динамика##\nВерсия Single Motor мощностью 272 л. с. и 343 Нм. Разгон 0-100 км/ч за 5,7 с, максимальная скорость ограничена 180 км/ч. Смешанный расход WLTP 13,1 кВт·ч/100 км.\n\n##Мультимедиа и подключения##\n• Большой центральный экран с цифровым подходом\n• Онлайн-сервисы и интеграция со смартфоном\n\n##Комфорт##\n• Формат компактного SUV: длина 4233 мм, ширина 1837 мм и высота 1555 мм\n• Движение с рекуперацией энергии и режим «one pedal»\n\n##Безопасность##\n• Системы предотвращения столкновений и интеллектуальный ассистент скорости\n• Дисковые тормоза и ABS\n\n##Дизайн##\nМинималистичный и современный скандинавский дизайн, очень городской по размеру и очень технологичный внутри.\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "Group_100_7efb587115.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "compra": {
+        "file": "Group_146_1393b80769.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "empresas": {
+        "file": "Group_125_b06fc3726b.png",
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "gallery": [
+      {
+        "file": "Mask_group_b84f4031c3.png",
+        "width": 1264,
+        "height": 706
+      },
+      {
+        "file": "Mask_group_1_a658a787fe.png",
+        "width": 1136,
+        "height": 848
+      },
+      {
+        "file": "Mask_group_2_2f86a74e11.png",
+        "width": 1136,
+        "height": 848
+      },
+      {
+        "file": "Mask_group_3_71acc0f3a5.png",
+        "width": 1136,
+        "height": 848
+      }
+    ]
+  },
+  "updated": "2026-04-29"
+}

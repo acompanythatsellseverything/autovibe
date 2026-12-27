@@ -1,0 +1,93 @@
+{
+  "id": 18,
+  "status": "published",
+  "placeholder": true,
+  "name": "BMW X1",
+  "brand": "BMW",
+  "model": "BMW X1 xDrive20d",
+  "category": "suv",
+  "location": "Valencia",
+  "featured": true,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": true
+  },
+  "prices": {
+    "subscriptionBase": 829,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 90,
+    "purchase": 39900,
+    "financing": [
+      {
+        "months": 96,
+        "monthly": 540,
+        "total": 39900
+      }
+    ],
+    "minMonths": 6
+  },
+  "texts": {
+    "es": {
+      "summary": "Diésel premium 4x4",
+      "description": "##Motor y rendimiento##\nMotor diésel 2.0 con 163 CV y 400 Nm, con sistema mild-hybrid 48V. Tracción total xDrive y cambio automático de 7 velocidades. Aceleración 0-100 km/h en 8,6 s, velocidad máxima de 210 km/h y consumo WLTP combinado de 4,8 l/100 km (CO₂ 125 g/km).\n\n##Multimedia y conectividad##\n• Sistema multimedia BMW con pantalla central\n• Conectividad Bluetooth y servicios online\n• Integración con smartphone\n\n##Confort##\n• 5 plazas y 5 puertas\n• Maletero de 500 litros, ampliable hasta 1.545 litros con una fila disponible\n• Depósito de gasóleo de 45 litros\n\n##Seguridad##\n• Frenos de disco ventilados en ambos ejes\n• Dirección asistida eléctrica con asistencia en función de la velocidad\n\n##Diseño##\nSUV compacto de enfoque premium, con presencia sólida y un conjunto muy equilibrado para viajar rápido, seguro y con buena motricidad en cualquier clima.\n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del modelo se indican con finalidad meramente ejemplificativa, por lo que están sujetos a variaciones y, en consecuencia, no suponen oferta vinculante para AutoVibe. Es posible que el vehículo no esté disponible en su ciudad."
+    },
+    "en": {
+      "summary": "Premium 4x4 diesel",
+      "description": "##Engine and performance##\n2.0 diesel engine with 163 hp and 400 Nm, with 48V mild-hybrid system. xDrive all-wheel drive and 7-speed automatic gearbox. 0-100 km/h in 8.6 s, top speed 210 km/h and combined WLTP consumption of 4.8 l/100 km (CO₂ 125 g/km).\n\n##Multimedia and connectivity##\n• BMW multimedia system with central screen\n• Bluetooth connectivity and online services\n• Smartphone integration\n\n##Comfort##\n• 5 seats and 5 doors\n• 500-litre boot, expandable to 1,545 litres with one row of seats in use\n• 45-litre diesel tank\n\n##Safety##\n• Ventilated disc brakes on both axles\n• Electric power steering with speed-dependent assistance\n\n##Design##\nCompact SUV with a premium approach, a solid presence and a very balanced package for travelling fast, safely and with good traction in any weather.\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "Преміальний дизель 4x4",
+      "description": "##Двигун і динаміка##\nДизельний двигун 2.0 потужністю 163 к. с. і 400 Нм із системою м’якого гібрида 48 В. Повний привід xDrive і 7-ступенева автоматична коробка передач. Розгін 0-100 км/год за 8,6 с, максимальна швидкість 210 км/год, змішана витрата WLTP 4,8 л/100 км (CO₂ 125 г/км).\n\n##Мультимедіа та підключення##\n• Мультимедійна система BMW з центральним екраном\n• Bluetooth та онлайн-сервіси\n• Інтеграція зі смартфоном\n\n##Комфорт##\n• 5 місць і 5 дверей\n• Багажник 500 літрів, до 1545 літрів з одним рядом сидінь\n• Дизельний бак 45 літрів\n\n##Безпека##\n• Вентильовані дискові гальма на обох осях\n• Електропідсилювач керма із зусиллям, що залежить від швидкості\n\n##Дизайн##\nКомпактний SUV преміального характеру, із солідним виглядом і дуже збалансований, щоб їздити швидко, безпечно та з хорошою тягою за будь-якої погоди.\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "Премиальный дизель 4x4",
+      "description": "##Двигатель и динамика##\nДизельный двигатель 2.0 мощностью 163 л. с. и 400 Нм с системой мягкого гибрида 48 В. Полный привод xDrive и 7-ступенчатая автоматическая коробка передач. Разгон 0-100 км/ч за 8,6 с, максимальная скорость 210 км/ч, смешанный расход WLTP 4,8 л/100 км (CO₂ 125 г/км).\n\n##Мультимедиа и подключения##\n• Мультимедийная система BMW с центральным экраном\n• Bluetooth и онлайн-сервисы\n• Интеграция со смартфоном\n\n##Комфорт##\n• 5 мест и 5 дверей\n• Багажник 500 литров, до 1545 литров с одним рядом сидений\n• Дизельный бак 45 литров\n\n##Безопасность##\n• Вентилируемые дисковые тормоза на обеих осях\n• Электроусилитель руля с усилием, зависящим от скорости\n\n##Дизайн##\nКомпактный SUV премиального характера, с солидным видом и очень сбалансированный, чтобы ездить быстро, безопасно и с хорошей тягой в любую погоду.\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "Group_110_d6e7b6f1f5.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "compra": {
+        "file": "Group_159_eae6ea3c42.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "empresas": {
+        "file": "Group_138_756b3fd4e7.png",
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "gallery": [
+      {
+        "file": "Mask_group_4173692dd7.png",
+        "width": 1264,
+        "height": 706
+      },
+      {
+        "file": "Mask_group_1_bdb9a9464c.png",
+        "width": 1136,
+        "height": 848
+      },
+      {
+        "file": "Mask_group_2_411aef68ec.png",
+        "width": 1136,
+        "height": 848
+      },
+      {
+        "file": "Mask_group_3_f5a73ef864.png",
+        "width": 1136,
+        "height": 848
+      }
+    ]
+  },
+  "updated": "2026-04-29"
+}

@@ -1,0 +1,93 @@
+{
+  "id": 12,
+  "status": "published",
+  "placeholder": true,
+  "name": "Citroën C3",
+  "brand": "Citroën",
+  "model": "Citroën C3 BlueHDi 100 S&S",
+  "category": "hatchback",
+  "location": "Valencia",
+  "featured": false,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": true
+  },
+  "prices": {
+    "subscriptionBase": 469,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 60,
+    "purchase": 12300,
+    "financing": [
+      {
+        "months": 120,
+        "monthly": 149,
+        "total": 12300
+      }
+    ],
+    "minMonths": 1
+  },
+  "texts": {
+    "es": {
+      "summary": "Compacto diésel cómodo y ahorrador",
+      "description": "##Motor y rendimiento##\nMotor diésel 1.5 BlueHDi con 102 CV y 250 Nm, con sistema Start&Stop. Cambio manual de 5 velocidades y tracción delantera. Aceleración 0-100 km/h en 10,2 s, velocidad máxima de 188 km/h y consumo WLTP combinado de 4,5 l/100 km (CO₂ 117 g/km).\n\n##Multimedia y conectividad##\n• Sistema multimedia con pantalla táctil\n• Bluetooth\n• Conectividad smartphone\n\n##Confort##\n• 5 plazas y 5 puertas\n• Maletero de 300 litros\n• Depósito de gasóleo de 42 litros y AdBlue de 17 litros\n\n##Seguridad##\n• Frenos de disco ventilados delante y discos detrás\n• Dirección asistida eléctrica\n\n##Diseño##\nUn urbano muy equilibrado: tamaño compacto para ciudad, pero con motor diésel solvente para carretera y consumos contenidos.\n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del modelo se indican con finalidad meramente ejemplificativa, por lo que están sujetos a variaciones y, en consecuencia, no suponen oferta vinculante para AutoVibe. Es posible que el vehículo no esté disponible en su ciudad."
+    },
+    "en": {
+      "summary": "Comfortable, economical compact diesel",
+      "description": "##Engine and performance##\n1.5 BlueHDi diesel engine with 102 hp and 250 Nm, with Start&Stop system. 5-speed manual gearbox and front-wheel drive. 0-100 km/h in 10.2 s, top speed 188 km/h and combined WLTP consumption of 4.5 l/100 km (CO₂ 117 g/km).\n\n##Multimedia and connectivity##\n• Multimedia system with touchscreen\n• Bluetooth\n• Smartphone connectivity\n\n##Comfort##\n• 5 seats and 5 doors\n• 300-litre boot\n• 42-litre diesel tank and 17-litre AdBlue tank\n\n##Safety##\n• Ventilated disc brakes at the front and discs at the rear\n• Electric power steering\n\n##Design##\nA very balanced city car: compact size for the city, but with a capable diesel engine for the road and low consumption.\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "Зручний та економічний компактний дизель",
+      "description": "##Двигун і динаміка##\nДизельний двигун 1.5 BlueHDi потужністю 102 к. с. і 250 Нм, система Start&Stop. 5-ступенева механічна коробка передач і передній привід. Розгін 0-100 км/год за 10,2 с, максимальна швидкість 188 км/год, змішана витрата WLTP 4,5 л/100 км (CO₂ 117 г/км).\n\n##Мультимедіа та підключення##\n• Мультимедійна система із сенсорним екраном\n• Bluetooth\n• Підключення смартфона\n\n##Комфорт##\n• 5 місць і 5 дверей\n• Багажник 300 літрів\n• Дизельний бак 42 літри та бак AdBlue 17 літрів\n\n##Безпека##\n• Вентильовані дискові гальма спереду та диски ззаду\n• Електропідсилювач керма\n\n##Дизайн##\nДуже збалансований міський автомобіль: компактний для міста, але з упевненим дизельним двигуном для траси та помірною витратою.\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "Удобный и экономичный компактный дизель",
+      "description": "##Двигатель и динамика##\nДизельный двигатель 1.5 BlueHDi мощностью 102 л. с. и 250 Нм, система Start&Stop. 5-ступенчатая механическая коробка передач и передний привод. Разгон 0-100 км/ч за 10,2 с, максимальная скорость 188 км/ч, смешанный расход WLTP 4,5 л/100 км (CO₂ 117 г/км).\n\n##Мультимедиа и подключения##\n• Мультимедийная система с сенсорным экраном\n• Bluetooth\n• Подключение смартфона\n\n##Комфорт##\n• 5 мест и 5 дверей\n• Багажник 300 литров\n• Дизельный бак 42 литра и бак AdBlue 17 литров\n\n##Безопасность##\n• Вентилируемые дисковые тормоза спереди и диски сзади\n• Электроусилитель руля\n\n##Дизайн##\nОчень сбалансированный городской автомобиль: компактный для города, но с уверенным дизельным двигателем для трассы и умеренным расходом.\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "Group_89_9b4e1d0631.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "compra": {
+        "file": "Group_144_b06cf2af5e.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "empresas": {
+        "file": "Group_123_ed06b5afb2.png",
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "gallery": [
+      {
+        "file": "Mask_group_8f68625def.png",
+        "width": 1264,
+        "height": 706
+      },
+      {
+        "file": "Mask_group_1_76a7aeeaba.png",
+        "width": 1136,
+        "height": 848
+      },
+      {
+        "file": "Mask_group_2_a178b1a696.png",
+        "width": 1136,
+        "height": 848
+      },
+      {
+        "file": "Mask_group_3_c1645bf166.png",
+        "width": 1136,
+        "height": 848
+      }
+    ]
+  },
+  "updated": "2026-04-29"
+}

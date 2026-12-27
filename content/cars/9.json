@@ -1,0 +1,96 @@
+{
+  "id": 9,
+  "status": "published",
+  "placeholder": true,
+  "name": "Renault Captur",
+  "brand": "Renault",
+  "model": "Renault Captur 1.0 Eco‑G (GLP)",
+  "category": "suv",
+  "location": "Valencia",
+  "featured": false,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": true
+  },
+  "prices": {
+    "subscriptionBase": 449,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 65,
+    "purchase": 19900,
+    "financing": [
+      {
+        "months": 120,
+        "monthly": 159,
+        "total": 13400
+      }
+    ],
+    "minMonths": 1
+  },
+  "texts": {
+    "es": {
+      "summary": "Bifuel GLP: ahorro sin complicaciones",
+      "description": "##Motor y rendimiento##\nMotor 1.0 turbo de 3 cilindros con 101 CV y 170 Nm, bifuel gasolina/GLP, con sistema Stop/Start. Tracción delantera y cambio manual de 6 velocidades. Aceleración 0-100 km/h en 13,0 s y velocidad máxima de 173 km/h. Consumo WLTP combinado en GLP de 4,2 kg/100 km (CO₂ 118 g/km).\n\n##Multimedia y conectividad##\n• Sistema multimedia con pantalla central\n• Bluetooth\n• Conectividad smartphone\n\n##Confort##\n• SUV compacto de 5 puertas y 5 plazas\n• Maletero de 422 litros, ampliable hasta 1.275 litros con una fila disponible\n• Depósito de gasolina de 48 litros y depósito de GLP de 22,6 kg\n• Altura libre al suelo de 169 mm\n• Diámetro de giro entre bordillos de 11,1 m\n\n##Seguridad##\n• Frenos de disco ventilados delante y discos detrás\n• Dirección asistida eléctrica\n\n##Diseño##\nUn Captur pensado para el día a día con doble combustible: aspecto SUV, postura de conducción elevada y un enfoque muy racional para ahorrar en uso urbano y periurbano.\n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del modelo se indican con finalidad meramente ejemplificativa, por lo que están sujetos a variaciones y, en consecuencia, no suponen oferta vinculante para AutoVibe. Es posible que el vehículo no esté disponible en su ciudad."
+    },
+    "en": {
+      "summary": "Bi-fuel LPG: savings without complications",
+      "description": "##Engine and performance##\n1.0 3-cylinder turbo engine with 101 hp and 170 Nm, bi-fuel petrol/LPG, with Stop/Start system. Front-wheel drive and 6-speed manual gearbox. 0-100 km/h in 13.0 s and top speed 173 km/h. Combined WLTP consumption on LPG of 4.2 kg/100 km (CO₂ 118 g/km).\n\n##Multimedia and connectivity##\n• Multimedia system with central screen\n• Bluetooth\n• Smartphone connectivity\n\n##Comfort##\n• Compact SUV with 5 doors and 5 seats\n• 422-litre boot, expandable to 1,275 litres with one row of seats in use\n• 48-litre petrol tank and 22.6 kg LPG tank\n• Ground clearance of 169 mm\n• Turning circle between kerbs of 11.1 m\n\n##Safety##\n• Ventilated disc brakes at the front and discs at the rear\n• Electric power steering\n\n##Design##\nA Captur designed for everyday use with two fuels: SUV look, raised driving position and a very rational approach to saving in and around the city.\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "model": "Renault Captur 1.0 Eco‑G (LPG)",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "Двопаливний на газі: економія без складнощів",
+      "description": "##Двигун і динаміка##\n3-циліндровий турбодвигун 1.0 потужністю 101 к. с. і 170 Нм, два види палива бензин/скраплений газ (LPG), система Stop/Start. Передній привід і 6-ступенева механічна коробка передач. Розгін 0-100 км/год за 13,0 с і максимальна швидкість 173 км/год. Змішана витрата WLTP на газі 4,2 кг/100 км (CO₂ 118 г/км).\n\n##Мультимедіа та підключення##\n• Мультимедійна система з центральним екраном\n• Bluetooth\n• Підключення смартфона\n\n##Комфорт##\n• Компактний SUV з 5 дверима та 5 місцями\n• Багажник 422 літри, до 1275 літрів з одним рядом сидінь\n• Бензобак 48 літрів і газовий балон 22,6 кг\n• Дорожній просвіт 169 мм\n• Діаметр розвороту між бордюрами 11,1 м\n\n##Безпека##\n• Вентильовані дискові гальма спереду та диски ззаду\n• Електропідсилювач керма\n\n##Дизайн##\nCaptur на кожен день із двома видами палива: вигляд SUV, висока посадка та дуже раціональний підхід до економії в місті та передмісті.\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "model": "Renault Captur 1.0 Eco‑G (LPG)",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "Двухтопливный на газе: экономия без сложностей",
+      "description": "##Двигатель и динамика##\n3-цилиндровый турбодвигатель 1.0 мощностью 101 л. с. и 170 Нм, два вида топлива бензин/сжиженный газ (LPG), система Stop/Start. Передний привод и 6-ступенчатая механическая коробка передач. Разгон 0-100 км/ч за 13,0 с и максимальная скорость 173 км/ч. Смешанный расход WLTP на газе 4,2 кг/100 км (CO₂ 118 г/км).\n\n##Мультимедиа и подключения##\n• Мультимедийная система с центральным экраном\n• Bluetooth\n• Подключение смартфона\n\n##Комфорт##\n• Компактный SUV с 5 дверями и 5 местами\n• Багажник 422 литра, до 1275 литров с одним рядом сидений\n• Бензобак 48 литров и газовый баллон 22,6 кг\n• Дорожный просвет 169 мм\n• Диаметр разворота между бордюрами 11,1 м\n\n##Безопасность##\n• Вентилируемые дисковые тормоза спереди и диски сзади\n• Электроусилитель руля\n\n##Дизайн##\nCaptur на каждый день с двумя видами топлива: облик SUV, высокая посадка и очень рациональный подход к экономии в городе и пригороде.\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "model": "Renault Captur 1.0 Eco‑G (LPG)",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "Group_94_cf7179c68a.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "compra": {
+        "file": "Group_152_bc6a4e6154.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "empresas": {
+        "file": "Group_131_56398bc983.png",
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "gallery": [
+      {
+        "file": "Mask_group_61552e00d3.png",
+        "width": 1920,
+        "height": 1072
+      },
+      {
+        "file": "Mask_group_1_991c049f8e.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "Mask_group_2_4f037599c8.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "Mask_group_3_53dba043bd.png",
+        "width": 1920,
+        "height": 1433
+      }
+    ]
+  },
+  "updated": "2026-04-29"
+}

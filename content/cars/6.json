@@ -1,0 +1,96 @@
+{
+  "id": 6,
+  "status": "published",
+  "placeholder": true,
+  "name": "Hyundai Kona",
+  "brand": "Hyundai",
+  "model": "Hyundai Kona Gasolina 1.0T",
+  "category": "suv",
+  "location": "Valencia",
+  "featured": false,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": true
+  },
+  "prices": {
+    "subscriptionBase": 449,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 65,
+    "purchase": 19900,
+    "financing": [
+      {
+        "months": 120,
+        "monthly": 169,
+        "total": 14100
+      }
+    ],
+    "minMonths": 1
+  },
+  "texts": {
+    "es": {
+      "summary": "SUV compacto moderno y muy eficiente",
+      "description": "##Motor y rendimiento##\nMotor gasolina 1.0 T-GDi turbo de 3 cilindros (998 cm³) con 120 CV y 172 Nm. Tracción delantera, cambio manual de 6 velocidades y sistema Stop/Start. Aceleración 0-100 km/h en 11,5 s, velocidad máxima de 181 km/h y consumo WLTP combinado de 5,8 l/100 km.\n\n##Multimedia y conectividad##\n• Pantalla central con sistema multimedia\n• Conectividad smartphone\n• Bluetooth\n\n##Confort##\n• 5 plazas y 5 puertas\n• Maletero de 374 litros, ampliable hasta 1.156 litros con una fila disponible\n• Depósito de gasolina de 50 litros\n\n##Seguridad##\n• Frenos de disco ventilados delante y frenos de disco detrás\n• Dirección asistida eléctrica\n• Control de estabilidad y asistentes de conducción\n\n##Diseño##\nSUV compacto con estética moderna y postura de conducción elevada, pensado para moverte fácil en ciudad sin renunciar a respuesta turbo en carretera.\n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del modelo se indican con finalidad meramente ejemplificativa, por lo que están sujetos a variaciones y, en consecuencia, no suponen oferta vinculante para AutoVibe. Es posible que el vehículo no esté disponible en su ciudad."
+    },
+    "en": {
+      "summary": "Modern and very efficient compact SUV",
+      "description": "##Engine and performance##\n1.0 T-GDi 3-cylinder turbo petrol engine (998 cm³) with 120 hp and 172 Nm. Front-wheel drive, 6-speed manual gearbox and Stop/Start system. 0-100 km/h in 11.5 s, top speed 181 km/h and combined WLTP consumption of 5.8 l/100 km.\n\n##Multimedia and connectivity##\n• Central screen with multimedia system\n• Smartphone connectivity\n• Bluetooth\n\n##Comfort##\n• 5 seats and 5 doors\n• 374-litre boot, expandable to 1,156 litres with one row of seats in use\n• 50-litre petrol tank\n\n##Safety##\n• Ventilated disc brakes at the front and disc brakes at the rear\n• Electric power steering\n• Stability control and driving assistants\n\n##Design##\nCompact SUV with a modern look and a raised driving position, designed for moving easily around the city without giving up turbo response on the road.\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "model": "Hyundai Kona Petrol 1.0T",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "Сучасний і дуже економічний компактний SUV",
+      "description": "##Двигун і динаміка##\n3-циліндровий бензиновий турбодвигун 1.0 T-GDi (998 см³) потужністю 120 к. с. і 172 Нм. Передній привід, 6-ступенева механічна коробка передач і система Stop/Start. Розгін 0-100 км/год за 11,5 с, максимальна швидкість 181 км/год, змішана витрата WLTP 5,8 л/100 км.\n\n##Мультимедіа та підключення##\n• Центральний екран з мультимедійною системою\n• Підключення смартфона\n• Bluetooth\n\n##Комфорт##\n• 5 місць і 5 дверей\n• Багажник 374 літри, до 1156 літрів з одним рядом сидінь\n• Бензобак 50 літрів\n\n##Безпека##\n• Вентильовані дискові гальма спереду та дискові гальма ззаду\n• Електропідсилювач керма\n• Система стабілізації та асистенти водіння\n\n##Дизайн##\nКомпактний SUV із сучасним виглядом і високою посадкою: легко пересуватися містом, не відмовляючись від відгуку турбодвигуна на трасі.\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "model": "Hyundai Kona 1.0T, бензин",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "Современный и очень экономичный компактный SUV",
+      "description": "##Двигатель и динамика##\n3-цилиндровый бензиновый турбодвигатель 1.0 T-GDi (998 см³) мощностью 120 л. с. и 172 Нм. Передний привод, 6-ступенчатая механическая коробка передач и система Stop/Start. Разгон 0-100 км/ч за 11,5 с, максимальная скорость 181 км/ч, смешанный расход WLTP 5,8 л/100 км.\n\n##Мультимедиа и подключения##\n• Центральный экран с мультимедийной системой\n• Подключение смартфона\n• Bluetooth\n\n##Комфорт##\n• 5 мест и 5 дверей\n• Багажник 374 литра, до 1156 литров с одним рядом сидений\n• Бензобак 50 литров\n\n##Безопасность##\n• Вентилируемые дисковые тормоза спереди и дисковые тормоза сзади\n• Электроусилитель руля\n• Система стабилизации и ассистенты вождения\n\n##Дизайн##\nКомпактный SUV с современным обликом и высокой посадкой: легко передвигаться по городу, не отказываясь от отклика турбодвигателя на трассе.\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "model": "Hyundai Kona 1.0T, бензин",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "Group_93_ce06c92400.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "compra": {
+        "file": "Group_158_50707601b5.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "empresas": {
+        "file": "Group_137_e205b01708.png",
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "gallery": [
+      {
+        "file": "Mask_group_3_537f25a87f.png",
+        "width": 1920,
+        "height": 1072
+      },
+      {
+        "file": "Mask_group_2_699d53eb4f.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "Mask_group_1_d32ec048a3.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "Mask_group_e216f798e8.png",
+        "width": 1920,
+        "height": 1433
+      }
+    ]
+  },
+  "updated": "2026-04-29"
+}

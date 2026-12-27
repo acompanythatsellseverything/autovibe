@@ -1,0 +1,93 @@
+{
+  "id": 7,
+  "status": "published",
+  "placeholder": true,
+  "name": "BMW X4",
+  "brand": "BMW",
+  "model": "BMW X4 xDrive20d",
+  "category": "suv",
+  "location": "Valencia",
+  "featured": false,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": true
+  },
+  "prices": {
+    "subscriptionBase": 1200,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 90,
+    "purchase": 26900,
+    "financing": [
+      {
+        "months": 120,
+        "monthly": 120,
+        "total": 26900
+      }
+    ],
+    "minMonths": 1
+  },
+  "texts": {
+    "es": {
+      "summary": "Diésel premium 4x4",
+      "description": "##Motor y rendimiento##\nMotor diésel 2.0 con 190 CV y 400 Nm. Tracción total xDrive y cambio automático. Aceleración 0-100 km/h en 7,9 s, velocidad máxima de 213 km/h y consumo de 5,9 l/100 km.\n\n##Multimedia y conectividad##\n• Sistema multimedia con pantalla central\n• Bluetooth\n• Funciones de conectividad y servicios online según equipamiento\n\n##Confort##\n• 5 plazas y 5 puertas\n• Maletero de 525 litros, ampliable hasta 1.430 litros con los asientos abatidos\n• Depósito de 68 litros\n\n##Seguridad##\n• Control de estabilidad y asistentes de conducción según equipamiento\n• Tracción total para mejorar motricidad y estabilidad en lluvia o firmes deslizantes\n\n##Diseño##\nSilueta SUV coupé con postura alta y líneas deportivas, combinando imagen premium, buen aplomo en carretera y una carga útil muy válida para viajes.\n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del modelo se indican con finalidad meramente ejemplificativa, por lo que están sujetos a variaciones y, en consecuencia, no suponen oferta vinculante para AutoVibe. Es posible que el vehículo no esté disponible en su ciudad."
+    },
+    "en": {
+      "summary": "Premium 4x4 diesel",
+      "description": "##Engine and performance##\n2.0 diesel engine with 190 hp and 400 Nm. xDrive all-wheel drive and automatic gearbox. 0-100 km/h in 7.9 s, top speed 213 km/h and consumption of 5.9 l/100 km.\n\n##Multimedia and connectivity##\n• Multimedia system with central screen\n• Bluetooth\n• Connectivity functions and online services depending on equipment\n\n##Comfort##\n• 5 seats and 5 doors\n• 525-litre boot, expandable to 1,430 litres with the seats folded\n• 68-litre tank\n\n##Safety##\n• Stability control and driving assistants depending on equipment\n• All-wheel drive for better traction and stability in rain or on slippery surfaces\n\n##Design##\nCoupé SUV silhouette with a high stance and sporty lines, combining a premium image, good composure on the road and a load capacity well suited to travel.\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "Преміальний дизель 4x4",
+      "description": "##Двигун і динаміка##\nДизельний двигун 2.0 потужністю 190 к. с. і 400 Нм. Повний привід xDrive та автоматична коробка передач. Розгін 0-100 км/год за 7,9 с, максимальна швидкість 213 км/год, витрата 5,9 л/100 км.\n\n##Мультимедіа та підключення##\n• Мультимедійна система з центральним екраном\n• Bluetooth\n• Функції підключення та онлайн-сервіси залежно від комплектації\n\n##Комфорт##\n• 5 місць і 5 дверей\n• Багажник 525 літрів, до 1430 літрів зі складеними сидіннями\n• Бак 68 літрів\n\n##Безпека##\n• Система стабілізації та асистенти водіння залежно від комплектації\n• Повний привід для кращої тяги та стійкості в дощ або на слизькому покритті\n\n##Дизайн##\nСилует SUV-купе з високою посадкою та спортивними лініями: преміальний образ, хороша стійкість на дорозі та місткість, зручна для поїздок.\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "Премиальный дизель 4x4",
+      "description": "##Двигатель и динамика##\nДизельный двигатель 2.0 мощностью 190 л. с. и 400 Нм. Полный привод xDrive и автоматическая коробка передач. Разгон 0-100 км/ч за 7,9 с, максимальная скорость 213 км/ч, расход 5,9 л/100 км.\n\n##Мультимедиа и подключения##\n• Мультимедийная система с центральным экраном\n• Bluetooth\n• Функции подключения и онлайн-сервисы в зависимости от комплектации\n\n##Комфорт##\n• 5 мест и 5 дверей\n• Багажник 525 литров, до 1430 литров со сложенными сиденьями\n• Бак 68 литров\n\n##Безопасность##\n• Система стабилизации и ассистенты вождения в зависимости от комплектации\n• Полный привод для лучшей тяги и устойчивости в дождь или на скользком покрытии\n\n##Дизайн##\nСилуэт SUV-купе с высокой посадкой и спортивными линиями: премиальный образ, хорошая устойчивость на дороге и вместимость, удобная для поездок.\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "Group_101_6e551c99c0.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "compra": {
+        "file": "Group_145_971580efcf.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "empresas": {
+        "file": "Group_124_ce54a221f1.png",
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "gallery": [
+      {
+        "file": "Mask_group_7010cca9df.png",
+        "width": 1920,
+        "height": 1072
+      },
+      {
+        "file": "Mask_group_1_c71440b00b.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "Mask_group_2_23f62e6e1c.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "Mask_group_3_d7ff2de175.png",
+        "width": 1920,
+        "height": 1433
+      }
+    ]
+  },
+  "updated": "2026-05-13"
+}

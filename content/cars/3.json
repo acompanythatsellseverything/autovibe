@@ -1,0 +1,93 @@
+{
+  "id": 3,
+  "status": "published",
+  "placeholder": true,
+  "name": "BMW 330 Cabrio",
+  "brand": "BMW",
+  "model": "BMW 330 Cabrio",
+  "category": "convertible",
+  "location": "Valencia",
+  "featured": true,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": true
+  },
+  "prices": {
+    "subscriptionBase": 759,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 90,
+    "purchase": 12000,
+    "financing": [
+      {
+        "months": 120,
+        "monthly": 259,
+        "total": 12000
+      }
+    ],
+    "minMonths": 1
+  },
+  "texts": {
+    "es": {
+      "summary": "Cabrio potente con interior vibrante",
+      "description": "##Motor y rendimiento##\nMotor gasolina 3.0 de 6 cilindros en línea con 272 CV y 315 Nm. Tracción trasera y cambio manual de 6 velocidades. Aceleración 0-100 km/h en 6,5 s y velocidad máxima 250 km/h.\n\n##Confort##\n• 4 plazas y techo duro retráctil\n• Maletero de 210 litros (mínimo) a 350 litros (máximo), según posición del techo\n\n##Seguridad##\n• ABS y frenos de disco\n\n##Diseño##\nCoupé-cabrio de líneas clásicas, pensado para disfrutar del seis cilindros a cielo abierto con un plus de elegancia.\n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del modelo se indican con finalidad meramente ejemplificativa, por lo que están sujetos a variaciones y, en consecuencia, no suponen oferta vinculante para AutoVibe. Es posible que el vehículo no esté disponible en su ciudad."
+    },
+    "en": {
+      "summary": "Powerful convertible with a vibrant interior",
+      "description": "##Engine and performance##\n3.0 petrol engine, 6 cylinders in line, with 272 hp and 315 Nm. Rear-wheel drive and 6-speed manual gearbox. 0-100 km/h in 6.5 s and top speed 250 km/h.\n\n##Comfort##\n• 4 seats and retractable hard top\n• Boot from 210 litres (minimum) to 350 litres (maximum), depending on the roof position\n\n##Safety##\n• ABS and disc brakes\n\n##Design##\nCoupé-convertible with classic lines, designed for enjoying the six-cylinder engine in the open air with an extra touch of elegance.\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "Потужний кабріолет із яскравим салоном",
+      "description": "##Двигун і динаміка##\nРядний 6-циліндровий бензиновий двигун 3.0 потужністю 272 к. с. і 315 Нм. Задній привід і 6-ступенева механічна коробка передач. Розгін 0-100 км/год за 6,5 с і максимальна швидкість 250 км/год.\n\n##Комфорт##\n• 4 місця та складаний жорсткий дах\n• Багажник від 210 літрів (мінімум) до 350 літрів (максимум) залежно від положення даху\n\n##Безпека##\n• ABS і дискові гальма\n\n##Дизайн##\nКупе-кабріолет класичних ліній, щоб насолоджуватися шестициліндровим двигуном просто неба з особливою елегантністю.\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "Мощный кабриолет с ярким салоном",
+      "description": "##Двигатель и динамика##\nРядный 6-цилиндровый бензиновый двигатель 3.0 мощностью 272 л. с. и 315 Нм. Задний привод и 6-ступенчатая механическая коробка передач. Разгон 0-100 км/ч за 6,5 с и максимальная скорость 250 км/ч.\n\n##Комфорт##\n• 4 места и складная жёсткая крыша\n• Багажник от 210 литров (минимум) до 350 литров (максимум) в зависимости от положения крыши\n\n##Безопасность##\n• ABS и дисковые тормоза\n\n##Дизайн##\nКупе-кабриолет классических линий, чтобы наслаждаться шестицилиндровым двигателем под открытым небом с особой элегантностью.\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "BMW_330_14f184d52f.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "compra": {
+        "file": "Group_153_69dd5f48dc.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "empresas": {
+        "file": "Group_132_0beb3ee288.png",
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "gallery": [
+      {
+        "file": "BMW_1_438062fbaa.png",
+        "width": 1920,
+        "height": 1072
+      },
+      {
+        "file": "BMW_2_9d04847ff3.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "BMW_3_1fe546b758.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "BMW_4_7bc1ca3c02.png",
+        "width": 1920,
+        "height": 1433
+      }
+    ]
+  },
+  "updated": "2026-04-29"
+}

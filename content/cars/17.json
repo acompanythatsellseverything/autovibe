@@ -1,0 +1,93 @@
+{
+  "id": 17,
+  "status": "published",
+  "placeholder": true,
+  "name": "Citroën C5 Aircross",
+  "brand": "Citroën",
+  "model": "Citroën C5 Aircross 2020 1.2 PureTech 130",
+  "category": "suv",
+  "location": "Valencia",
+  "featured": false,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": true
+  },
+  "prices": {
+    "subscriptionBase": 509,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 65,
+    "purchase": 16500,
+    "financing": [
+      {
+        "months": 120,
+        "monthly": 199,
+        "total": 16500
+      }
+    ],
+    "minMonths": 1
+  },
+  "texts": {
+    "es": {
+      "summary": "SUV familiar cómodo y muy amplio",
+      "description": "##Motor y rendimiento##\nMotor gasolina 1.2 PureTech turbo de 3 cilindros (1.199 cm³) con 131 CV (96 kW) y 230 Nm, con sistema Stop/Start. Tracción delantera y cambio manual de 6 velocidades. Aceleración 0-100 km/h en 10,5 s, velocidad máxima de 195 km/h y consumo WLTP combinado de 6,4 l/100 km (CO₂ 145 g/km).\n\n##Multimedia y conectividad##\n• Pantalla táctil central para el sistema multimedia\n• Conectividad smartphone\n• Bluetooth\n\n##Confort##\n• 5 plazas y 5 puertas\n• Maletero modulable: 580–720 litros, ampliable hasta 1.630 litros con una fila disponible\n• Depósito de gasolina de 53 litros\n• Altura libre al suelo de 230 mm\n• Diámetro de giro entre bordillos de 10,7 m\n\n##Seguridad##\n• Frenos de disco en ambos ejes (delanteros ventilados y traseros de disco)\n• Dirección asistida eléctrica\n• Control de estabilidad y ayudas de conducción según equipamiento\n\n##Diseño##\nSUV de enfoque familiar con un plus claro de confort: postura de conducción elevada, interior amplio y maletero muy aprovechable para viajar con gente y carga sin complicaciones.\n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del model"
+    },
+    "en": {
+      "summary": "Comfortable and very spacious family SUV",
+      "description": "##Engine and performance##\n1.2 PureTech 3-cylinder turbo petrol engine (1,199 cm³) with 131 hp (96 kW) and 230 Nm, with Stop/Start system. Front-wheel drive and 6-speed manual gearbox. 0-100 km/h in 10.5 s, top speed 195 km/h and combined WLTP consumption of 6.4 l/100 km (CO₂ 145 g/km).\n\n##Multimedia and connectivity##\n• Central touchscreen for the multimedia system\n• Smartphone connectivity\n• Bluetooth\n\n##Comfort##\n• 5 seats and 5 doors\n• Modular boot: 580–720 litres, expandable to 1,630 litres with one row of seats in use\n• 53-litre petrol tank\n• Ground clearance of 230 mm\n• Turning circle between kerbs of 10.7 m\n\n##Safety##\n• Disc brakes on both axles (ventilated at the front, discs at the rear)\n• Electric power steering\n• Stability control and driving aids depending on equipment\n\n##Design##\nFamily-focused SUV with a clear plus in comfort: raised driving position, spacious interior and a very usable boot for travelling with people and luggage without complications.\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "Зручний і дуже просторий сімейний SUV",
+      "description": "##Двигун і динаміка##\n3-циліндровий бензиновий турбодвигун 1.2 PureTech (1199 см³) потужністю 131 к. с. (96 кВт) і 230 Нм, система Stop/Start. Передній привід і 6-ступенева механічна коробка передач. Розгін 0-100 км/год за 10,5 с, максимальна швидкість 195 км/год, змішана витрата WLTP 6,4 л/100 км (CO₂ 145 г/км).\n\n##Мультимедіа та підключення##\n• Центральний сенсорний екран мультимедійної системи\n• Підключення смартфона\n• Bluetooth\n\n##Комфорт##\n• 5 місць і 5 дверей\n• Багажник, що трансформується: 580–720 літрів, до 1630 літрів з одним рядом сидінь\n• Бензобак 53 літри\n• Дорожній просвіт 230 мм\n• Діаметр розвороту між бордюрами 10,7 м\n\n##Безпека##\n• Дискові гальма на обох осях (передні вентильовані, задні дискові)\n• Електропідсилювач керма\n• Система стабілізації та помічники водіння залежно від комплектації\n\n##Дизайн##\nСімейний SUV з явною перевагою в комфорті: висока посадка, просторий салон і дуже зручний багажник для поїздок з пасажирами та вантажем без складнощів.\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "Удобный и очень просторный семейный SUV",
+      "description": "##Двигатель и динамика##\n3-цилиндровый бензиновый турбодвигатель 1.2 PureTech (1199 см³) мощностью 131 л. с. (96 кВт) и 230 Нм, система Stop/Start. Передний привод и 6-ступенчатая механическая коробка передач. Разгон 0-100 км/ч за 10,5 с, максимальная скорость 195 км/ч, смешанный расход WLTP 6,4 л/100 км (CO₂ 145 г/км).\n\n##Мультимедиа и подключения##\n• Центральный сенсорный экран мультимедийной системы\n• Подключение смартфона\n• Bluetooth\n\n##Комфорт##\n• 5 мест и 5 дверей\n• Трансформируемый багажник: 580–720 литров, до 1630 литров с одним рядом сидений\n• Бензобак 53 литра\n• Дорожный просвет 230 мм\n• Диаметр разворота между бордюрами 10,7 м\n\n##Безопасность##\n• Дисковые тормоза на обеих осях (передние вентилируемые, задние дисковые)\n• Электроусилитель руля\n• Система стабилизации и помощники вождения в зависимости от комплектации\n\n##Дизайн##\nСемейный SUV с явным преимуществом в комфорте: высокая посадка, просторный салон и очень удобный багажник для поездок с пассажирами и грузом без сложностей.\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "Group_98_a2b17f0f76.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "compra": {
+        "file": "Group_142_ac06430998.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "empresas": {
+        "file": "Group_121_1b9477b4ba.png",
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "gallery": [
+      {
+        "file": "Mask_group_ae6213793e.png",
+        "width": 1264,
+        "height": 706
+      },
+      {
+        "file": "Mask_group_1_22818e196d.png",
+        "width": 1136,
+        "height": 848
+      },
+      {
+        "file": "Mask_group_2_27f28ed6d4.png",
+        "width": 1136,
+        "height": 848
+      },
+      {
+        "file": "Mask_group_3_66796f078b.png",
+        "width": 1136,
+        "height": 848
+      }
+    ]
+  },
+  "updated": "2026-04-29"
+}

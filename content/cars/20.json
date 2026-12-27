@@ -1,0 +1,93 @@
+{
+  "id": 20,
+  "status": "published",
+  "placeholder": true,
+  "name": "Benelli TRK502",
+  "brand": "Benelli",
+  "model": "Benelli TRK502",
+  "category": "coupe",
+  "location": "Valencia",
+  "featured": true,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": false
+  },
+  "prices": {
+    "subscriptionBase": 509,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 70,
+    "purchase": 12500,
+    "financing": [
+      {
+        "months": 84,
+        "monthly": 93,
+        "total": 4600
+      }
+    ],
+    "minMonths": 1
+  },
+  "texts": {
+    "es": {
+      "summary": "Trail A2 lista para viajar",
+      "description": "##Motor y rendimiento##\nMotor bicilíndrico en paralelo de 500 cc con 35 kW (47–48 CV) y 46 Nm. Cambio manual de 6 velocidades y transmisión final por cadena. Velocidad máxima de referencia: 170 km/h.\n\n##Multimedia y conectividad##\n• Cuadro de instrumentos con información de viaje\n• Iluminación LED\n\n##Confort##\n• Depósito de 20 litros y autonomía de referencia de 455 km\n• Altura de asiento 835 mm\n• Dimensiones de referencia: 2.200 mm de largo y 915 mm de ancho\n\n##Seguridad##\n• ABS\n• Doble disco delantero de 320 mm y disco trasero de 260 mm\n\n##Diseño##\nTrail con estética “grande” y buena protección aerodinámica, ideal para carnet A2 y para viajar con postura cómoda.\n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del modelo se indican con finalidad meramente ejemplificativa, por lo que están sujetos a variaciones y, en consecuencia, no suponen oferta vinculante para AutoVibe. Es posible que el vehículo no esté disponible en su ciudad."
+    },
+    "en": {
+      "summary": "A2 trail bike ready to travel",
+      "description": "##Engine and performance##\n500 cc parallel twin engine with 35 kW (47–48 hp) and 46 Nm. 6-speed manual gearbox and chain final drive. Reference top speed: 170 km/h.\n\n##Multimedia and connectivity##\n• Instrument panel with trip information\n• LED lighting\n\n##Comfort##\n• 20-litre tank and reference range of 455 km\n• Seat height 835 mm\n• Reference dimensions: 2,200 mm long and 915 mm wide\n\n##Safety##\n• ABS\n• 320 mm double front disc and 260 mm rear disc\n\n##Design##\nTrail bike with a “big” look and good wind protection, ideal for the A2 licence and for travelling in a comfortable position.\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "Туристичний ендуро категорії A2, готовий до подорожей",
+      "description": "##Двигун і динаміка##\nРядний двоциліндровий двигун 500 см³ потужністю 35 кВт (47–48 к. с.) і 46 Нм. 6-ступенева механічна коробка передач і ланцюгова головна передача. Довідкова максимальна швидкість: 170 км/год.\n\n##Мультимедіа та підключення##\n• Панель приладів з інформацією про поїздку\n• Світлодіодне освітлення\n\n##Комфорт##\n• Бак 20 літрів і довідковий запас ходу 455 км\n• Висота сидіння 835 мм\n• Довідкові розміри: довжина 2200 мм і ширина 915 мм\n\n##Безпека##\n• ABS\n• Подвійний передній диск 320 мм і задній диск 260 мм\n\n##Дизайн##\nТуристичний ендуро з виглядом «великого» мотоцикла та хорошим вітрозахистом, ідеальний для прав категорії A2 і поїздок у зручній посадці.\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "Турэндуро категории A2, готовый к путешествиям",
+      "description": "##Двигатель и динамика##\nРядный двухцилиндровый двигатель 500 см³ мощностью 35 кВт (47–48 л. с.) и 46 Нм. 6-ступенчатая механическая коробка передач и цепная главная передача. Справочная максимальная скорость: 170 км/ч.\n\n##Мультимедиа и подключения##\n• Приборная панель с информацией о поездке\n• Светодиодное освещение\n\n##Комфорт##\n• Бак 20 литров и справочный запас хода 455 км\n• Высота сиденья 835 мм\n• Справочные размеры: длина 2200 мм и ширина 915 мм\n\n##Безопасность##\n• ABS\n• Двойной передний диск 320 мм и задний диск 260 мм\n\n##Дизайн##\nТурэндуро с обликом «большого» мотоцикла и хорошей ветрозащитой, идеален для прав категории A2 и поездок в удобной посадке.\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "Group_104_bba5692a63.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "compra": {
+        "file": "Group_141_bbe48c14f1.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "empresas": {
+        "file": "Group_120_ceee04341a.png",
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "gallery": [
+      {
+        "file": "Mask_group_ee424a5823.png",
+        "width": 1264,
+        "height": 706
+      },
+      {
+        "file": "Mask_group_1_55be1bbc1e.png",
+        "width": 1136,
+        "height": 848
+      },
+      {
+        "file": "Mask_group_2_30a9bfae72.png",
+        "width": 1136,
+        "height": 848
+      },
+      {
+        "file": "Mask_group_3_682af72cff.png",
+        "width": 1136,
+        "height": 848
+      }
+    ]
+  },
+  "updated": "2026-04-29"
+}

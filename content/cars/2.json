@@ -1,0 +1,93 @@
+{
+  "id": 2,
+  "status": "published",
+  "placeholder": true,
+  "name": "Range Rover Velar",
+  "brand": "Land Rover",
+  "model": "Land Rover Range Rover Velar",
+  "category": "suv",
+  "location": "Valencia",
+  "featured": true,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": true
+  },
+  "prices": {
+    "subscriptionBase": 939,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 120,
+    "purchase": 29900,
+    "financing": [
+      {
+        "months": 96,
+        "monthly": 389,
+        "total": 29900
+      }
+    ],
+    "minMonths": 1
+  },
+  "texts": {
+    "es": {
+      "summary": "El SUV perfecto para familias con estilo",
+      "description": "##Motor y rendimiento##\nMotor gasolina 2.0 turbo de 250 CV y 365 Nm. Tracción total y cambio automático de 8 velocidades, con sistema Stop/Start. Aceleración 0-100 km/h en 7,1 s, velocidad máxima de 217 km/h y consumo WLTP combinado de 9,2 l/100 km (CO₂ 208 g/km).\n\n##Multimedia y conectividad##\n• Sistema multimedia con pantalla central y servicios conectados\n• Conectividad con smartphone\n• Bluetooth\n\n##Confort##\n• 5 plazas y 5 puertas\n• Maletero de 513 litros, ampliable hasta 1.250 litros con una fila disponible\n• Depósito de gasolina de 82 litros\n• Diámetro de giro entre bordillos de 11,6 m\n\n##Seguridad##\n• Frenos de disco ventilados delante y detrás\n• Dirección asistida eléctrica\n• Altura libre al suelo de 213 mm y capacidad de vadeo de 530 mm\n\n##Diseño##\nSUV premium de líneas limpias y presencia sofisticada, pensado para viajar con confort y un tacto de conducción muy estable.\n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del modelo se indican con finalidad meramente ejemplificativa, por lo que están sujetos a variaciones y, en consecuencia, no suponen oferta vinculante para AutoVibe. Es posible que el vehículo no esté disponible en su ciudad."
+    },
+    "en": {
+      "summary": "The SUV for families with style",
+      "description": "##Engine and performance##\n2.0 turbo petrol engine with 250 hp and 365 Nm. All-wheel drive and 8-speed automatic gearbox, with Stop/Start system. 0-100 km/h in 7.1 s, top speed 217 km/h and combined WLTP consumption of 9.2 l/100 km (CO₂ 208 g/km).\n\n##Multimedia and connectivity##\n• Multimedia system with central screen and connected services\n• Smartphone connectivity\n• Bluetooth\n\n##Comfort##\n• 5 seats and 5 doors\n• 513-litre boot, expandable to 1,250 litres with one row of seats in use\n• 82-litre petrol tank\n• Turning circle between kerbs of 11.6 m\n\n##Safety##\n• Ventilated disc brakes front and rear\n• Electric power steering\n• Ground clearance of 213 mm and wading depth of 530 mm\n\n##Design##\nPremium SUV with clean lines and a sophisticated presence, designed for comfortable travel and a very stable driving feel.\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "SUV для родин, які цінують стиль",
+      "description": "##Двигун і динаміка##\nБензиновий турбодвигун 2.0 потужністю 250 к. с. і 365 Нм. Повний привід і 8-ступенева автоматична коробка передач, система Stop/Start. Розгін 0-100 км/год за 7,1 с, максимальна швидкість 217 км/год, змішана витрата WLTP 9,2 л/100 км (CO₂ 208 г/км).\n\n##Мультимедіа та підключення##\n• Мультимедійна система з центральним екраном та онлайн-сервісами\n• Підключення смартфона\n• Bluetooth\n\n##Комфорт##\n• 5 місць і 5 дверей\n• Багажник 513 літрів, до 1250 літрів з одним рядом сидінь\n• Бензобак 82 літри\n• Діаметр розвороту між бордюрами 11,6 м\n\n##Безпека##\n• Вентильовані дискові гальма спереду та ззаду\n• Електропідсилювач керма\n• Дорожній просвіт 213 мм і глибина подоланого броду 530 мм\n\n##Дизайн##\nПреміальний SUV із чистими лініями та вишуканим виглядом, створений для комфортних поїздок і дуже стійкого керування.\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "SUV для семей, которые ценят стиль",
+      "description": "##Двигатель и динамика##\nБензиновый турбодвигатель 2.0 мощностью 250 л. с. и 365 Нм. Полный привод и 8-ступенчатая автоматическая коробка передач, система Stop/Start. Разгон 0-100 км/ч за 7,1 с, максимальная скорость 217 км/ч, смешанный расход WLTP 9,2 л/100 км (CO₂ 208 г/км).\n\n##Мультимедиа и подключения##\n• Мультимедийная система с центральным экраном и онлайн-сервисами\n• Подключение смартфона\n• Bluetooth\n\n##Комфорт##\n• 5 мест и 5 дверей\n• Багажник 513 литров, до 1250 литров с одним рядом сидений\n• Бензобак 82 литра\n• Диаметр разворота между бордюрами 11,6 м\n\n##Безопасность##\n• Вентилируемые дисковые тормоза спереди и сзади\n• Электроусилитель руля\n• Дорожный просвет 213 мм и глубина преодолеваемого брода 530 мм\n\n##Дизайн##\nПремиальный SUV с чистыми линиями и утончённым видом, созданный для комфортных поездок и очень устойчивого управления.\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "Group_102_544460fd80.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "compra": {
+        "file": "Group_154_032b525ff0.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "empresas": {
+        "file": "Group_133_a2e5f22eb0.png",
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "gallery": [
+      {
+        "file": "Mask_group_3_8c5e6215ac.png",
+        "width": 1920,
+        "height": 1072
+      },
+      {
+        "file": "Mask_group_2_7e0047f7e4.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "Mask_group_1_aadb407e3a.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "Mask_group_eb4a525865.png",
+        "width": 1920,
+        "height": 1433
+      }
+    ]
+  },
+  "updated": "2026-04-29"
+}

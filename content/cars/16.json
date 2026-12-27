@@ -1,0 +1,93 @@
+{
+  "id": 16,
+  "status": "published",
+  "placeholder": true,
+  "name": "Peugeot 3008 GT",
+  "brand": "Peugeot",
+  "model": "Peugeot 3008 GT BlueHDi 130 S",
+  "category": "hatchback",
+  "location": "Valencia",
+  "featured": true,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": true
+  },
+  "prices": {
+    "subscriptionBase": 649,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 65,
+    "purchase": 12500,
+    "financing": [
+      {
+        "months": 120,
+        "monthly": 279,
+        "total": 21500
+      }
+    ],
+    "minMonths": 1
+  },
+  "texts": {
+    "es": {
+      "summary": "Elegante, amplio y equipado",
+      "description": "##Motor y rendimiento##\nMotor diésel 1.5 BlueHDi de 131 CV y 300 Nm, con sistema Stop/Start. Tracción delantera y cambio manual de 6 velocidades. Aceleración 0-100 km/h en 10,8 s, velocidad máxima de 192 km/h y consumo WLTP combinado de 5,0 l/100 km.\n\n##Multimedia y conectividad##\n• Pantalla táctil central de 10\" y navegador 3D\n• MirrorScreen con Apple CarPlay y Android Auto\n• Bluetooth con audio en streaming y radio digital\n• 1 USB delantero y 2 USB traseros (solo carga), además de conexión WiFi\n• Reconocimiento de voz\n\n##Confort##\n• 5 plazas y maletero de 520 litros (hasta 1.482 litros con una fila disponible)\n• Depósito de gasóleo de 53 l y AdBlue de 17 l\n• Diámetro de giro entre bordillos de 10,67 m\n\n##Seguridad##\n• Frenos de disco en ambos ejes (delanteros ventilados) y dirección asistida eléctrica\n• Control de descenso de pendientes\n\n##Diseño GT##\nAcabado GT con imagen más refinada y tecnológica, pensado para viajar cómodo con un diésel eficiente y una calidad percibida alta.\n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del modelo se indican con finalidad meramente ejemplificativa, por lo que están sujetos a variaciones y, en consecuencia, no suponen oferta vinculante para AutoVibe. Es posible que el vehículo no esté disponible en su ciudad."
+    },
+    "en": {
+      "summary": "Elegant, spacious and well equipped",
+      "description": "##Engine and performance##\n1.5 BlueHDi diesel engine with 131 hp and 300 Nm, with Stop/Start system. Front-wheel drive and 6-speed manual gearbox. 0-100 km/h in 10.8 s, top speed 192 km/h and combined WLTP consumption of 5.0 l/100 km.\n\n##Multimedia and connectivity##\n• 10\" central touchscreen and 3D navigation\n• MirrorScreen with Apple CarPlay and Android Auto\n• Bluetooth with audio streaming and digital radio\n• 1 front USB and 2 rear USB ports (charging only), plus WiFi connection\n• Voice recognition\n\n##Comfort##\n• 5 seats and 520-litre boot (up to 1,482 litres with one row of seats in use)\n• 53 l diesel tank and 17 l AdBlue tank\n• Turning circle between kerbs of 10.67 m\n\n##Safety##\n• Disc brakes on both axles (ventilated at the front) and electric power steering\n• Hill descent control\n\n##Design GT##\nGT trim with a more refined and technological image, designed for comfortable travel with an efficient diesel and high perceived quality.\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "Елегантний, просторий і добре оснащений",
+      "description": "##Двигун і динаміка##\nДизельний двигун 1.5 BlueHDi потужністю 131 к. с. і 300 Нм, система Stop/Start. Передній привід і 6-ступенева механічна коробка передач. Розгін 0-100 км/год за 10,8 с, максимальна швидкість 192 км/год, змішана витрата WLTP 5,0 л/100 км.\n\n##Мультимедіа та підключення##\n• Центральний сенсорний екран 10\" і 3D-навігація\n• MirrorScreen з Apple CarPlay та Android Auto\n• Bluetooth із потоковим аудіо та цифрове радіо\n• 1 роз’єм USB спереду та 2 ззаду (лише зарядка), а також підключення WiFi\n• Розпізнавання голосу\n\n##Комфорт##\n• 5 місць і багажник 520 літрів (до 1482 літрів з одним рядом сидінь)\n• Дизельний бак 53 л і бак AdBlue 17 л\n• Діаметр розвороту між бордюрами 10,67 м\n\n##Безпека##\n• Дискові гальма на обох осях (передні вентильовані) та електропідсилювач керма\n• Контроль спуску зі схилу\n\n##Дизайн GT##\nКомплектація GT з вишуканішим і технологічнішим образом, для комфортних поїздок з економічним дизелем і високим відчуттям якості.\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "Элегантный, просторный и хорошо оснащённый",
+      "description": "##Двигатель и динамика##\nДизельный двигатель 1.5 BlueHDi мощностью 131 л. с. и 300 Нм, система Stop/Start. Передний привод и 6-ступенчатая механическая коробка передач. Разгон 0-100 км/ч за 10,8 с, максимальная скорость 192 км/ч, смешанный расход WLTP 5,0 л/100 км.\n\n##Мультимедиа и подключения##\n• Центральный сенсорный экран 10\" и 3D-навигация\n• MirrorScreen с Apple CarPlay и Android Auto\n• Bluetooth с потоковым аудио и цифровое радио\n• 1 разъём USB спереди и 2 сзади (только зарядка), а также подключение WiFi\n• Распознавание голоса\n\n##Комфорт##\n• 5 мест и багажник 520 литров (до 1482 литров с одним рядом сидений)\n• Дизельный бак 53 л и бак AdBlue 17 л\n• Диаметр разворота между бордюрами 10,67 м\n\n##Безопасность##\n• Дисковые тормоза на обеих осях (передние вентилируемые) и электроусилитель руля\n• Контроль спуска со склона\n\n##Дизайн GT##\nКомплектация GT с более изысканным и технологичным образом, для комфортных поездок с экономичным дизелем и высоким ощущением качества.\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "Group_97_0d7f851255.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "compra": {
+        "file": "Group_143_7092ae6a87.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "empresas": {
+        "file": "Group_122_9a743edff6.png",
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "gallery": [
+      {
+        "file": "Mask_group_a6a4531214.png",
+        "width": 1264,
+        "height": 706
+      },
+      {
+        "file": "Mask_group_1_7bc84d3087.png",
+        "width": 1136,
+        "height": 848
+      },
+      {
+        "file": "Mask_group_2_eca85e6b62.png",
+        "width": 1136,
+        "height": 848
+      },
+      {
+        "file": "Mask_group_3_1014990637.png",
+        "width": 1136,
+        "height": 848
+      }
+    ]
+  },
+  "updated": "2026-04-29"
+}

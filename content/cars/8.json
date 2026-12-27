@@ -1,0 +1,93 @@
+{
+  "id": 8,
+  "status": "published",
+  "placeholder": true,
+  "name": "Iveco Daily",
+  "brand": "Iveco",
+  "model": "Iveco Daily 35S16",
+  "category": "suv",
+  "location": "Valencia",
+  "featured": false,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": true
+  },
+  "prices": {
+    "subscriptionBase": 889,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 120,
+    "purchase": 19900,
+    "financing": [
+      {
+        "months": 120,
+        "monthly": 309,
+        "total": 28000
+      }
+    ],
+    "minMonths": 1
+  },
+  "texts": {
+    "es": {
+      "summary": "Furgón 3,5T fuerte y listo",
+      "description": "##Motor y rendimiento##\nMotor diésel 2.286 cc con 156 CV y 350 Nm. Cambio manual de 6 velocidades y tracción trasera. Consumo combinado 7,8 l/100 km y CO₂ 205 g/km.\n\n##Multimedia y conectividad##\nNo se detalla.\n\n##Confort##\n• Cabina de 3 plazas\n• Depósito de 90 litros\n• Medidas (configuración 4100 H2): 7.168 mm de largo, 2.010 mm de ancho y 2.580 mm de alto\n• MMA 3.500 kg y carga máxima 1.175 kg\n\n##Seguridad##\n• ESP y ABS\n• ASR, HBA y Hill Holder\n\n##Diseño##\nVehículo de trabajo puro: cabina funcional y base pensada para carga, con tracción trasera para mejorar la motricidad cuando vas cargado.\n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del modelo se indican con finalidad meramente ejemplificativa, por lo que están sujetos a variaciones y, en consecuencia, no suponen oferta vinculante para AutoVibe. Es posible que el vehículo no esté disponible en su ciudad."
+    },
+    "en": {
+      "summary": "3.5 t van, strong and ready",
+      "description": "##Engine and performance##\n2,286 cc diesel engine with 156 hp and 350 Nm. 6-speed manual gearbox and rear-wheel drive. Combined consumption 7.8 l/100 km and CO₂ 205 g/km.\n\n##Multimedia and connectivity##\nNot specified.\n\n##Comfort##\n• Cab with 3 seats\n• 90-litre tank\n• Dimensions (4100 H2 configuration): 7,168 mm long, 2,010 mm wide and 2,580 mm high\n• Maximum authorised mass 3,500 kg and maximum payload 1,175 kg\n\n##Safety##\n• ESP and ABS\n• ASR, HBA and Hill Holder\n\n##Design##\nA pure work vehicle: functional cab and a base designed for loads, with rear-wheel drive for better traction when you are loaded.\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "Фургон 3,5 т, потужний і готовий до роботи",
+      "description": "##Двигун і динаміка##\nДизельний двигун 2286 см³ потужністю 156 к. с. і 350 Нм. 6-ступенева механічна коробка передач і задній привід. Змішана витрата 7,8 л/100 км і CO₂ 205 г/км.\n\n##Мультимедіа та підключення##\nНе вказано.\n\n##Комфорт##\n• Кабіна на 3 місця\n• Бак 90 літрів\n• Розміри (конфігурація 4100 H2): довжина 7168 мм, ширина 2010 мм і висота 2580 мм\n• Повна маса 3500 кг і максимальне навантаження 1175 кг\n\n##Безпека##\n• ESP та ABS\n• ASR, HBA та Hill Holder\n\n##Дизайн##\nСправжній робочий автомобіль: функціональна кабіна та база, розрахована на вантаж, із заднім приводом для кращої тяги під навантаженням.\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "Фургон 3,5 т, мощный и готовый к работе",
+      "description": "##Двигатель и динамика##\nДизельный двигатель 2286 см³ мощностью 156 л. с. и 350 Нм. 6-ступенчатая механическая коробка передач и задний привод. Смешанный расход 7,8 л/100 км и CO₂ 205 г/км.\n\n##Мультимедиа и подключения##\nНе указано.\n\n##Комфорт##\n• Кабина на 3 места\n• Бак 90 литров\n• Размеры (конфигурация 4100 H2): длина 7168 мм, ширина 2010 мм и высота 2580 мм\n• Полная масса 3500 кг и максимальная нагрузка 1175 кг\n\n##Безопасность##\n• ESP и ABS\n• ASR, HBA и Hill Holder\n\n##Дизайн##\nНастоящий рабочий автомобиль: функциональная кабина и база, рассчитанная на груз, с задним приводом для лучшей тяги при загрузке.\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "Group_103_0d1daf5030.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "compra": {
+        "file": "Group_140_3649ade105.png",
+        "width": 2048,
+        "height": 2048
+      },
+      "empresas": {
+        "file": "Group_119_aed78c2d09.png",
+        "width": 2048,
+        "height": 2048
+      }
+    },
+    "gallery": [
+      {
+        "file": "Mask_group_75378aea1d.png",
+        "width": 1920,
+        "height": 1072
+      },
+      {
+        "file": "Mask_group_1_33160eeea9.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "Mask_group_2_0711edfc8c.png",
+        "width": 1920,
+        "height": 1433
+      },
+      {
+        "file": "Mask_group_3_b11f7663c2.png",
+        "width": 1920,
+        "height": 1433
+      }
+    ]
+  },
+  "updated": "2026-04-29"
+}

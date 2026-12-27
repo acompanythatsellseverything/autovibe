@@ -1,0 +1,96 @@
+{
+  "id": 13,
+  "status": "published",
+  "placeholder": true,
+  "name": "Toyota Auris",
+  "brand": "Toyota",
+  "model": "Toyota Auris HEV 1.8 Gasolina 2018",
+  "category": "hatchback",
+  "location": "Valencia",
+  "featured": false,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": true
+  },
+  "prices": {
+    "subscriptionBase": 409,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 65,
+    "purchase": 16500,
+    "financing": [
+      {
+        "months": 120,
+        "monthly": 199,
+        "total": 16500
+      }
+    ],
+    "minMonths": 1
+  },
+  "texts": {
+    "es": {
+      "summary": "Híbrido suave, silencioso y ahorrador",
+      "description": "##Motor y rendimiento##\nSistema híbrido con motor gasolina 1.8 y cambio automático e‑CVT, con potencia combinada de 136 CV. Aceleración 0-100 km/h en 10,9 s y velocidad máxima de 180 km/h.\n\n##Multimedia y conectividad##\n• Pantalla táctil de 7\"\n\n##Confort##\n• 5 plazas y 5 puertas\n• Maletero de 360 litros\n\n##Seguridad##\n• Toyota Safety Sense\n• Tracción delantera\n\n##Diseño##\nCompacto discreto y práctico, con conducción muy fluida en ciudad y enfoque claro en eficiencia.\n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del modelo se indican con finalidad meramente ejemplificativa, por lo que están sujetos a variaciones y, en consecuencia, no suponen oferta vinculante para AutoVibe. Es posible que el vehículo no esté disponible en su ciudad."
+    },
+    "en": {
+      "summary": "Smooth, quiet and economical hybrid",
+      "description": "##Engine and performance##\nHybrid system with 1.8 petrol engine and e‑CVT automatic gearbox, with a combined output of 136 hp. 0-100 km/h in 10.9 s and top speed 180 km/h.\n\n##Multimedia and connectivity##\n• 7\" touchscreen\n\n##Comfort##\n• 5 seats and 5 doors\n• 360-litre boot\n\n##Safety##\n• Toyota Safety Sense\n• Front-wheel drive\n\n##Design##\nDiscreet and practical compact car, with a very smooth drive in the city and a clear focus on efficiency.\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "model": "Toyota Auris HEV 1.8 Petrol 2018",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "Плавний, тихий та економічний гібрид",
+      "description": "##Двигун і динаміка##\nГібридна система з бензиновим двигуном 1.8 та автоматичною коробкою передач e‑CVT, сукупна потужність 136 к. с. Розгін 0-100 км/год за 10,9 с і максимальна швидкість 180 км/год.\n\n##Мультимедіа та підключення##\n• Сенсорний екран 7\"\n\n##Комфорт##\n• 5 місць і 5 дверей\n• Багажник 360 літрів\n\n##Безпека##\n• Toyota Safety Sense\n• Передній привід\n\n##Дизайн##\nСтриманий і практичний компактний автомобіль із дуже плавним ходом у місті та явним акцентом на економічність.\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "model": "Toyota Auris HEV 1.8, бензин, 2018",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "Плавный, тихий и экономичный гибрид",
+      "description": "##Двигатель и динамика##\nГибридная система с бензиновым двигателем 1.8 и автоматической коробкой передач e‑CVT, совокупная мощность 136 л. с. Разгон 0-100 км/ч за 10,9 с и максимальная скорость 180 км/ч.\n\n##Мультимедиа и подключения##\n• Сенсорный экран 7\"\n\n##Комфорт##\n• 5 мест и 5 дверей\n• Багажник 360 литров\n\n##Безопасность##\n• Toyota Safety Sense\n• Передний привод\n\n##Дизайн##\nСдержанный и практичный компактный автомобиль с очень плавным ходом в городе и явным упором на экономичность.\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "model": "Toyota Auris HEV 1.8, бензин, 2018",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "Group_90_5fdb8797f0.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "compra": {
+        "file": "Group_150_d9a8eca841.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "empresas": {
+        "file": "Group_129_8baf1c9f3e.png",
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "gallery": [
+      {
+        "file": "Mask_group_c744c306a2.png",
+        "width": 1264,
+        "height": 706
+      },
+      {
+        "file": "Mask_group_1_1277417367.png",
+        "width": 1136,
+        "height": 848
+      },
+      {
+        "file": "Mask_group_2_81783c5774.png",
+        "width": 1136,
+        "height": 848
+      },
+      {
+        "file": "Mask_group_3_396c074c4c.png",
+        "width": 1136,
+        "height": 848
+      }
+    ]
+  },
+  "updated": "2026-04-29"
+}

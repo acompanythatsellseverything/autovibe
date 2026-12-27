@@ -1,0 +1,93 @@
+{
+  "id": 14,
+  "status": "published",
+  "placeholder": true,
+  "name": "Citroën C4",
+  "brand": "Citroën",
+  "model": "Citroën C4 PureTech 130",
+  "category": "suv",
+  "location": "Valencia",
+  "featured": false,
+  "offers": {
+    "suscripcion": true,
+    "compra": true,
+    "empresas": true
+  },
+  "prices": {
+    "subscriptionBase": 469,
+    "subscriptionDiscount": 0,
+    "dailyInclVat": 60,
+    "purchase": 14900,
+    "financing": [
+      {
+        "months": 120,
+        "monthly": 179,
+        "total": 14900
+      }
+    ],
+    "minMonths": 1
+  },
+  "texts": {
+    "es": {
+      "summary": "Crossover cómodo y con buen empuje",
+      "description": "##Motor y rendimiento##\nMotor gasolina 1.2 PureTech turbo de 3 cilindros (1.199 cm³) con 130 CV y 230 Nm, con sistema Stop&Start. Tracción delantera y cambio manual de 6 velocidades. 0-100 km/h en 9,2 s y velocidad máxima de 200 km/h.\n\n##Multimedia y conectividad##\nNo se detalla.\n\n##Confort##\n• Compacto 5 puertas con enfoque crossover\n• Maletero de 380 litros\n\n##Seguridad##\nNo se detalla.\n\n##Diseño##\nEstética tipo crossover con postura de conducción más alta y línea moderna enfocada a comodidad y versatilidad.\n\n*La imagen mostrada es un ejemplo del modelo y puede no coincidir con el que se entrega al cliente. El acabado y equipamiento del modelo se indican con finalidad meramente ejemplificativa, por lo que están sujetos a variaciones y, en consecuencia, no suponen oferta vinculante para AutoVibe. Es posible que el vehículo no esté disponible en su ciudad."
+    },
+    "en": {
+      "summary": "Comfortable crossover with good pull",
+      "description": "##Engine and performance##\n1.2 PureTech 3-cylinder turbo petrol engine (1,199 cm³) with 130 hp and 230 Nm, with Stop&Start system. Front-wheel drive and 6-speed manual gearbox. 0-100 km/h in 9.2 s and top speed 200 km/h.\n\n##Multimedia and connectivity##\nNot specified.\n\n##Comfort##\n• 5-door compact with a crossover approach\n• 380-litre boot\n\n##Safety##\nNot specified.\n\n##Design##\nCrossover look with a higher driving position and a modern line focused on comfort and versatility.\n\n*The picture shows an example of the model and may differ from the vehicle delivered to the customer. The trim and equipment of the model are given for illustration only, so they are subject to variation and, consequently, are not a binding offer by AutoVibe. The vehicle may not be available in your city.",
+      "updated": "2026-12-27"
+    },
+    "uk": {
+      "summary": "Зручний кросовер із хорошою тягою",
+      "description": "##Двигун і динаміка##\n3-циліндровий бензиновий турбодвигун 1.2 PureTech (1199 см³) потужністю 130 к. с. і 230 Нм, система Stop&Start. Передній привід і 6-ступенева механічна коробка передач. 0-100 км/год за 9,2 с і максимальна швидкість 200 км/год.\n\n##Мультимедіа та підключення##\nНе вказано.\n\n##Комфорт##\n• Компактний 5-дверний автомобіль у стилі кросовера\n• Багажник 380 літрів\n\n##Безпека##\nНе вказано.\n\n##Дизайн##\nВигляд кросовера з вищою посадкою та сучасними лініями, орієнтований на комфорт та універсальність.\n\n*На зображенні показано приклад моделі, він може не збігатися з автомобілем, який отримає клієнт. Комплектацію та оснащення моделі вказано лише для прикладу, тому вони можуть відрізнятися і, відповідно, не є обов’язковою пропозицією AutoVibe. Можливо, автомобіль недоступний у вашому місті.",
+      "updated": "2026-12-27"
+    },
+    "ru": {
+      "summary": "Удобный кроссовер с хорошей тягой",
+      "description": "##Двигатель и динамика##\n3-цилиндровый бензиновый турбодвигатель 1.2 PureTech (1199 см³) мощностью 130 л. с. и 230 Нм, система Stop&Start. Передний привод и 6-ступенчатая механическая коробка передач. 0-100 км/ч за 9,2 с и максимальная скорость 200 км/ч.\n\n##Мультимедиа и подключения##\nНе указано.\n\n##Комфорт##\n• Компактный 5-дверный автомобиль в стиле кроссовера\n• Багажник 380 литров\n\n##Безопасность##\nНе указано.\n\n##Дизайн##\nОблик кроссовера с более высокой посадкой и современными линиями, ориентированный на комфорт и универсальность.\n\n*На изображении показан пример модели, он может не совпадать с автомобилем, который получит клиент. Комплектация и оснащение модели указаны только для примера, поэтому могут отличаться и, соответственно, не являются обязывающей офертой AutoVibe. Возможно, автомобиль недоступен в вашем городе.",
+      "updated": "2026-12-27"
+    }
+  },
+  "pictures": {
+    "covers": {
+      "suscripcion": {
+        "file": "Group_91_c38c49ac55.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "compra": {
+        "file": "Group_147_52e11bedf6.png",
+        "width": 1024,
+        "height": 1024
+      },
+      "empresas": {
+        "file": "Group_126_270699413d.png",
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    "gallery": [
+      {
+        "file": "Mask_group_52e5299105.png",
+        "width": 1264,
+        "height": 706
+      },
+      {
+        "file": "Mask_group_1_e9ac08a4e0.png",
+        "width": 1136,
+        "height": 848
+      },
+      {
+        "file": "Mask_group_2_49bcfb9be8.png",
+        "width": 1136,
+        "height": 848
+      },
+      {
+        "file": "Mask_group_3_06c70f5597.png",
+        "width": 1136,
+        "height": 848
+      }
+    ]
+  },
+  "updated": "2026-04-29"
+}
