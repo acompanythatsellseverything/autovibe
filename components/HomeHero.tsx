@@ -16,7 +16,7 @@ export default function HomeHero() {
           {t('home.hero.subtitle')}
         </p>
         <Link
-          href="/empresas"
+          href="/suscripcion"
           className="inline-block rounded-2xl sm:rounded-3xl bg-[#603361] px-6 sm:px-8 py-2 sm:py-3 text-[16px] sm:text-[18px] md:text-[20px] font-normal leading-[100%] tracking-[0%] text-white transition-colors hover:bg-[#4D2850]"
         >
           {t('home.hero.verCoches')}
