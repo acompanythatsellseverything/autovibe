@@ -22,7 +22,7 @@ export default async function SuscripcionPage() {
   const { h1, opening, jump, sections, links } = pageTexts('suscripcion', locale);
   const whatYouBring = sections.find(({ rule }) => rule);
   const intro = (
-    <p className="mx-auto mt-3 max-w-3xl text-sm leading-5 text-gray-900 md:mt-5 md:text-lg md:leading-relaxed">
+    <p className="mx-auto mt-3 max-w-3xl text-[15px] leading-[22px] text-gray-900 md:mt-5 md:text-lg md:leading-relaxed">
       {opening}{' '}
       <a href={`#${whatYouBring?.id}`} className="font-medium text-[#603361] underline underline-offset-2 hover:text-[#4D2850]">{jump}</a>
     </p>

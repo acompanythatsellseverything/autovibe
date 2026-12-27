@@ -34,7 +34,7 @@ export default async function ValenciaPage() {
       <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         <Breadcrumb trail={trail} />
         <div className="mx-auto mb-8 max-w-3xl text-center">
-          <h1 className="mb-4 text-[28px] font-medium leading-tight text-gray-900 md:text-[40px]">{h1}</h1>
+          <h1 className="mb-4 text-balance text-[28px] font-medium leading-tight text-gray-900 md:text-[40px]">{h1}</h1>
           <p className="text-base font-light leading-relaxed text-black md:text-[22px] md:leading-relaxed">{opening}</p>
         </div>
         <MonthlyCars cars={monthlyCardsIn('Valencia', locale)} {...list} />

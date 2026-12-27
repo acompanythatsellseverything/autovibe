@@ -36,7 +36,7 @@ export default async function RequisitosPage() {
       <main className="px-4 py-8 sm:px-6 lg:px-8 lg:py-12">
         <div className="mx-auto max-w-2xl">
           <Breadcrumb trail={trail} />
-          <h1 className="mb-5 text-[28px] font-medium leading-tight text-gray-900 md:text-[40px]">{h1}</h1>
+          <h1 className="mb-5 text-balance text-[28px] font-medium leading-tight text-gray-900 md:text-[40px]">{h1}</h1>
           <p className="mb-6 text-lg font-light leading-relaxed text-black md:text-[22px] md:leading-relaxed">{opening}</p>
           <div className="mb-4 flex flex-col gap-3 sm:flex-row">
             <WhatsAppButton placement="guide">{button}</WhatsAppButton>
