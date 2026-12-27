@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next';
 import { SITE_URL } from '@/lib/seo';
 
 const AI_BOTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended', 'YandexBot', 'Bingbot'];
-const DISALLOW = ['/api/', '/studio', '/success', '/es/success', '/en/success', '/uk/success', '/ru/success'];
+const DISALLOW = ['/api/', '/success', '/es/success', '/en/success', '/uk/success', '/ru/success'];
 
 export default function robots(): MetadataRoute.Robots {
   return {
