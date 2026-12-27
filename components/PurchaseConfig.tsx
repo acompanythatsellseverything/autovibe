@@ -180,7 +180,7 @@ export default function PurchaseConfig({ car }: PurchaseConfigProps) {
                     >
                       <div className="font-bold mb-1">{t('carPage.financiacion')}</div>
                       <div className="text-xs">
-                        {financing.length > 0 && <>{t('carPage.desde')} {financing[0].monthly}€/{t('carPage.mes')}</>}
+                        {financing.length > 0 && <>{t('carPage.desde')} {financing[0].monthly}{`€/${t('carPage.mes')}`}</>}
                       </div>
                     </button>
                   </div>
@@ -207,7 +207,7 @@ export default function PurchaseConfig({ car }: PurchaseConfigProps) {
                         >
                           <div>{option.months} {option.months === 1 ? t('carPage.mes') : t('carPage.meses')}</div>
                           <div className="text-[10px] mt-1">
-                            {option.monthly}€/{t('carPage.mes')}
+                            {option.monthly}{`€/${t('carPage.mes')}`}
                           </div>
                         </button>
                       ))}
