@@ -1,0 +1,68 @@
+// Checks a running site from the outside, without a browser: node ops/check-site.mjs http://127.0.0.1:3002
+// Used by release.sh before and after switching. Ends with 1 when something is wrong.
+const base = (process.argv[2] ?? 'http://127.0.0.1:3001').replace(/\/$/, '');
+const PUBLIC = 'https://autovibe.es';
+const LANGUAGES = ['es', 'en', 'uk', 'ru'];
+const OFFERS = ['suscripcion', 'compra', 'empresas'];
+const AGENTS = [
+  'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36',
+  'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)',
+];
+const problems = [];
+const problem = (text) => problems.push(text);
+const get = (path, agent = AGENTS[0]) => fetch(base + path, { redirect: 'manual', headers: { 'user-agent': agent } });
+const all = (text, pattern) => [...text.matchAll(pattern)].map((m) => m[1]);
+
+async function inGroups(items, size, work) {
+  const queue = [...items];
+  await Promise.all(Array.from({ length: size }, async () => { for (let item; (item = queue.shift()) !== undefined; ) await work(item); }));
+}
+
+const sitemap = await (await get('/sitemap.xml')).text();
+const addresses = all(sitemap, /<loc>([^<]+)<\/loc>/g);
+if (addresses.length < 32) problem(`the sitemap has only ${addresses.length} addresses`);
+const pages = new Map();
+const pictures = new Set();
+
+await inGroups(addresses, 8, async (address) => {
+  const path = address.slice(PUBLIC.length) || '/';
+  for (const [n, agent] of AGENTS.entries()) {
+    const answer = await get(path, agent);
+    const html = await answer.text();
+    if (answer.status !== 200) { problem(`${path} answers ${answer.status}`); continue; }
+    const head = html.slice(0, html.indexOf('</head>'));
+    const canonical = all(html, /<link rel="canonical" href="([^"]+)"/g);
+    if (canonical.length !== 1 || !head.includes('rel="canonical"') || canonical[0].replace(/\/$/, '') !== address.replace(/\/$/, '')) problem(`${path}: canonical ${canonical.join(', ') || 'missing'}`);
+    const languages = all(head, /<link rel="alternate" hrefLang="([^"]+)"/gi);
+    if (languages.join() !== [...LANGUAGES, 'x-default'].join()) problem(`${path}: language links ${languages.join() || 'missing'}`);
+    if (!/<title>[^<]{5,}<\/title>/.test(head)) problem(`${path}: no title in the head`);
+    if (/<meta name="robots"[^>]*noindex/.test(html)) problem(`${path}: closed to search engines`);
+    if (/strapi|api\.autovibe\.es|localhost:1337/i.test(html)) problem(`${path}: names Strapi or its address`);
+    if (n === 0) {
+      pages.set(path, html);
+      // The sizes that phones and usual screens ask for. Asking once also prepares them for the first visitor
+      all(html, /(\/_next\/image\?url=[^ "]*media%2Fcars[^ "]*&amp;w=(?:640|828|1200)&amp;q=\d+)/g).forEach((p) => pictures.add(p.replaceAll('&amp;', '&')));
+    }
+  }
+});
+
+for (const language of LANGUAGES) for (const offer of OFFERS) {
+  const list = pages.get(`/${language}/${offer}`) ?? '';
+  const offered = [...pages.keys()].filter((path) => path.startsWith(`/${language}/${offer}/cars/`));
+  const linked = new Set(all(list, /href="([^"]+)"/g).filter((href) => href.includes('/cars/')));
+  for (const path of offered) if (!linked.has(path)) problem(`/${language}/${offer} does not link ${path}`);
+  for (const path of linked) if (!offered.includes(path)) problem(`/${language}/${offer} links ${path}, which is not on offer`);
+  const missing = await get(`/${language}/${offer}/cars/999999`);
+  const text = await missing.text();
+  if (missing.status !== 404 || !text.includes(`<html lang="${language}"`) || !/<h1/.test(text)) problem(`missing car, ${language} ${offer}: answers ${missing.status} or without a page in its language`);
+}
+
+await inGroups(pictures, 4, async (path) => {
+  const answer = await get(path);
+  const size = (await answer.arrayBuffer()).byteLength;
+  if (answer.status !== 200 || size < 500) problem(`picture ${path} answers ${answer.status}, ${size} bytes`);
+});
+
+for (const text of problems.sort()) console.error(`- ${text}`);
+console.log(`${addresses.length} addresses, ${pictures.size} pictures, ${problems.length} problems`);
+process.exit(problems.length ? 1 : 0);
