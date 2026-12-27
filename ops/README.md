@@ -53,6 +53,8 @@ tmux new-session -d -s release '/root/autovibe-releases/current/ops/release.sh m
 
    It copies the old pictures to `/var/www/autovibe-media`, installs both web server files, tests every old picture address, archives the complete Strapi folder with its database, the settings and the web server files under `/root/backups/`, checks the archive, and only then deletes the process, the folder and the two Strapi settings. It prints the archive folder. When something fails before the deletion, it puts the old web server files back and starts Strapi again.
 
+   Kept on the server until 10 January 2027, readable by root only: the archive folder that the script prints, and `/root/backups/2026-12-27-previous-website-4437636` with the complete previous website (commit 4437636, built). `release.sh` deletes only old folders in `/root/autovibe-releases`, never these two or `/root/autovibe`. Each folder has a note with the way back.
+
    Way back within 14 days: `strapi-off.sh undo <archive folder>`, then `release.sh back` for the old pages. Without `undo`, `release.sh back` refuses to go to the version that needs Strapi. Delete the archive after 14 days, by hand.
 
 ## Test before a server change
