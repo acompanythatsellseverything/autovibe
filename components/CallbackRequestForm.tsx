@@ -51,7 +51,7 @@ export default function CallbackRequestForm({ isOpen, onClose }: Props) {
     const trimName = name.trim();
     const trimPhone = phone.trim();
     if (!trimName || !trimPhone) {
-      setErrorText('Nombre y teléfono son obligatorios');
+      setErrorText(t('formMessages.required'));
       setStatus('error');
       return;
     }
@@ -66,12 +66,7 @@ export default function CallbackRequestForm({ isOpen, onClose }: Props) {
           phone: trimPhone,
         }),
       });
-      const data = await res.json();
-      if (!res.ok) {
-        setErrorText(data.error || 'Error al enviar');
-        setStatus('error');
-        return;
-      }
+      if (!res.ok) throw new Error(`send-callback-request answers ${res.status}`);
       trackLead({
         lead_type: 'callback',
         form_name: 'callback_request',
@@ -82,7 +77,7 @@ export default function CallbackRequestForm({ isOpen, onClose }: Props) {
       setName('');
       setPhone('');
     } catch {
-      setErrorText('Error de conexión');
+      setErrorText(t('formMessages.failed'));
       setStatus('error');
     }
   };

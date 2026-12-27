@@ -11,6 +11,12 @@ export const translations = {
       llamaMe: 'Llama me!',
       miCuenta: 'Mi Cuenta',
     },
+    // Shown by all enquiry forms
+    formMessages: {
+      required: 'Por favor, completa los campos obligatorios (Nombre y Teléfono)',
+      email: 'Por favor, introduce un email válido',
+      failed: 'No hemos podido enviar tu solicitud. Tus datos siguen en el formulario: inténtalo de nuevo, escríbenos por WhatsApp o llámanos al +34 613 29 56 10.',
+    },
     callbackRequest: {
       title: 'Solicitar llamada',
       name: 'Nombre',
@@ -474,6 +480,12 @@ export const translations = {
       elClub: 'The Club',
       llamaMe: 'Call me!',
       miCuenta: 'My Account',
+    },
+    // Shown by all enquiry forms
+    formMessages: {
+      required: 'Please fill in the required fields (name and phone).',
+      email: 'Please enter a valid email address.',
+      failed: 'We could not send your request. Your details are still in the form: try again, write to us on WhatsApp or call +34 613 29 56 10.',
     },
     callbackRequest: {
       title: 'Request a call',
@@ -939,6 +951,12 @@ export const translations = {
       llamaMe: 'Зателефонуй!',
       miCuenta: 'Мій акаунт',
     },
+    // Shown by all enquiry forms
+    formMessages: {
+      required: 'Будь ласка, заповніть обов’язкові поля (ім’я та телефон).',
+      email: 'Будь ласка, введіть правильну адресу електронної пошти.',
+      failed: 'Не вдалося надіслати заявку. Ваші дані залишилися у формі: спробуйте ще раз, напишіть нам у WhatsApp або зателефонуйте за номером +34 613 29 56 10.',
+    },
     callbackRequest: {
       title: 'Запросити дзвінок',
       name: "Ім'я",
@@ -1402,6 +1420,12 @@ export const translations = {
       elClub: 'Клуб',
       llamaMe: 'Перезвоните мне!',
       miCuenta: 'Мой аккаунт',
+    },
+    // Shown by all enquiry forms
+    formMessages: {
+      required: 'Пожалуйста, заполните обязательные поля (имя и телефон).',
+      email: 'Пожалуйста, введите правильный адрес электронной почты.',
+      failed: 'Не удалось отправить заявку. Ваши данные остались в форме: попробуйте ещё раз, напишите нам в WhatsApp или позвоните по номеру +34 613 29 56 10.',
     },
     callbackRequest: {
       title: 'Заказать звонок',

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { sendServerEvent, hashForMeta } from '@/lib/analytics/server';
 import { generateEventId } from '@/lib/analytics/event-id';
+import { metaPhone } from '@/lib/phone';
 import { telegramText } from '@/lib/telegram';
 
 // Helper function to send message to Telegram
@@ -186,9 +187,9 @@ export async function POST(request: NextRequest) {
             subject: subject,
             text: emailBody,
           }),
-        });
+        }).catch(() => undefined);
 
-        if (resendResponse.ok) {
+        if (resendResponse?.ok) {
           emailSent = true;
         }
       }
@@ -216,12 +217,18 @@ export async function POST(request: NextRequest) {
               },
             ],
           }),
-        });
+        }).catch(() => undefined);
 
-        if (sendgridResponse.ok) {
+        if (sendgridResponse?.ok) {
           emailSent = true;
         }
       }
+    }
+
+    // Nobody received it: the form keeps the entries and names another way to reach us
+    if (!telegramSent && !emailSent) {
+      console.error('Enquiry not delivered, neither by Telegram nor by email');
+      return NextResponse.json({ error: 'No se pudo enviar. Intenta más tarde.' }, { status: 502 });
     }
 
     // Send Meta CAPI Lead event (server-side, best-effort)
@@ -239,7 +246,7 @@ export async function POST(request: NextRequest) {
     };
 
     if (phone) {
-      userData.ph = await hashForMeta(phone.replace(/\s+/g, ''));
+      userData.ph = await hashForMeta(metaPhone(phone));
     }
     if (email?.trim()) {
       userData.em = await hashForMeta(email.trim());
@@ -262,33 +269,16 @@ export async function POST(request: NextRequest) {
       },
     }).catch(() => {});
 
-    // Return success if at least one method worked (Telegram or Email)
-    if (telegramSent || emailSent) {
-      return NextResponse.json({
-        success: true,
-        message: 'Solicitud enviada correctamente',
-        telegram: telegramSent,
-        email: emailSent,
-      });
-    }
-
-    // Fallback: Log to console if no service is configured
-    console.log('=== FORM SUBMISSION ===');
-    console.log('Type:', type || 'suscripcion');
-    console.log('Car:', carName);
-    console.log('Data:', JSON.stringify(data, null, 2));
-    console.log('======================');
-    
-    return NextResponse.json(
-      { 
-        message: 'No notification service configured. Data logged to console. Please set up TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID, or email service.',
-        success: true 
-      },
-      { status: 200 }
-    );
+    return NextResponse.json({
+      success: true,
+      message: 'Solicitud enviada correctamente',
+      telegram: telegramSent,
+      email: emailSent,
+    });
 
   } catch (error) {
-    console.error('Error sending email:', error);
+    // The message of a JSON error quotes the request, so only its kind goes to the log
+    console.error('Error sending enquiry:', error instanceof Error ? error.name : typeof error);
     return NextResponse.json(
       { error: (error instanceof Error && error.message) || 'Error al enviar el email' },
       { status: 500 }

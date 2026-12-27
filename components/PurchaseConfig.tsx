@@ -1,9 +1,10 @@
 'use client';
 
 import { useState } from 'react';
-import Image from 'next/image';
 import { useI18n } from '@/lib/i18n/context';
+import PhoneInput from '@/components/PhoneInput';
 import { trackLead } from '@/lib/analytics/events';
+import { fullPhone } from '@/lib/phone';
 import type { CarPageData } from '@/lib/cars/catalogue';
 
 interface PurchaseConfigProps {
@@ -42,27 +43,19 @@ export default function PurchaseConfig({ car }: PurchaseConfigProps) {
     setIsFlipped(true);
   };
 
-  // Handle phone input change
-  const handlePhoneChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const value = e.target.value;
-    let cleanValue = value.replace(/^\+34\s*/, '').replace(/[^\d\s]/g, '');
-    cleanValue = cleanValue.slice(0, 12);
-    setFormData({ ...formData, phone: cleanValue });
-  };
-
   // Handle form submission
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
 
-    if (!formData.name.trim() || !formData.phone.trim()) {
-      alert('Por favor, completa los campos obligatorios (Nombre y Teléfono)');
+    if (!formData.name.trim() || !/\d/.test(formData.phone)) {
+      alert(t('formMessages.required'));
       return;
     }
 
     if (formData.email.trim()) {
       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
       if (!emailRegex.test(formData.email.trim())) {
-        alert('Por favor, introduce un email válido');
+        alert(t('formMessages.email'));
         return;
       }
     }
@@ -82,7 +75,7 @@ export default function PurchaseConfig({ car }: PurchaseConfigProps) {
           installmentMonths: purchaseOption === 'installment' ? selectedInstallmentMonths : undefined,
           monthlyPayment: monthlyPayment,
           name: formData.name,
-          phone: `+34 ${formData.phone.trim()}`,
+          phone: fullPhone(formData.phone),
           email: formData.email.trim() || undefined,
           type: 'compra',
         }),
@@ -104,7 +97,7 @@ export default function PurchaseConfig({ car }: PurchaseConfigProps) {
       setIsSubmitted(true);
     } catch (error) {
       console.error('Error submitting form:', error);
-      alert('Hubo un error al enviar el formulario. Por favor, inténtalo de nuevo.');
+      alert(t('formMessages.failed'));
     } finally {
       setIsSubmitting(false);
     }
@@ -395,35 +388,7 @@ export default function PurchaseConfig({ car }: PurchaseConfigProps) {
                       {t('carPage.telefono')}
                     </label>
 
-                    <div className="relative">
-                      <div className="absolute left-3 top-1/2 -translate-y-1/2 flex items-center gap-2 pointer-events-none z-10">
-                        <Image
-                          src="/icons/spain.png"
-                          alt="España"
-                          width={24}
-                          height={24}
-                          className="rounded-sm"
-                        />
-                        <span className="text-gray-900 font-medium text-base">
-                          +34
-                        </span>
-                      </div>
-
-                      <input
-                        type="tel"
-                        id="phone"
-                        value={formData.phone}
-                        onChange={handlePhoneChange}
-                        className="w-full p-3 bg-white rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-[#603361]"
-                        style={{
-                          boxShadow: '0 2px 8px rgba(0, 0, 0, 0.1)',
-                          paddingLeft: '82px',
-                        }}
-                        placeholder="123 456 789"
-                        required
-                        disabled={isSubmitting}
-                      />
-                    </div>
+                    <PhoneInput value={formData.phone} onChange={(phone) => setFormData({ ...formData, phone })} disabled={isSubmitting} />
                   </div>
                 </div>
               )}
@@ -479,7 +444,7 @@ export default function PurchaseConfig({ car }: PurchaseConfigProps) {
                   disabled={
                     isSubmitting ||
                     !formData.name.trim() ||
-                    !formData.phone.trim()
+                    !/\d/.test(formData.phone)
                   }
                   className="w-full bg-[#FB3B55] text-white py-4 rounded-3xl font-semibold text-lg hover:bg-[#E02A44] transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
                 >

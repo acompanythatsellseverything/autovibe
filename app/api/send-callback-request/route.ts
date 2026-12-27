@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { sendServerEvent, hashForMeta } from '@/lib/analytics/server';
 import { generateEventId } from '@/lib/analytics/event-id';
+import { metaPhone } from '@/lib/phone';
 import { telegramText } from '@/lib/telegram';
 
 async function sendTelegramMessage(message: string): Promise<boolean> {
@@ -55,6 +56,13 @@ export async function POST(request: NextRequest) {
 
     const sent = await sendTelegramMessage(text);
 
+    if (!sent) {
+      return NextResponse.json(
+        { error: 'No se pudo enviar. Intenta más tarde.' },
+        { status: 502 }
+      );
+    }
+
     // Send Meta CAPI Lead event (server-side, best-effort)
     const eventId = body.event_id || generateEventId();
     const ip = request.headers.get('x-forwarded-for')?.split(',')[0]?.trim()
@@ -70,7 +78,7 @@ export async function POST(request: NextRequest) {
     };
 
     if (phone) {
-      userData.ph = await hashForMeta((phone as string).trim().replace(/\s+/g, ''));
+      userData.ph = await hashForMeta(metaPhone(phone));
     }
 
     sendServerEvent({
@@ -85,19 +93,13 @@ export async function POST(request: NextRequest) {
       },
     }).catch(() => {});
 
-    if (sent) {
-      return NextResponse.json({
-        success: true,
-        message: 'Solicitud enviada. Te llamaremos pronto.',
-      });
-    }
-
-    return NextResponse.json(
-      { error: 'No se pudo enviar. Intenta más tarde.' },
-      { status: 502 }
-    );
+    return NextResponse.json({
+      success: true,
+      message: 'Solicitud enviada. Te llamaremos pronto.',
+    });
   } catch (e) {
-    console.error('send-callback-request error:', e);
+    // The message of a JSON error quotes the request, so only its kind goes to the log
+    console.error('send-callback-request error:', e instanceof Error ? e.name : typeof e);
     return NextResponse.json(
       { error: 'Error al enviar la solicitud' },
       { status: 500 }

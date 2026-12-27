@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { sendServerEvent, hashForMeta } from '@/lib/analytics/server';
+import { metaPhone } from '@/lib/phone';
 
 export async function POST(request: NextRequest) {
   try {
@@ -19,7 +20,7 @@ export async function POST(request: NextRequest) {
     const rawPhone = typeof user_data?.phone === 'string' ? user_data.phone : undefined;
 
     const em = rawEmail ? await hashForMeta(rawEmail) : undefined;
-    const ph = rawPhone ? await hashForMeta(rawPhone.replace(/\D/g, '')) : undefined;
+    const ph = rawPhone ? await hashForMeta(metaPhone(rawPhone)) : undefined;
 
     const enrichedUserData = {
       fbp: user_data?.fbp,
@@ -40,7 +41,7 @@ export async function POST(request: NextRequest) {
 
     return NextResponse.json({ success });
   } catch (error) {
-    console.error('[meta-conversions] Error:', error);
+    console.error('[meta-conversions] Error:', error instanceof Error ? error.name : typeof error);
     return NextResponse.json({ error: 'Internal error' }, { status: 500 });
   }
 }

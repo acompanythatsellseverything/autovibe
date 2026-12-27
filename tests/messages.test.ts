@@ -17,6 +17,14 @@ describe('texts', () => {
     expect(text).not.toContain('Alquiler');
     expect(text.length).toBeLessThan(30_000);
   });
+  it.each(['es', 'en', 'uk', 'ru'] as const)('%s has its own messages of the forms, the failure names WhatsApp and the number', (locale) => {
+    const messages = lookUp.bind(null, browserMessages(locale));
+    for (const key of ['required', 'email', 'failed']) {
+      expect(messages(`formMessages.${key}`)).toBeTruthy();
+      if (locale !== 'es') expect(messages(`formMessages.${key}`)).not.toBe(translator('es')(`formMessages.${key}`));
+    }
+    expect(messages('formMessages.failed')).toMatch(/WhatsApp.*\+34 613 29 56 10/);
+  });
   it.each(['es', 'en', 'uk', 'ru'] as const)('%s has the texts for missing pages', (locale) => {
     for (const page of ['page', 'car', 'offer', 'gone']) expect(translator(locale)(`missing.${page}.title`)).not.toContain('missing.');
   });
