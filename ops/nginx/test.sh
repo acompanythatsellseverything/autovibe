@@ -32,7 +32,9 @@ END
 "$NGINX_BIN" -p "$T" -c "$T/nginx.conf" -t 2>&1 | tail -1
 "$NGINX_BIN" -p "$T" -c "$T/nginx.conf" -g 'daemon off;' &
 nginx_pid=$!
-sleep 0.5
+# nginx writes this file once it has its ports. Without it the test would talk to another server
+for _ in $(seq 20); do [ -s "$T/nginx.pid" ] && break; sleep 0.25; done
+[ -s "$T/nginx.pid" ] || { echo "nginx does not start, are its ports in use?" >&2; exit 1; }
 
 problems=0
 expect() { # what, expected, found
