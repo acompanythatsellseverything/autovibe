@@ -12,6 +12,12 @@ Publishing needs a person's yes. All commands run on the server as root, by hand
 
 ## Release
 
+`release.sh` and `strapi-off.sh` run inside tmux, so that a lost connection does not stop them half way: `tmux new -s release`, and after a lost connection `tmux attach -t release`. An agent without a terminal starts the command in tmux and reads the output from a file:
+
+```bash
+tmux new-session -d -s release '/root/autovibe-releases/current/ops/release.sh main > /root/release.log 2>&1; echo "ended with $?" >> /root/release.log'
+```
+
 ```bash
 /root/autovibe-releases/current/ops/release.sh main    # or a commit
 /root/autovibe-releases/current/ops/release.sh list
@@ -19,6 +25,7 @@ Publishing needs a person's yes. All commands run on the server as root, by hand
 ```
 
 - The live site keeps running during the build. The switch interrupts it for about two seconds.
+- Without GitHub only a commit number that the server already has can be released, never a branch.
 - When the build, a test or a check fails, the live site stays as it is. When the check after the switch fails, the version before is switched on again.
 - `/root/autovibe` stays the git copy of the server and holds `.env.production`. Every version uses that one file.
 - After the release, check the public address: `node ops/check-site.mjs https://autovibe.es`.
@@ -44,9 +51,9 @@ Publishing needs a person's yes. All commands run on the server as root, by hand
    rm /root/release.sh
    ```
 
-   It copies the old pictures to `/var/www/autovibe-media`, installs both web server files, tests every old picture address, archives the complete Strapi folder with its database, the settings and the web server files under `/root/backups/`, checks the archive, and only then deletes the process, the folder and the two Strapi settings. It prints the archive folder.
+   It copies the old pictures to `/var/www/autovibe-media`, installs both web server files, tests every old picture address, archives the complete Strapi folder with its database, the settings and the web server files under `/root/backups/`, checks the archive, and only then deletes the process, the folder and the two Strapi settings. It prints the archive folder. When something fails before the deletion, it puts the old web server files back and starts Strapi again.
 
-   Way back within 14 days: `strapi-off.sh undo <archive folder>`, then `release.sh back` for the old pages. Delete the archive after 14 days, by hand.
+   Way back within 14 days: `strapi-off.sh undo <archive folder>`, then `release.sh back` for the old pages. Without `undo`, `release.sh back` refuses to go to the version that needs Strapi. Delete the archive after 14 days, by hand.
 
 ## Test before a server change
 

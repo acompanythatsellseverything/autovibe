@@ -1,6 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { NextRequest } from 'next/server';
 import { POST } from '@/app/api/send-email/route';
+import { POST as callback } from '@/app/api/send-callback-request/route';
 
 /** The enquiry route sends to Telegram. No request leaves the test. */
 const sent: { url: string; body: Record<string, string> }[] = [];
@@ -48,6 +49,16 @@ describe('enquiry route', () => {
     expect(telegramText()).toContain('<b>Opción:</b> Financiación');
     expect(telegramText()).toContain('<b>Plazo:</b> 48 meses');
     expect(telegramText()).toContain('<b>Cuota mensual:</b> 259€');
+  });
+
+  it('sends signs that Telegram would read as HTML as plain text', async () => {
+    await enquire({ ...contact, name: 'Ana <3 & Co', email: 'a<b@example.com' });
+    expect(telegramText()).toContain('Nombre: Ana &lt;3 &amp; Co\n');
+    expect(telegramText()).toContain('Email: a&lt;b@example.com\n');
+    sent.length = 0;
+    const answer = await callback(new NextRequest('https://autovibe.es/api/send-callback-request', { method: 'POST', body: JSON.stringify({ name: 'Ana <3', phone: '600000000' }) }));
+    expect(answer.status).toBe(200);
+    expect(telegramText()).toContain('</b> Ana &lt;3\n');
   });
 
   it('refuses an enquiry without a phone number or with a wrong email', async () => {

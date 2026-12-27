@@ -20,6 +20,8 @@ const publicPictures = (/** @type {string} */ root, /** @type {number} */ id) =>
 const drafts = (/** @type {string} */ root) => process.env.CAR_DRAFTS_DIR || path.join(root, 'drafts/cars');
 const draftFolder = (/** @type {string} */ root, /** @type {number} */ id) => path.join(drafts(root), String(id));
 const draftFile = (/** @type {string} */ root, /** @type {number} */ id) => path.join(draftFolder(root, id), 'car.json');
+/** The published record as it was when the draft was started. */
+const baseFile = (/** @type {string} */ root, /** @type {number} */ id) => path.join(draftFolder(root, id), 'base.json');
 
 const read = (/** @type {string} */ file) => JSON.parse(fs.readFileSync(file, 'utf8'));
 const write = (/** @type {string} */ file, /** @type {object} */ record) => {
@@ -68,6 +70,7 @@ export function editCar(/** @type {string} */ root, /** @type {number} */ id) {
   const car = readPublished(root, id);
   if (fs.existsSync(draftFile(root, id))) throw new Error(`Car ${id} already has a draft.`);
   write(draftFile(root, id), { ...car, status: 'draft' });
+  write(baseFile(root, id), car);
 }
 
 /** Measures the pictures of a draft, writes their sizes into it and returns everything that is wrong. */
@@ -117,6 +120,9 @@ export async function publishCar(/** @type {string} */ root, /** @type {number} 
   if (problems.length) throw new Error(`Car ${id} is not ready:\n${problems.join('\n')}`);
   const car = { ...readDraft(root, id), status: 'published' };
   const before = fs.existsSync(recordFile(root, id)) ? readPublished(root, id) : undefined;
+  if (before && !(fs.existsSync(baseFile(root, id)) && isDeepStrictEqual(read(baseFile(root, id)), before))) {
+    throw new Error(`Car ${id} changed after this draft was started. Publishing would undo that change. Delete ${draftFolder(root, id)}, use "edit" again and repeat your change.`);
+  }
 
   const withoutTexts = (/** @type {Car} */ record) => ({ ...record, texts: null });
   if (before && isDeepStrictEqual(withoutTexts(before), withoutTexts(car))) {

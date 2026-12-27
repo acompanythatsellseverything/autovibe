@@ -4,6 +4,7 @@
 #   release.sh back       switch to the version before
 #   release.sh list       show the versions
 # When a check after switching fails, the version before is switched on again.
+# Runs inside tmux, so that a lost connection does not stop it half way.
 set -euo pipefail
 
 SOURCE=${SOURCE:-/root/autovibe}                 # git copy; also holds .env.production
@@ -39,17 +40,26 @@ switch_to() { # folder
   start_site
 }
 
+check_live() { # folder of the version that is on; the version with Strapi has no check
+  [ ! -f "$1/ops/check-site.mjs" ] || (cd "$1" && node ops/check-site.mjs "http://127.0.0.1:$PORT")
+}
+
 back() {
   local before; before=$(target previous)
   [ -n "$before" ] && [ -d "$before/.next" ] || fail "there is no version before"
+  [ "$before" != "$SOURCE" ] || [ -d "$SOURCE/autovibe-strapi" ] || fail "the version before needs Strapi, which is switched off. First: strapi-off.sh undo <archive folder>"
   switch_to "$before" || fail "the version before does not start: $before"
+  check_live "$before" || fail "the version before is on, but has problems: $before"
   say "on: $before"
 }
 
 release() { # commit
   local commit new check_pid ok older
   [ -r "$SOURCE/.env.production" ] || fail "$SOURCE/.env.production is missing"
-  git -C "$SOURCE" fetch --quiet origin || say "could not fetch, using what is here"
+  if ! git -C "$SOURCE" fetch --quiet origin; then
+    # A branch could be older here than on GitHub. A commit number is always the same commit.
+    [[ $1 =~ ^[0-9a-f]{7,40}$ ]] && git -C "$SOURCE" cat-file -e "$1^{commit}" 2>/dev/null || fail "could not fetch from GitHub. The live site is unchanged"
+  fi
   commit=$(git -C "$SOURCE" rev-parse --verify --quiet "origin/$1^{commit}" || git -C "$SOURCE" rev-parse --verify --quiet "$1^{commit}") || fail "unknown commit $1"
   new="$RELEASES/$(date +%Y%m%d-%H%M%S)-${commit:0:7}"
   # The first release: the version before is the old folder
@@ -81,7 +91,7 @@ release() { # commit
 
   say "switching"
   older=$(target previous)
-  if ! switch_to "$new" || ! (cd "$new" && node ops/check-site.mjs "http://127.0.0.1:$PORT"); then
+  if ! switch_to "$new" || ! check_live "$new"; then
     say "the new version has a problem on the live port, switching back"
     back
     # "back" must never lead to the broken version
@@ -101,9 +111,10 @@ release() { # commit
 
 main() {
   case "${1:-}" in
-    ''|help) sed -n '2,6s/^# *//p' "$0"; return ;;
+    ''|help) sed -n '2,7s/^# *//p' "$0"; return ;;
     list) ls -1d "$RELEASES"/[0-9]*/ 2>/dev/null || true; echo "current:  $(target current)"; echo "previous: $(target previous)"; return ;;
   esac
+  [ -n "${TMUX:-}${STY:-}${WITHOUT_TMUX:-}" ] || fail "start tmux first (ops/README.md), so that a lost connection does not stop this half way"
   mkdir -p "$RELEASES"
   mkdir "$RELEASES/lock" 2>/dev/null || fail "another release is running (or was stopped: remove $RELEASES/lock)"
   trap 'rmdir "$RELEASES/lock"' EXIT

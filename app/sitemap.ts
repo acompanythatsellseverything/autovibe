@@ -1,17 +1,17 @@
 import type { MetadataRoute } from 'next';
-import { carsFor, publishedCars } from '@/lib/cars/catalogue';
+import { allCars, publishedCars } from '@/lib/cars/catalogue';
 import { OFFERS } from '@/lib/cars/schema.mjs';
-import type { Car } from '@/lib/cars/types';
+import type { Car, Offer } from '@/lib/cars/types';
 import { locales, localizedPath, type Locale } from '@/lib/i18n/locales';
 import { SITE_URL } from '@/lib/seo';
 
 type Entry = MetadataRoute.Sitemap[number];
 
 /** Day of the last real change of a car page in one language. */
-const changed = (car: Car, locale: Locale) => [car.updated, car.texts[locale].updated ?? ''].sort().at(-1)!;
+const changed = (car: Car, locale: Locale) => [car.updated, car.texts[locale].updated ?? '', car.removal?.date ?? ''].sort().at(-1)!;
 
-/** A list changed when the car that was changed last did. */
-const latest = (cars: Car[]) => (locale: Locale) => cars.map((car) => changed(car, locale)).sort().at(-1);
+/** A list changed when one of its cars was last changed, added or taken off. */
+const latest = (offer: Offer) => (locale: Locale) => allCars().filter((car) => car.offers[offer]).map((car) => changed(car, locale)).sort().at(-1);
 
 function entries(path: string, priority: number, changeFrequency: Entry['changeFrequency'], date?: (locale: Locale) => string | undefined): Entry[] {
   const languages = Object.fromEntries(locales.map((l) => [l, SITE_URL + localizedPath(path, l)]));
@@ -25,10 +25,10 @@ function entries(path: string, priority: number, changeFrequency: Entry['changeF
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     ...entries('/', 1.0, 'weekly'),
-    ...entries('/suscripcion', 0.9, 'daily', latest(carsFor('suscripcion'))),
-    ...entries('/compra', 0.9, 'daily', latest(carsFor('compra'))),
-    ...entries('/empresas', 0.9, 'weekly', latest(carsFor('empresas'))),
-    ...entries('/cars', 0.8, 'daily', latest(publishedCars())),
+    ...entries('/suscripcion', 0.9, 'daily', latest('suscripcion')),
+    ...entries('/compra', 0.9, 'daily', latest('compra')),
+    ...entries('/empresas', 0.9, 'weekly', latest('empresas')),
+    ...entries('/cars', 0.8, 'daily', latest('suscripcion')),
     ...entries('/el-club', 0.6, 'monthly'),
     ...entries('/privacy-policy', 0.2, 'yearly'),
     ...entries('/terms-and-conditions', 0.2, 'yearly'),

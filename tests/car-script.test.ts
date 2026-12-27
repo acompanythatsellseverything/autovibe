@@ -114,6 +114,12 @@ describe('edit', () => {
     editCar(root, 7);
     await expect(publishCar(root, 7, '2027-01-05')).rejects.toThrow('no change');
   });
+  it('refuses a draft that is older than the published car', async () => {
+    editCar(root, 7);
+    write({ ...read('content/cars/7.json'), updated: '2027-01-04' }, 'content/cars/7.json');
+    await expect(publishCar(root, 7, '2027-01-05')).rejects.toThrow('changed after this draft');
+    expect(read('content/cars/7.json').updated).toBe('2027-01-04');
+  });
   it('does not overwrite a draft that exists', () => {
     editCar(root, 7);
     expect(() => editCar(root, 7)).toThrow('draft');

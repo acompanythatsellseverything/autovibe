@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { sendServerEvent, hashForMeta } from '@/lib/analytics/server';
 import { generateEventId } from '@/lib/analytics/event-id';
+import { telegramText } from '@/lib/telegram';
 
 // Helper function to send message to Telegram
 async function sendTelegramMessage(message: string): Promise<boolean> {
@@ -62,7 +63,8 @@ interface Enquiry {
 }
 
 // Helper function to format message based on type
-function formatMessage(data: Enquiry): string {
+function formatMessage(enquiry: Enquiry): string {
+  const data = Object.fromEntries(Object.entries(enquiry).map(([key, value]) => [key, telegramText(value)])) as unknown as Enquiry;
   const { type, carName, name, phone, email } = data;
   const date = new Date().toLocaleString('es-ES', { timeZone: 'Europe/Madrid' });
 

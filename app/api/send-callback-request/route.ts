@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { sendServerEvent, hashForMeta } from '@/lib/analytics/server';
 import { generateEventId } from '@/lib/analytics/event-id';
+import { telegramText } from '@/lib/telegram';
 
 async function sendTelegramMessage(message: string): Promise<boolean> {
   const botToken = process.env.TELEGRAM_BOT_TOKEN;
@@ -48,8 +49,8 @@ export async function POST(request: NextRequest) {
     const date = new Date().toLocaleString('es-ES', { timeZone: 'Europe/Madrid' });
     const text =
       `📞 <b>Solicitud de llamada</b>\n\n` +
-      `👤 <b>Nombre:</b> ${(name as string).trim()}\n` +
-      `📱 <b>Teléfono:</b> ${(phone as string).trim()}\n\n` +
+      `👤 <b>Nombre:</b> ${telegramText((name as string).trim())}\n` +
+      `📱 <b>Teléfono:</b> ${telegramText((phone as string).trim())}\n\n` +
       `📅 ${date}`;
 
     const sent = await sendTelegramMessage(text);
