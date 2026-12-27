@@ -66,6 +66,7 @@ expect 'leaving the folder is refused' '400' "$(ask '%{http_code}' https://api.a
 
 # Every wrong form ends after one redirect, at the address the site itself names
 for path in / /es /es/ /en /en/ /compra /compra/ '/compra?utm_source=x&b=2' /es/compra /es/compra/ /cars/18 '/cars/18/?fbclid=1' /en/cars/18 /en/compra/cars/3 /compra/cars/3 /empresas/cars/8/ \
+  /suscripcion/requisitos /suscripcion/requisitos/ /es/suscripcion/requisitos /alquiler-coche-por-meses/valencia /ru/alquiler-coche-por-meses/valencia/ \
   /el-club /cars /es/cars /privacy-policy /terms-and-conditions /success '/?gclid=1' '/es?gclid=1' /sitemap.xml /robots.txt; do
   own=$(ask '%{http_code} %{redirect_url}' "https://autovibe.es$path")
   case $own in 30*) wanted=${own#* } ;; *) wanted="https://autovibe.es$path" ;; esac

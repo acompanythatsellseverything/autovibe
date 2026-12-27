@@ -130,6 +130,7 @@ export const translations = {
       },
       conocenos: {
         title: 'Conócenos',
+        requisitos: 'Qué te pedimos',
         sitemap: 'Mapa del sitio',
         trabaja: 'Trabaja con nosotros',
         compramos: 'Compramos tú coche',
@@ -600,6 +601,7 @@ export const translations = {
       },
       conocenos: {
         title: 'Get to know us',
+        requisitos: 'What you bring',
         sitemap: 'Site map',
         trabaja: 'Work with us',
         compramos: 'We buy your car',
@@ -1070,6 +1072,7 @@ export const translations = {
       },
       conocenos: {
         title: 'Познайомся з нами',
+        requisitos: 'Що потрібно для підписки',
         sitemap: 'Карта сайту',
         trabaja: 'Працюй з нами',
         compramos: 'Ми купуємо твій автомобіль',
@@ -1540,6 +1543,7 @@ export const translations = {
       },
       conocenos: {
         title: 'Познакомьтесь с нами',
+        requisitos: 'Что нужно для подписки',
         sitemap: 'Карта сайта',
         trabaja: 'Работайте с нами',
         compramos: 'Мы покупаем твой автомобиль',

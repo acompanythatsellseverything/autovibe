@@ -1,0 +1,1167 @@
+{
+  "requisitos": {
+    "es": {
+      "updated": "2026-12-27",
+      "title": "Renting sin nómina o suscripción: qué te pedimos | AutoVibe",
+      "description": "Para una suscripción AutoVibe no te pedimos nómina ni fianza. Empiezas con tu carnet de conducir y tu DNI, TIE o pasaporte. De 1 a 36 meses, con firma online.",
+      "sections": [
+        {
+          "id": "que-te-pedimos",
+          "heading": "¿Qué documentación necesito para solicitar una suscripción?",
+          "answer": "Para empezar, mándanos una foto de tu carnet de conducir y de tu DNI, TIE o pasaporte. Si va a conducir alguien más, añade su carnet. No te pedimos fianza, nómina ni ningún otro justificante de ingresos: ese riesgo lo asumimos nosotros.",
+          "rule": "Cada conductor debe tener al menos 25 años y dos de carnet; algunos modelos piden más.",
+          "blocks": [
+            {
+              "text": "Puedes mandar las fotos por WhatsApp. Hazlas con buena luz, sin reflejos y con el documento entero dentro del encuadre, para que se lean bien el nombre y las fechas. En el mismo mensaje puedes contarnos qué coche te gusta, para cuántos meses lo quieres y desde qué día."
+            }
+          ]
+        },
+        {
+          "heading": "Solo con DNI, TIE o pasaporte: ¿qué más hace falta?",
+          "answer": "Como documento de identidad, AutoVibe te pide el DNI, el TIE o el pasaporte: el que tengas. Junto a él, manda el carnet de conducir de cada persona que vaya a llevar el coche.",
+          "blocks": [
+            {
+              "text": "El DNI, el TIE o el pasaporte es el de la persona que figura como titular del contrato. Los carnets son los de todos los que van a conducir. Por ejemplo: el contrato va a tu nombre y al volante os turnáis dos. Mandas tu documento de identidad, tu carnet y el carnet de la otra persona."
+            }
+          ]
+        },
+        {
+          "heading": "Si eres autónomo o cobras de una empresa de fuera",
+          "answer": "AutoVibe no pide nóminas ni otros justificantes de ingresos, tampoco si trabajas por tu cuenta o cobras de una empresa de otro país.",
+          "blocks": [
+            {
+              "text": "Quien trabaja por su cuenta no factura lo mismo todos los meses, y quien cobra de una empresa de otro país puede tener la nómina en otro idioma y en otra moneda. Para la suscripción AutoVibe no tienes que traducirla ni explicarla, porque no te la pedimos. Con la declaración de la renta pasa lo mismo: también es un justificante de ingresos."
+            },
+            {
+              "text": "Antes de elegir, piensa en la cuota: se paga cada mes hasta el final del plazo y tiene que encajarte también en los meses flojos."
+            }
+          ]
+        },
+        {
+          "heading": "Renting o suscripción: ¿qué conviene comparar?",
+          "answer": "Compara el plazo mínimo, los kilómetros incluidos y lo que cuesta devolver el coche antes de tiempo. En AutoVibe el plazo mínimo depende del coche y los kilómetros los eliges al configurar el plan.",
+          "blocks": [
+            {
+              "text": "Pon las dos ofertas una al lado de la otra y busca lo mismo en cada una:"
+            },
+            {
+              "list": [
+                "Plazo mínimo: cuántos meses te comprometes y desde qué día cuentan.",
+                "Kilómetros: cuántos entran en la cuota y qué pasa si haces más.",
+                "Salida: cuánto cuesta devolver el coche antes de la fecha acordada.",
+                "Dinero al empezar: la suscripción AutoVibe no tiene entrada; mira si la otra oferta la pide.",
+                "Gastos del coche: la cuota de AutoVibe cubre el mantenimiento, el impuesto de circulación y la ITV; mira qué cubre la otra."
+              ]
+            },
+            {
+              "text": "Para calcular tus kilómetros, suma los trayectos fijos de una semana, multiplícalos por cuatro y añade los viajes que ya tengas en mente. Con esa cifra es más fácil elegir los kilómetros al mes en la página del coche."
+            }
+          ]
+        },
+        {
+          "heading": "¿Cómo funciona la suscripción AutoVibe?",
+          "answer": "En AutoVibe eliges coche, plazo y kilómetros al mes, firmas el contrato online y pagas una cuota mensual. La cuota cubre el mantenimiento, el impuesto de circulación y la ITV.",
+          "blocks": [
+            {
+              "list": [
+                "Elige el coche. En su página verás el plazo mínimo.",
+                "Configura el plan: los meses y los kilómetros al mes.",
+                "Mándanos las fotos del carnet de cada conductor y de tu documento de identidad.",
+                "Firma el contrato online, con firma digital.",
+                "Al terminar el plazo, decide: devolver el coche, cambiarlo por otro o seguir más meses con el mismo."
+              ],
+              "steps": true
+            },
+            {
+              "text": "Antes de firmar, repasa en el contrato el plazo, los kilómetros y los nombres de los conductores."
+            }
+          ]
+        },
+        {
+          "heading": "¿Sirve un carnet provisional?",
+          "answer": "No. Para conducir un coche de AutoVibe hace falta un carnet definitivo, con al menos dos años de antigüedad, y haber cumplido 25 años.",
+          "blocks": [
+            {
+              "text": "Si vais a conducir varios, cada uno tiene que cumplir las dos condiciones. Algunos modelos piden más edad o más años de experiencia, así que pregunta antes por el que te interesa."
+            }
+          ]
+        },
+        {
+          "heading": "¿Puedo desistir después de firmar?",
+          "answer": "Sí. Con AutoVibe puedes desistir sin coste durante 14 días naturales desde la fecha del contrato.",
+          "blocks": [
+            {
+              "text": "Los fines de semana y los festivos también cuentan. El plazo empieza con el contrato, no el día en que recibes el coche, así que apunta la fecha límite en cuanto firmes. Pasados esos 14 días, terminar antes de lo acordado puede tener un coste: búscalo en tu contrato."
+            }
+          ]
+        },
+        {
+          "heading": "¿Acabas de llegar a España o vives aquí parte del año?",
+          "answer": "La suscripción AutoVibe va de 1 a 36 meses, según el coche, y como documento de identidad puedes usar el pasaporte, el TIE o el DNI.",
+          "blocks": [
+            {
+              "text": "Al llegar, todo coincide: buscar piso, elegir colegio, ir de una cita a otra. Con un coche por meses te mueves desde el principio y vas viendo cuánto lo usas de verdad. Si tu TIE está en trámite, puedes mandar el pasaporte."
+            },
+            {
+              "text": "Si vienes solo una temporada, cuenta los meses entre la llegada y la vuelta y busca un coche con un plazo mínimo que quepa en ellos."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/suscripcion",
+          "text": "Ver los coches por suscripción"
+        },
+        {
+          "href": "/suscripcion#sin-fianza",
+          "text": "Suscripción sin fianza y sin entrada"
+        },
+        {
+          "href": "/alquiler-coche-por-meses/valencia",
+          "text": "Un coche por meses en Valencia"
+        }
+      ],
+      "h1": "Renting sin nómina o suscripción: qué te pide AutoVibe",
+      "opening": "¿Te han pedido la nómina para un renting? En AutoVibe no te la pedimos, ni ningún otro justificante de ingresos. Lo nuestro es una suscripción: tienes un coche entre 1 y 36 meses y pagas una cuota mensual.",
+      "crumb": "Qué te pedimos",
+      "button": "Escríbenos por WhatsApp"
+    },
+    "en": {
+      "updated": "2026-12-27",
+      "title": "Lease or subscribe to a car in Spain as a non-resident? | AutoVibe",
+      "description": "How AutoVibe's car subscription compares with a lease. You bring a driving licence and a passport, DNI or TIE. No deposit, no proof of income. 1 to 36 months.",
+      "sections": [
+        {
+          "id": "que-te-pedimos",
+          "heading": "What do I need to bring for a car subscription?",
+          "answer": "To get started, send us a photo of your driving licence and of your passport, DNI or TIE. If someone else will drive too, add their licence. We don't ask for a deposit, payslips or any other proof of income: that risk is ours.",
+          "rule": "Every driver has to be at least 25 and to have held a full licence for two years or more; some models ask for more.",
+          "blocks": [
+            {
+              "text": "You can send the photos on WhatsApp. Take them in good light, without glare and with the whole document in the frame, so that names and dates are easy to read. In the same message, tell us which car you like, for how many months and from what date."
+            },
+            {
+              "text": "The passport, DNI or TIE is that of the person whose name goes on the contract. The licences are those of everyone who will be driving. If the names are new to you: the DNI is the identity document of Spanish citizens, and the TIE is one that Spain issues to foreigners who live here."
+            }
+          ]
+        },
+        {
+          "heading": "Just moved, or in Spain for part of the year?",
+          "answer": "As proof of identity, AutoVibe asks for a passport, a DNI or a TIE, whichever you have. The subscription runs for 1 to 36 months, depending on the car.",
+          "blocks": [
+            {
+              "text": "If you come for a season, start with your dates. Count the months between arriving and leaving, then look for a car whose minimum term fits inside them."
+            },
+            {
+              "text": "If you have just moved, the first weeks go on viewing flats, finding a school and getting from one appointment to the next. A car by the month gets you around while you find out how much you really drive. If your TIE is still being processed, you can send your passport."
+            }
+          ]
+        },
+        {
+          "heading": "Lease or subscription: what should I compare?",
+          "answer": "Compare the minimum term, the kilometres included and the cost of ending early. With AutoVibe the minimum term depends on the car, and you choose the monthly kilometres when you set up the plan.",
+          "blocks": [
+            {
+              "text": "Put the two offers side by side and look for the same things in each:"
+            },
+            {
+              "list": [
+                "Minimum term: how many months you commit to, and the day they start.",
+                "Kilometres: how many the monthly fee includes, and what happens if you drive more.",
+                "Ending early: what it costs to hand the car back before the agreed date.",
+                "Running costs: which of them the fee covers and which are left to you."
+              ]
+            },
+            {
+              "text": "To work out your kilometres, add up the regular trips of one week, multiply by four and add the journeys you already have in mind. Do it in kilometres from the start: a mile is about 1.6 of them. You can then choose the monthly kilometres on the page of the car."
+            }
+          ]
+        },
+        {
+          "heading": "How does the AutoVibe subscription work?",
+          "answer": "With AutoVibe you pick a car, a term and a monthly mileage, sign the contract online and pay once a month. The fee covers maintenance, road tax and the ITV inspection.",
+          "blocks": [
+            {
+              "text": "Step by step:"
+            },
+            {
+              "list": [
+                "Pick a car. Its page shows the minimum term.",
+                "Set up the plan: the number of months and the kilometres per month.",
+                "Send us the photos of each driver's licence and of your passport, DNI or TIE.",
+                "Sign the contract online with a digital signature.",
+                "At the end of the term, return the car, change to another one or keep it for longer."
+              ],
+              "steps": true
+            },
+            {
+              "text": "Before you sign, read through the term, the kilometres and the names of the drivers in the contract."
+            }
+          ]
+        },
+        {
+          "heading": "A car with no deposit and no down payment",
+          "answer": "AutoVibe's car subscription comes with no deposit and no down payment. You pay a monthly fee for the term you choose.",
+          "blocks": [
+            {
+              "text": "A down payment is money you pay at the start towards the car; a deposit is money the company holds until the car goes back. You set the term and the monthly kilometres yourself; the minimum term depends on the car."
+            }
+          ]
+        },
+        {
+          "heading": "If you are self-employed or paid from abroad",
+          "answer": "AutoVibe does not ask for payslips or other proof of income, whether you work for yourself or for a company in another country.",
+          "blocks": [
+            {
+              "text": "Freelance income goes up and down, and a payslip from another country may look nothing like a Spanish one. You don't have to translate it or explain it to us, because we don't ask for it. The same goes for a tax return or a pension statement: both are proof of income."
+            },
+            {
+              "text": "Do take your time over the monthly fee. You pay it every month until the end of the term, so choose an amount and a length that also work in a slow month."
+            }
+          ]
+        },
+        {
+          "heading": "Can I cancel after signing?",
+          "answer": "Yes. With AutoVibe you can cancel free of charge within 14 calendar days from the date of the contract.",
+          "blocks": [
+            {
+              "text": "Calendar days include weekends and public holidays. The period starts with the contract, not on the day you get the car, so make a note of the last day as soon as you sign. After those 14 days, ending earlier than agreed can cost money: look it up in your contract."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/suscripcion",
+          "text": "See the cars for long-term rental"
+        },
+        {
+          "href": "/alquiler-coche-por-meses/valencia",
+          "text": "Monthly car rental in Valencia"
+        }
+      ],
+      "h1": "Leasing a car in Spain as a non-resident: compare it with a subscription",
+      "opening": "If you are looking into leasing a car in Spain as a non-resident, compare it with a subscription. AutoVibe's car subscription runs for 1 to 36 months at a monthly fee, and this page explains what we ask for.",
+      "crumb": "What you bring",
+      "button": "Message us on WhatsApp"
+    },
+    "uk": {
+      "updated": "2026-12-27",
+      "title": "Лізинг чи підписка на авто в Іспанії: що потрібно | AutoVibe",
+      "description": "Чим підписка AutoVibe відрізняється від лізингу. Потрібні посвідчення водія та паспорт, DNI або TIE. Депозиту не беремо, довідок про доходи не просимо.",
+      "sections": [
+        {
+          "id": "que-te-pedimos",
+          "heading": "Що потрібно, щоб узяти авто за підпискою?",
+          "answer": "Для початку надішліть фото посвідчення водія та паспорта, DNI або TIE. Якщо за кермо сідатиме ще хтось, додайте і його посвідчення. Депозиту ми не беремо, довідок про доходи чи зарплату не просимо: цей ризик ми беремо на себе.",
+          "rule": "Кожному водієві має бути щонайменше 25 років, а водійський стаж потрібен від двох років; для деяких моделей вимоги вищі.",
+          "blocks": [
+            {
+              "text": "Фото можна надіслати у WhatsApp. Знімайте за доброго світла, без відблисків і так, щоб документ повністю потрапив у кадр: ім’я та дати мають легко читатися. У тому самому повідомленні напишіть, яке авто вам сподобалося, на скільки місяців і з якої дати воно потрібне."
+            },
+            {
+              "text": "Паспорт, DNI або TIE надсилає той, на кого оформлюють договір, а посвідчення водія потрібне від кожного, хто кермуватиме. DNI — це посвідчення особи громадян Іспанії, а TIE видають іноземцям, які живуть у країні."
+            }
+          ]
+        },
+        {
+          "heading": "Ви в Іспанії під тимчасовим захистом або щойно переїхали?",
+          "answer": "Для підтвердження особи AutoVibe просить паспорт, DNI або TIE — той документ, який у вас є.",
+          "blocks": [
+            {
+              "text": "Якщо TIE вже у вас на руках, можна надіслати його. Якщо він ще оформлюється, надішліть паспорт."
+            },
+            {
+              "text": "У перші місяці на новому місці їздити доводиться багато: на огляди житла, з дітьми до школи, на роботу в сусіднє місто. Водночас важко сказати наперед, чи залишитеся ви тут на пів року, чи на кілька років. Тому дивіться насамперед на мінімальний строк: у кожного авто він свій. А якщо плани зміняться, наприкінці строку авто можна повернути або залишити ще на кілька місяців."
+            }
+          ]
+        },
+        {
+          "heading": "Якщо ви не працюєте в Іспанії або отримуєте дохід з іншої країни",
+          "answer": "AutoVibe не просить довідок про доходи чи зарплату — ні в тих, хто працює на себе, ні в тих, кому платить компанія з іншої країни.",
+          "blocks": [
+            {
+              "text": "Хтось веде власну справу, хтось працює віддалено, хтось живе на заощадження. Початок для всіх однаковий: фото посвідчення водія та паспорта, DNI або TIE. Перекладати чи завіряти довідку про доходи для AutoVibe не потрібно, бо ми її не просимо. Те саме з податковою декларацією: вона теж підтверджує доходи."
+            },
+            {
+              "text": "А от щомісячний платіж краще порахувати заздалегідь. Він повторюється щомісяця до кінця строку, тож обирайте таку суму й такий строк, які будуть вам до снаги й у слабший місяць."
+            }
+          ]
+        },
+        {
+          "heading": "Як працює підписка AutoVibe?",
+          "answer": "В AutoVibe ви обираєте авто, строк і пробіг, підписуєте договір онлайн і платите раз на місяць. До платежу входять обслуговування, транспортний податок і техогляд.",
+          "blocks": [
+            {
+              "text": "Крок за кроком:"
+            },
+            {
+              "list": [
+                "Оберіть авто. Мінімальний строк указано на його сторінці.",
+                "Налаштуйте план: на скільки місяців берете авто і який пробіг на місяць вам потрібен.",
+                "Надішліть фото посвідчення кожного водія та свого паспорта, DNI або TIE.",
+                "Підпишіть договір онлайн, електронним підписом.",
+                "Наприкінці строку вирішіть, що далі: повернути авто, замінити на інше чи залишити ще на кілька місяців."
+              ],
+              "steps": true
+            },
+            {
+              "text": "Перед підписанням звірте в договорі строк, пробіг та імена водіїв. Якщо щось незрозуміло, краще запитати одразу."
+            }
+          ]
+        },
+        {
+          "heading": "Лізинг чи підписка: що порівняти перед рішенням?",
+          "answer": "Порівняйте в договорі три речі: мінімальний строк, включений пробіг і скільки коштує повернути авто достроково. В AutoVibe мінімальний строк залежить від авто, а пробіг ви обираєте під час оформлення.",
+          "blocks": [
+            {
+              "text": "Попросіть обидві пропозиції письмово й випишіть із кожної:"
+            },
+            {
+              "list": [
+                "з якого дня починається мінімальний строк і коли він закінчується;",
+                "скільки кілометрів на місяць входить у платіж і що буде, якщо проїхати більше;",
+                "скільки коштуватиме дострокове повернення;",
+                "скільки треба заплатити на самому початку;",
+                "які витрати на авто входять у платіж, а які лишаються на вас."
+              ]
+            },
+            {
+              "text": "Пробіг найпростіше прикинути за одним тижнем: підсумуйте кілометри постійних поїздок, помножте на чотири й додайте далекі поїздки. З цією цифрою легше обрати пробіг на сторінці авто. Якщо договір іспанською, попросіть когось, хто добре знає мову, прочитати його разом із вами до підписання."
+            }
+          ]
+        },
+        {
+          "heading": "Підписка без депозиту й першого внеску",
+          "answer": "Підписку AutoVibe оформлюють без депозиту й без першого внеску: ви платите раз на місяць за обраний строк.",
+          "blocks": [
+            {
+              "text": "Перший внесок і депозит легко сплутати. Внесок платять на початку в рахунок вартості, а депозит компанія тримає в себе, доки авто не повернуть. Строк і пробіг на місяць ви обираєте самі, коли налаштовуєте план, а мінімальний строк залежить від авто."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/suscripcion",
+          "text": "Довгострокова оренда: переглянути авто"
+        },
+        {
+          "href": "/alquiler-coche-por-meses/valencia",
+          "text": "Авто у Валенсії на місяць і довше"
+        }
+      ],
+      "h1": "Лізинг чи підписка на авто в Іспанії: що обрати і що для цього потрібно",
+      "opening": "Шукаєте авто в лізинг в Іспанії? Порівняйте лізинг із підпискою. Підписка AutoVibe — це авто на строк від 1 до 36 місяців за щомісячний платіж; нижче — що ми просимо і як усе працює.",
+      "crumb": "Що потрібно для підписки",
+      "button": "Написати у WhatsApp"
+    },
+    "ru": {
+      "updated": "2026-12-27",
+      "title": "Лизинг или подписка на авто в Испании: что нужно | AutoVibe",
+      "description": "Чем подписка AutoVibe отличается от лизинга. Нужны права и паспорт, DNI или TIE. Депозит не берём, справки о доходах не просим. Срок от 1 до 36 месяцев.",
+      "sections": [
+        {
+          "id": "que-te-pedimos",
+          "heading": "Что нужно, чтобы взять машину по подписке?",
+          "answer": "Для начала пришлите фото водительских прав и паспорта, DNI или TIE. Если за руль будет садиться кто-то ещё, добавьте и его права. Депозит мы не берём, справки о доходах и зарплате не просим: этот риск мы берём на себя.",
+          "rule": "Каждому водителю должно быть не меньше 25 лет, а водительский стаж нужен от двух лет; для некоторых моделей требования выше.",
+          "blocks": [
+            {
+              "text": "Фото можно прислать в WhatsApp. Снимайте при хорошем свете, без бликов и так, чтобы документ целиком попал в кадр: имя и даты должны легко читаться. В том же сообщении напишите, какая машина вам понравилась, на сколько месяцев и с какого числа она нужна."
+            },
+            {
+              "text": "Паспорт, DNI или TIE присылает тот, на кого оформляют договор, а права нужны от каждого, кто будет водить. DNI — это удостоверение личности граждан Испании, а TIE выдают иностранцам, которые живут в стране."
+            }
+          ]
+        },
+        {
+          "heading": "Если вы работаете на себя или получаете доход за границей",
+          "answer": "AutoVibe не просит справок о доходах и зарплате — ни у тех, кто работает на себя, ни у тех, кому платит компания из другой страны.",
+          "blocks": [
+            {
+              "text": "У фрилансера доход меняется от месяца к месяцу, а у сотрудника зарубежной компании справка будет на другом языке и в другой валюте. Переводить и заверять её для AutoVibe не нужно: мы её не просим. То же самое с налоговой декларацией: она тоже подтверждает доход."
+            },
+            {
+              "text": "Работаете удалённо, а не по испанскому контракту? Начало такое же, как у всех: фото прав и паспорта, DNI или TIE."
+            },
+            {
+              "text": "А вот ежемесячный платёж лучше посчитать заранее. Он повторяется каждый месяц до конца срока, поэтому выбирайте такую сумму и такой срок, которые потянете и в слабый месяц."
+            }
+          ]
+        },
+        {
+          "heading": "Лизинг или подписка: что сравнить перед решением?",
+          "answer": "Сравните в договоре три вещи: минимальный срок, включённый пробег и сколько стоит вернуть машину досрочно. У AutoVibe минимальный срок зависит от машины, а пробег вы выбираете при оформлении.",
+          "blocks": [
+            {
+              "text": "Названия «лизинг» и «подписка» сами по себе мало что говорят, решают условия. Попросите оба предложения в письменном виде и выпишите из каждого:"
+            },
+            {
+              "list": [
+                "с какого дня начинается минимальный срок и когда он заканчивается;",
+                "сколько километров в месяц входит в платёж и что будет, если проехать больше;",
+                "во сколько обойдётся досрочный возврат;",
+                "сколько нужно заплатить в самом начале;",
+                "какие расходы на машину входят в платёж, а какие остаются на вас."
+              ]
+            },
+            {
+              "text": "Пробег проще всего прикинуть по одной неделе: сложите километры постоянных поездок, умножьте на четыре и добавьте дальние поездки. С этой цифрой легче выбрать пробег на странице машины."
+            }
+          ]
+        },
+        {
+          "heading": "Как устроена подписка AutoVibe?",
+          "answer": "В AutoVibe вы выбираете машину, срок и пробег, подписываете договор онлайн и платите раз в месяц. В платёж входят обслуживание, транспортный налог и техосмотр.",
+          "blocks": [
+            {
+              "text": "По шагам:"
+            },
+            {
+              "list": [
+                "Выберите машину. Минимальный срок указан на её странице.",
+                "Настройте план: на сколько месяцев берёте машину и какой пробег в месяц вам нужен.",
+                "Пришлите фото прав каждого водителя и своего паспорта, DNI или TIE.",
+                "Подпишите договор онлайн, электронной подписью.",
+                "В конце срока решите, что дальше: вернуть машину, поменять её на другую или оставить ещё на несколько месяцев."
+              ],
+              "steps": true
+            },
+            {
+              "text": "Перед подписанием сверьте в договоре срок, пробег и имена водителей. Если что-то непонятно, лучше спросить сразу."
+            }
+          ]
+        },
+        {
+          "heading": "Подписка без депозита и первого взноса",
+          "answer": "Подписка AutoVibe оформляется без депозита и без первого взноса: вы платите раз в месяц за выбранный срок.",
+          "blocks": [
+            {
+              "text": "Первый взнос и депозит легко перепутать. Взнос платят в начале в счёт стоимости, а депозит компания держит у себя, пока машину не вернут. Срок и пробег в месяц вы выбираете сами, когда настраиваете план, а минимальный срок зависит от машины."
+            }
+          ]
+        },
+        {
+          "heading": "Недавно переехали и ждёте TIE?",
+          "answer": "Для подтверждения личности AutoVibe просит паспорт, DNI или TIE — тот документ, который у вас есть.",
+          "blocks": [
+            {
+              "text": "В первые месяцы после переезда поездок много: посмотреть квартиру, забрать мебель, отвезти детей в школу. Пока TIE оформляется, можно прислать паспорт."
+            },
+            {
+              "text": "Если вы ещё не решили, где останетесь жить, обратите внимание на минимальный срок: у каждой машины он свой. С коротким сроком проще сменить город."
+            }
+          ]
+        },
+        {
+          "heading": "Живёте в Испании часть года?",
+          "answer": "Подписку AutoVibe можно взять на срок от 1 до 36 месяцев; минимальный срок зависит от машины.",
+          "blocks": [
+            {
+              "text": "Начните с дат. Посчитайте, сколько месяцев пройдёт между приездом и отъездом, и ищите машину, у которой минимальный срок в них укладывается. Если решите задержаться, в конце срока можно продлить подписку на ту же машину ещё на несколько месяцев."
+            },
+            {
+              "text": "Напишите нам, когда даты станут известны хотя бы примерно: так проще найти машину к вашему приезду."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/suscripcion",
+          "text": "Долгосрочная аренда: посмотреть машины"
+        },
+        {
+          "href": "/alquiler-coche-por-meses/valencia",
+          "text": "Машина в Валенсии на месяц и дольше"
+        }
+      ],
+      "h1": "Лизинг или подписка на авто в Испании: что выбрать и что для этого нужно",
+      "opening": "Ищете машину в лизинг в Испании? Сравните лизинг с подпиской. Подписка AutoVibe — это машина на срок от 1 до 36 месяцев за ежемесячный платёж; ниже — что мы просим и как всё устроено.",
+      "crumb": "Что нужно для подписки",
+      "button": "Написать в WhatsApp"
+    }
+  },
+  "suscripcion": {
+    "es": {
+      "updated": "2026-12-27",
+      "title": "Suscripción de coche por meses, de 1 a 36 meses | AutoVibe",
+      "description": "Un coche por meses con una sola cuota: mantenimiento, impuesto de circulación e ITV incluidos. Sin entrada y sin fianza. Eliges el plazo y firmas online.",
+      "sections": [
+        {
+          "heading": "Alquiler de coche por meses: ¿cuánto tiempo puedo tenerlo?",
+          "answer": "En AutoVibe el alquiler de coche por meses es una suscripción de 1 a 36 meses. El plazo mínimo depende del coche.",
+          "blocks": [
+            {
+              "text": "Un mes te saca de un apuro o cubre unas prácticas; un año o más tiene sentido si el coche es para el día a día. En la página de cada coche ves su plazo mínimo antes de escribirnos."
+            }
+          ]
+        },
+        {
+          "heading": "¿Qué cubre la cuota mensual?",
+          "answer": "La cuota mensual de AutoVibe cubre el mantenimiento, el impuesto de circulación y la ITV.",
+          "blocks": [
+            {
+              "text": "Así la revisión, el impuesto y la ITV no te llegan como gastos sueltos a mitad de año. Los kilómetros al mes los eliges tú al configurar el plan: parte de tus trayectos fijos y deja margen para algún viaje."
+            }
+          ]
+        },
+        {
+          "id": "sin-fianza",
+          "heading": "Suscripción de coche sin fianza y sin entrada",
+          "answer": "La suscripción AutoVibe es sin fianza y sin entrada: pagas la cuota mensual del plazo que eliges.",
+          "blocks": [
+            {
+              "text": "La entrada es dinero que se paga al principio; la fianza, dinero que la empresa guarda hasta que devuelves el coche. Cuántos meses pagas lo decides tú al elegir el plazo, a partir del mínimo de cada coche."
+            }
+          ]
+        },
+        {
+          "id": "que-te-pedimos",
+          "heading": "Qué te pedimos para empezar",
+          "answer": "Para empezar, mándanos una foto de tu carnet de conducir y de tu DNI, TIE o pasaporte. Si va a conducir alguien más, añade su carnet. No te pedimos fianza, nómina ni ningún otro justificante de ingresos: ese riesgo lo asumimos nosotros.",
+          "rule": "Cada conductor debe tener al menos 25 años y dos de carnet; algunos modelos piden más.",
+          "blocks": [
+            {
+              "text": "Puedes mandar las fotos por WhatsApp, y el contrato se firma online."
+            }
+          ]
+        },
+        {
+          "heading": "¿Buscas un renting de doce meses sin entrada?",
+          "answer": "Compáralo con la suscripción AutoVibe: no hay entrada y puedes elegir doce meses, porque el plazo va de 1 a 36.",
+          "blocks": [
+            {
+              "text": "Fíjate también en los kilómetros incluidos y en lo que cuesta devolver el coche antes de tiempo."
+            }
+          ]
+        },
+        {
+          "heading": "¿Qué pasa al terminar el plazo?",
+          "answer": "Al terminar la suscripción AutoVibe puedes devolver el coche, cambiarlo por otro o seguir más meses con el mismo.",
+          "blocks": [
+            {
+              "text": "Piénsalo unas semanas antes de la fecha. Si han cambiado tus trayectos o sois uno más en casa, es buen momento para pasar a otro coche."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/suscripcion/requisitos",
+          "text": "Documentación y requisitos, paso a paso"
+        },
+        {
+          "href": "/alquiler-coche-por-meses/valencia",
+          "text": "¿Solo un mes o dos? Mira los coches en Valencia"
+        }
+      ],
+      "h1": "Suscripción de coche por meses",
+      "opening": "Con AutoVibe tienes un coche por meses con una sola cuota, sin entrada y sin fianza. El plazo va de 1 a 36 meses y el mínimo depende del coche.",
+      "jump": "Qué te pedimos para empezar"
+    },
+    "en": {
+      "updated": "2026-12-27",
+      "title": "Long-term car rental in Spain, 1 to 36 months | AutoVibe",
+      "description": "A car for a month or longer at one monthly fee: maintenance, road tax and the ITV inspection included. No down payment, no deposit. Signed online.",
+      "sections": [
+        {
+          "heading": "Can I rent a car long-term in Spain?",
+          "answer": "Yes. AutoVibe rents cars long-term in Spain as a subscription for 1 to 36 months. The minimum term depends on the car.",
+          "blocks": [
+            {
+              "text": "It suits a stay that is too long for a holiday rental and too short to buy a car: a winter by the sea, a work project, a first year in the country."
+            }
+          ]
+        },
+        {
+          "heading": "Can you rent a car for 12 months?",
+          "answer": "Yes. AutoVibe's subscriptions last 1 to 36 months, so a year is inside the range; the page of each car shows its minimum term.",
+          "blocks": [
+            {
+              "text": "For a season of three or six months, look at the minimum term first and at the model second. That way you only compare cars that fit your dates."
+            }
+          ]
+        },
+        {
+          "heading": "What does the monthly fee cover?",
+          "answer": "AutoVibe's monthly fee covers maintenance, road tax and the ITV, Spain's technical inspection.",
+          "blocks": [
+            {
+              "text": "The service and the inspection don't turn up as extra costs in the middle of your stay. You choose the monthly kilometres when you set up the plan, so think about your regular trips and add some room for days out."
+            }
+          ]
+        },
+        {
+          "id": "que-te-pedimos",
+          "heading": "What you bring to get started",
+          "answer": "To get started, send us a photo of your driving licence and of your passport, DNI or TIE. If someone else will drive too, add their licence. We don't ask for a deposit, payslips or any other proof of income: that risk is ours.",
+          "rule": "Every driver has to be at least 25 and to have held a full licence for two years or more; some models ask for more.",
+          "blocks": [
+            {
+              "text": "You can send the photos on WhatsApp, and the contract is signed online."
+            }
+          ]
+        },
+        {
+          "heading": "What happens at the end of the term?",
+          "answer": "At the end of an AutoVibe subscription you can return the car, change to another one or keep the same car for longer.",
+          "blocks": [
+            {
+              "text": "It helps to decide a few weeks ahead. If your return flight moves, keeping the same car saves you looking for another one; if you now need more space, changing makes more sense."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/suscripcion/requisitos",
+          "text": "What we ask for, and how a subscription compares with a lease"
+        },
+        {
+          "href": "/alquiler-coche-por-meses/valencia",
+          "text": "Only a month or two? See the cars in Valencia"
+        }
+      ],
+      "h1": "Long-term car rental in Spain",
+      "opening": "AutoVibe offers long-term car rental in Spain, or long-term car hire, as a monthly subscription: 1 to 36 months, no down payment and no deposit. The minimum term depends on the car.",
+      "jump": "What you bring to get started"
+    },
+    "uk": {
+      "updated": "2026-12-27",
+      "title": "Довгострокова оренда авто в Іспанії: від 1 до 36 місяців | AutoVibe",
+      "description": "Авто на місяць і довше за один щомісячний платіж: обслуговування, транспортний податок і техогляд включено. Без першого внеску й без депозиту.",
+      "sections": [
+        {
+          "heading": "На який строк можна взяти авто?",
+          "answer": "Підписка на авто в AutoVibe діє від 1 до 36 місяців. Мінімальний строк залежить від авто і вказаний на його сторінці.",
+          "blocks": [
+            {
+              "text": "Авто на місяць або два виручить, коли треба перебути короткий період: ви щойно приїхали, шукаєте роботу чи чекаєте на переїзд. Рік і довше підійде тим, кому авто потрібне щодня. Якщо не знаєте, що обрати, почніть із дати, до якої авто вам точно буде потрібне."
+            }
+          ]
+        },
+        {
+          "heading": "Що входить у щомісячний платіж?",
+          "answer": "До щомісячного платежу AutoVibe входять обслуговування, транспортний податок і техогляд, який в Іспанії називають ITV.",
+          "blocks": [
+            {
+              "text": "Окремо відкладати на них не доведеться. Пробіг на місяць ви обираєте самі, коли налаштовуєте план. Прикиньте постійні поїздки — на роботу, до школи, по продукти — і додайте запас на вихідні."
+            },
+            {
+              "text": "Першого внеску немає. Якщо обираєте з кількох пропозицій, порівнюйте платіж, строк і пробіг разом: окремо вони мало що говорять."
+            }
+          ]
+        },
+        {
+          "id": "que-te-pedimos",
+          "heading": "Що надіслати для початку",
+          "answer": "Для початку надішліть фото посвідчення водія та паспорта, DNI або TIE. Якщо за кермо сідатиме ще хтось, додайте і його посвідчення. Депозиту ми не беремо, довідок про доходи чи зарплату не просимо: цей ризик ми беремо на себе.",
+          "rule": "Кожному водієві має бути щонайменше 25 років, а водійський стаж потрібен від двох років; для деяких моделей вимоги вищі.",
+          "blocks": [
+            {
+              "text": "Фото можна надіслати у WhatsApp, а договір підписують онлайн. Одразу напишіть, на який строк потрібне авто і скільки людей буде за кермом."
+            }
+          ]
+        },
+        {
+          "heading": "Що буде наприкінці строку?",
+          "answer": "Наприкінці строку підписки AutoVibe авто можна повернути, замінити на інше або залишити ще на кілька місяців.",
+          "blocks": [
+            {
+              "text": "Подумайте про це за кілька тижнів до кінця строку. Якщо авто вас влаштовує, простіше його залишити; якщо родина побільшала або їздити доводиться далі, можна замінити його на інше."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/suscripcion/requisitos",
+          "text": "Що потрібно для підписки і чим вона відрізняється від лізингу"
+        },
+        {
+          "href": "/alquiler-coche-por-meses/valencia",
+          "text": "Потрібне авто на місяць чи два? Подивіться, що є у Валенсії"
+        }
+      ],
+      "h1": "Довгострокова оренда авто в Іспанії",
+      "opening": "Довгострокова оренда авто в Іспанії в AutoVibe — це підписка на авто: один платіж на місяць, строк від 1 до 36 місяців, без першого внеску й без депозиту. Мінімальний строк залежить від авто.",
+      "jump": "Що надіслати для початку"
+    },
+    "ru": {
+      "updated": "2026-12-27",
+      "title": "Долгосрочная аренда авто в Испании: от 1 до 36 месяцев | AutoVibe",
+      "description": "Машина на месяц и дольше за один ежемесячный платёж: обслуживание, транспортный налог и техосмотр включены. Без первого взноса и без депозита.",
+      "sections": [
+        {
+          "heading": "На какой срок можно взять авто по подписке?",
+          "answer": "Авто по подписке в AutoVibe можно взять на срок от 1 до 36 месяцев. Минимальный срок зависит от машины и указан на её странице.",
+          "blocks": [
+            {
+              "text": "На месяц машину берут, когда она нужна ненадолго: приехали родители, начался новый проект, своя стоит в ремонте. На год и дольше — когда машина нужна каждый день, а покупать её пока не хочется."
+            }
+          ]
+        },
+        {
+          "heading": "Что входит в ежемесячный платёж?",
+          "answer": "В ежемесячный платёж AutoVibe входят обслуживание, транспортный налог и техосмотр, который в Испании называется ITV.",
+          "blocks": [
+            {
+              "text": "Откладывать на это отдельно не придётся. Пробег в месяц вы выбираете сами, когда настраиваете план. Прикиньте постоянные поездки — на работу, в школу, за покупками — и добавьте запас на выходные."
+            },
+            {
+              "text": "Первого взноса нет. Если выбираете из нескольких предложений, сравнивайте платёж, срок и пробег вместе: по отдельности они мало что говорят."
+            }
+          ]
+        },
+        {
+          "id": "que-te-pedimos",
+          "heading": "Что прислать для начала",
+          "answer": "Для начала пришлите фото водительских прав и паспорта, DNI или TIE. Если за руль будет садиться кто-то ещё, добавьте и его права. Депозит мы не берём, справки о доходах и зарплате не просим: этот риск мы берём на себя.",
+          "rule": "Каждому водителю должно быть не меньше 25 лет, а водительский стаж нужен от двух лет; для некоторых моделей требования выше.",
+          "blocks": [
+            {
+              "text": "Фото можно прислать в WhatsApp, а договор подписывают онлайн. Сразу напишите, на какой срок нужна машина и сколько человек будет за рулём."
+            }
+          ]
+        },
+        {
+          "heading": "Что будет в конце срока?",
+          "answer": "В конце срока подписки AutoVibe машину можно вернуть, поменять на другую или оставить ещё на несколько месяцев.",
+          "blocks": [
+            {
+              "text": "Подумайте об этом за несколько недель. Если машина устраивает, проще её оставить; если в семье пополнение или ездить теперь приходится дальше, можно поменять её на другую."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/suscripcion/requisitos",
+          "text": "Что нужно для подписки и чем она отличается от лизинга"
+        },
+        {
+          "href": "/alquiler-coche-por-meses/valencia",
+          "text": "Нужна машина на месяц или два? Посмотрите, что есть в Валенсии"
+        }
+      ],
+      "h1": "Долгосрочная аренда авто в Испании",
+      "opening": "Долгосрочная аренда авто в Испании у AutoVibe — это подписка: один платёж в месяц, срок от 1 до 36 месяцев, без первого взноса и без депозита. Минимальный срок зависит от машины.",
+      "jump": "Что прислать для начала"
+    }
+  },
+  "valencia": {
+    "es": {
+      "updated": "2026-12-27",
+      "title": "Alquiler de coche por meses en Valencia | AutoVibe",
+      "description": "Coches por meses en Valencia con una sola cuota: mantenimiento, impuesto de circulación e ITV. Sin fianza y sin pedirte la nómina. Mira los coches desde un mes.",
+      "sections": [
+        {
+          "heading": "¿Dónde puedo alquilar un coche por un mes en Valencia?",
+          "answer": "En AutoVibe. Estamos en Valencia y alquilamos coches por meses, con una sola cuota. El plazo mínimo depende del coche.",
+          "blocks": [
+            {
+              "text": "Sirve para situaciones muy distintas: tienes el coche en el taller, empiezas un trabajo en un polígono sin autobús o vienes a la ciudad para un proyecto de dos meses. El precio que ves en cada coche de esta página es el mensual para plazos de uno a tres meses."
+            }
+          ]
+        },
+        {
+          "heading": "Un mes, tres meses o más: cómo elegir el plazo",
+          "answer": "El plazo mínimo depende del coche. En esta página están los coches de AutoVibe que se alquilan desde un mes; los que piden más tiempo están en la página de suscripción.",
+          "blocks": [
+            {
+              "text": "Para decidirte, piensa en la fecha en que dejarás de necesitarlo:"
+            },
+            {
+              "list": [
+                "Un mes, si esa fecha ya está clara y es cercana.",
+                "Dos o tres meses, si dependes de algo que puede retrasarse, como una obra, una mudanza o un coche que has encargado.",
+                "Más tiempo, si vas a usarlo a diario: la suscripción llega hasta los 36 meses, y en la página de suscripción tienes todos los coches."
+              ]
+            },
+            {
+              "text": "Si al terminar el plazo aún lo necesitas, puedes seguir más meses con el mismo coche."
+            }
+          ]
+        },
+        {
+          "id": "que-te-pedimos",
+          "heading": "Qué te pedimos en Valencia",
+          "answer": "Para empezar, mándanos una foto de tu carnet de conducir y de tu DNI, TIE o pasaporte. Si va a conducir alguien más, añade su carnet. No te pedimos fianza, nómina ni ningún otro justificante de ingresos: ese riesgo lo asumimos nosotros.",
+          "rule": "Cada conductor debe tener al menos 25 años y dos de carnet; algunos modelos piden más.",
+          "blocks": [
+            {
+              "text": "Manda las fotos por WhatsApp y dinos qué día necesitas el coche y para cuántos meses. El contrato se firma online."
+            }
+          ]
+        },
+        {
+          "heading": "¿Puedo salir de Valencia con el coche?",
+          "answer": "Sí. El coche de AutoVibe se puede conducir por la España peninsular; para salir de ella hace falta el permiso previo de AutoVibe.",
+          "blocks": [
+            {
+              "text": "Puedes ir a la playa, a ver a la familia a Madrid o a trabajar a Barcelona: todo eso es España peninsular. Las islas quedan fuera. Si estás pensando en cruzar a Francia o a Portugal, pide el permiso antes de organizar el viaje y dinos los países y las fechas de ida y vuelta."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/suscripcion/requisitos",
+          "text": "Requisitos y documentación"
+        },
+        {
+          "href": "/suscripcion",
+          "text": "Qué cubre la cuota y todos los coches, de 1 a 36 meses"
+        }
+      ],
+      "h1": "Alquiler de coche por meses en Valencia",
+      "opening": "¿Necesitas un coche para un mes o para unos meses? AutoVibe está en Valencia y alquila coches por meses, con una sola cuota y sin fianza. Estos son los que puedes tener desde un mes.",
+      "crumb": "Coches por meses en Valencia",
+      "list": {
+        "note": "Precio al mes para plazos de uno a tres meses.",
+        "empty": "Ahora mismo no hay ningún coche desde un mes. Mira todos los coches por suscripción."
+      }
+    },
+    "en": {
+      "updated": "2026-12-27",
+      "title": "Long-term car rental in Valencia, by the month | AutoVibe",
+      "description": "Monthly car rental in Valencia: one fee with maintenance, road tax and the ITV inspection. No deposit, no proof of income. See the cars from one month.",
+      "sections": [
+        {
+          "heading": "Spending a few months in Valencia?",
+          "answer": "AutoVibe rents cars in Valencia by the month, for up to 36 months. The minimum term depends on the car, and the cars on this page start at one month.",
+          "blocks": [
+            {
+              "text": "That fits a winter away from the cold, a university term or the first months after a move, when a daily rate no longer makes sense and buying a car is too soon. The price you see on each car here is the monthly price for one to three months."
+            }
+          ]
+        },
+        {
+          "heading": "One month, three months or longer: how to choose",
+          "answer": "Start with the minimum term, which depends on the car. This page lists the AutoVibe cars you can rent from one month; cars with a longer minimum are on the long-term rental page.",
+          "blocks": [
+            {
+              "text": "Then think about the day you will no longer need the car:"
+            },
+            {
+              "list": [
+                "One month, if that day is fixed and close.",
+                "Two or three months, if you are waiting for something that may take longer, such as a flat, a job or a car you have ordered.",
+                "Longer, if you will be driving every day: a subscription can run for up to 36 months."
+              ]
+            },
+            {
+              "text": "If you still need the car at the end of the term, you can keep it for longer."
+            }
+          ]
+        },
+        {
+          "id": "que-te-pedimos",
+          "heading": "What to bring in Valencia",
+          "answer": "To get started, send us a photo of your driving licence and of your passport, DNI or TIE. If someone else will drive too, add their licence. We don't ask for a deposit, payslips or any other proof of income: that risk is ours.",
+          "rule": "Every driver has to be at least 25 and to have held a full licence for two years or more; some models ask for more.",
+          "blocks": [
+            {
+              "text": "Send the photos on WhatsApp and tell us the day you need the car and for how many months. The contract is signed online."
+            }
+          ]
+        },
+        {
+          "heading": "Can I drive the car outside Valencia?",
+          "answer": "Yes. You can drive an AutoVibe car in mainland Spain; to take it outside the mainland you need AutoVibe's prior permission.",
+          "blocks": [
+            {
+              "text": "A weekend in Madrid, a few days in Andalusia or the drive up to Barcelona are all mainland Spain. The islands are not. If you are thinking of France or Portugal, ask for permission before you plan the trip, and tell us the countries and the dates you leave and return."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/suscripcion/requisitos",
+          "text": "What we ask for, step by step"
+        },
+        {
+          "href": "/suscripcion",
+          "text": "What the fee covers, and all cars for 1 to 36 months"
+        }
+      ],
+      "h1": "Long-term car rental in Valencia, by the month",
+      "opening": "AutoVibe is based in Valencia and rents cars by the month, with one monthly fee and no deposit. These are the cars you can take from one month.",
+      "crumb": "Monthly rental in Valencia",
+      "list": {
+        "note": "Price per month for terms of one to three months.",
+        "empty": "There is no car from one month right now. See all cars for long-term rental."
+      }
+    },
+    "uk": {
+      "updated": "2026-12-27",
+      "title": "Оренда авто у Валенсії на місяць і довше | AutoVibe",
+      "description": "Авто у Валенсії на місяць і довше за один щомісячний платіж: обслуговування й техогляд включено. Депозиту не беремо, довідок про доходи не просимо.",
+      "sections": [
+        {
+          "heading": "Де у Валенсії можна орендувати авто на місяць?",
+          "answer": "В AutoVibe: ми у Валенсії й здаємо авто помісячно, за один щомісячний платіж. Мінімальний строк залежить від авто.",
+          "blocks": [
+            {
+              "text": "Це зручно, коли ви щойно приїхали й облаштовуєтеся, коли дитячий садок і робота в різних кінцях міста або коли власне авто в ремонті. Для кожного авто на цій сторінці вказано ціну за місяць, якщо брати його на строк від одного до трьох місяців."
+            }
+          ]
+        },
+        {
+          "heading": "На місяць, на два чи на пів року: як обрати строк",
+          "answer": "Мінімальний строк залежить від авто. На цій сторінці зібрано авто AutoVibe, які можна взяти на строк від одного місяця; решта — на сторінці довгострокової оренди.",
+          "blocks": [
+            {
+              "text": "Виходьте з дати, після якої авто вже не знадобиться:"
+            },
+            {
+              "list": [
+                "місяць — якщо дата відома й вона близько;",
+                "два або три місяці — якщо все залежить від того, що може затягнутися: від пошуку житла, роботи або ремонту;",
+                "пів року й довше — якщо їздитимете щодня: підписка можлива на строк до 36 місяців."
+              ]
+            },
+            {
+              "text": "Якщо наприкінці строку авто ще потрібне, його можна залишити ще на кілька місяців."
+            }
+          ]
+        },
+        {
+          "id": "que-te-pedimos",
+          "heading": "Що знадобиться у Валенсії",
+          "answer": "Для початку надішліть фото посвідчення водія та паспорта, DNI або TIE. Якщо за кермо сідатиме ще хтось, додайте і його посвідчення. Депозиту ми не беремо, довідок про доходи чи зарплату не просимо: цей ризик ми беремо на себе.",
+          "rule": "Кожному водієві має бути щонайменше 25 років, а водійський стаж потрібен від двох років; для деяких моделей вимоги вищі.",
+          "blocks": [
+            {
+              "text": "Фото надішліть у WhatsApp і напишіть, з якого дня та на скільки місяців потрібне авто. Договір підписують онлайн."
+            }
+          ]
+        },
+        {
+          "heading": "Чи можна виїжджати на авто за межі Валенсії?",
+          "answer": "Так. На авто AutoVibe можна їздити всією материковою Іспанією; щоб виїхати за її межі, потрібно заздалегідь отримати дозвіл AutoVibe.",
+          "blocks": [
+            {
+              "text": "З’їздити до знайомих в Аліканте, на вихідні до Мадрида чи у справах до Барселони можна: усе це материкова Іспанія. Острови до неї не входять. Якщо збираєтеся до Франції чи Португалії, попросіть дозволу до того, як планувати поїздку, і назвіть країни та дати виїзду й повернення."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/suscripcion/requisitos",
+          "text": "Що потрібно, щоб узяти авто"
+        },
+        {
+          "href": "/suscripcion",
+          "text": "Що входить у платіж і всі авто на строк від 1 до 36 місяців"
+        }
+      ],
+      "h1": "Оренда авто у Валенсії на місяць і довше",
+      "opening": "AutoVibe розташований у Валенсії та здає авто помісячно: один платіж на місяць, без депозиту. Нижче — авто, які можна взяти на строк від одного місяця.",
+      "crumb": "Авто у Валенсії на місяць",
+      "list": {
+        "note": "Ціна за місяць, якщо брати авто на строк від одного до трьох місяців.",
+        "empty": "Зараз немає авто на строк від одного місяця. Перегляньте всі авто за підпискою."
+      }
+    },
+    "ru": {
+      "updated": "2026-12-27",
+      "title": "Долгосрочная аренда авто в Валенсии: на месяц и дольше | AutoVibe",
+      "description": "Машина в Валенсии на месяц и дольше за один ежемесячный платёж: обслуживание и техосмотр включены. Депозит не берём, справки о доходах не просим.",
+      "sections": [
+        {
+          "heading": "Где в Валенсии взять машину на месяц и дольше?",
+          "answer": "В AutoVibe: мы в Валенсии и сдаём машины помесячно, за один ежемесячный платёж. Минимальный срок зависит от машины.",
+          "blocks": [
+            {
+              "text": "Это выручает, когда вы только приехали и ещё не знаете, нужна ли своя машина, когда ищете жильё в разных районах или когда работа далеко от метро. У каждой машины на этой странице указана цена в месяц при сроке от одного до трёх месяцев."
+            }
+          ]
+        },
+        {
+          "heading": "На месяц, на два или на полгода: как выбрать срок",
+          "answer": "Минимальный срок зависит от машины. На этой странице собраны машины AutoVibe, которые можно взять на срок от одного месяца; остальные — на странице долгосрочной аренды.",
+          "blocks": [
+            {
+              "text": "Отталкивайтесь от даты, после которой машина будет не нужна:"
+            },
+            {
+              "list": [
+                "месяц — если дата уже известна и она близко;",
+                "два или три месяца — если всё зависит от того, что может затянуться: от поиска квартиры, ремонта или покупки своей машины;",
+                "полгода и дольше — если ездить будете каждый день: подписка возможна на срок до 36 месяцев."
+              ]
+            },
+            {
+              "text": "Если в конце срока машина ещё нужна, её можно оставить ещё на несколько месяцев."
+            }
+          ]
+        },
+        {
+          "id": "que-te-pedimos",
+          "heading": "Что понадобится в Валенсии",
+          "answer": "Для начала пришлите фото водительских прав и паспорта, DNI или TIE. Если за руль будет садиться кто-то ещё, добавьте и его права. Депозит мы не берём, справки о доходах и зарплате не просим: этот риск мы берём на себя.",
+          "rule": "Каждому водителю должно быть не меньше 25 лет, а водительский стаж нужен от двух лет; для некоторых моделей требования выше.",
+          "blocks": [
+            {
+              "text": "Фото пришлите в WhatsApp и напишите, с какого дня и на сколько месяцев нужна машина. Договор подписывают онлайн."
+            }
+          ]
+        },
+        {
+          "heading": "Можно ли выезжать на машине за пределы Валенсии?",
+          "answer": "Да. На машине AutoVibe можно ездить по всей материковой Испании; чтобы выехать за её пределы, нужно заранее получить разрешение AutoVibe.",
+          "blocks": [
+            {
+              "text": "Съездить к друзьям в Аликанте, на выходные в Мадрид или по делам в Барселону можно: всё это материковая Испания. Острова в неё не входят. Если собираетесь во Францию или Португалию, попросите разрешение до того, как планировать поездку, и назовите страны и даты выезда и возвращения."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/suscripcion/requisitos",
+          "text": "Что нужно, чтобы взять машину"
+        },
+        {
+          "href": "/suscripcion",
+          "text": "Что входит в платёж и все машины на срок от 1 до 36 месяцев"
+        }
+      ],
+      "h1": "Долгосрочная аренда авто в Валенсии",
+      "opening": "AutoVibe находится в Валенсии и сдаёт машины помесячно: один платёж в месяц, без депозита. Ниже — машины, которые можно взять на срок от одного месяца.",
+      "crumb": "Машина в Валенсии на месяц",
+      "list": {
+        "note": "Цена в месяц при сроке от одного до трёх месяцев.",
+        "empty": "Сейчас нет машин на срок от одного месяца. Посмотрите все машины по подписке."
+      }
+    }
+  },
+  "home": {
+    "es": {
+      "updated": "2026-12-27",
+      "title": "AutoVibe: coches por suscripción en Valencia, de 1 a 36 meses",
+      "description": "AutoVibe ofrece coches por suscripción en Valencia, de 1 a 36 meses, con una cuota mensual. No pide fianza ni nómina. Mira los coches y qué hace falta.",
+      "sections": [
+        {
+          "heading": "Tu coche por meses, en pocas palabras",
+          "answer": "AutoVibe ofrece coches por suscripción en Valencia, de 1 a 36 meses. No pide fianza ni nómina. Para empezar pide el carnet de conducir de cada conductor y un DNI, TIE o pasaporte.",
+          "blocks": [
+            {
+              "text": "La cuota cubre el mantenimiento, el impuesto de circulación y la ITV. El plazo mínimo depende del coche, y el contrato se firma online. Tú eliges los kilómetros al mes."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/suscripcion/requisitos",
+          "text": "Qué te pedimos"
+        },
+        {
+          "href": "/suscripcion",
+          "text": "Suscripción: todos los coches"
+        },
+        {
+          "href": "/alquiler-coche-por-meses/valencia",
+          "text": "Coches por meses en Valencia"
+        }
+      ]
+    },
+    "en": {
+      "updated": "2026-12-27",
+      "title": "AutoVibe: car subscription in Valencia, 1 to 36 months",
+      "description": "AutoVibe offers car subscriptions in Valencia for 1 to 36 months at a monthly fee. No deposit and no proof of income. See the cars and what to bring.",
+      "sections": [
+        {
+          "heading": "A car by the month, in short",
+          "answer": "AutoVibe offers car subscriptions in Valencia for 1 to 36 months. It asks for no deposit and no proof of income. To get started it asks for the driving licence of every driver and a passport, DNI or TIE.",
+          "blocks": [
+            {
+              "text": "The monthly fee covers maintenance, road tax and the ITV, Spain's technical inspection. The minimum term depends on the car, you choose the monthly kilometres, and the contract is signed online."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/suscripcion/requisitos",
+          "text": "What you bring"
+        },
+        {
+          "href": "/suscripcion",
+          "text": "Long-term rental: all cars"
+        },
+        {
+          "href": "/alquiler-coche-por-meses/valencia",
+          "text": "Monthly rental in Valencia"
+        }
+      ]
+    },
+    "uk": {
+      "updated": "2026-12-27",
+      "title": "AutoVibe: авто за підпискою у Валенсії від 1 до 36 місяців",
+      "description": "AutoVibe: підписка на авто у Валенсії на строк від 1 до 36 місяців. Депозиту не беремо, довідок про доходи не просимо. Авто та перелік того, що потрібно.",
+      "sections": [
+        {
+          "heading": "Авто помісячно: коротко про головне",
+          "answer": "AutoVibe — підписка на авто у Валенсії на строк від 1 до 36 місяців. Депозиту не беремо, довідок про доходи не просимо. Для початку потрібні посвідчення кожного водія та паспорт, DNI або TIE.",
+          "blocks": [
+            {
+              "text": "До щомісячного платежу входять обслуговування, транспортний податок і техогляд. Мінімальний строк залежить від авто, пробіг на місяць можна обрати, договір підписують онлайн. Першого внеску немає."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/suscripcion/requisitos",
+          "text": "Що потрібно для підписки"
+        },
+        {
+          "href": "/suscripcion",
+          "text": "Довгострокова оренда: усі авто"
+        },
+        {
+          "href": "/alquiler-coche-por-meses/valencia",
+          "text": "Авто у Валенсії на місяць"
+        }
+      ]
+    },
+    "ru": {
+      "updated": "2026-12-27",
+      "title": "AutoVibe: авто по подписке в Валенсии от 1 до 36 месяцев",
+      "description": "AutoVibe: подписка на автомобили в Валенсии на срок от 1 до 36 месяцев. Депозит не берём, справки о доходах не просим. Машины и список того, что нужно.",
+      "sections": [
+        {
+          "heading": "Машина помесячно: коротко о главном",
+          "answer": "AutoVibe — подписка на автомобили в Валенсии на срок от 1 до 36 месяцев. Депозит не берём, справки о доходах не просим. Для начала нужны водительские права каждого водителя и паспорт, DNI или TIE.",
+          "blocks": [
+            {
+              "text": "В ежемесячный платёж входят обслуживание, транспортный налог и техосмотр. Минимальный срок зависит от машины, пробег в месяц можно выбрать, договор подписывают онлайн. Первого взноса нет."
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "href": "/suscripcion/requisitos",
+          "text": "Что нужно для подписки"
+        },
+        {
+          "href": "/suscripcion",
+          "text": "Долгосрочная аренда: все машины"
+        },
+        {
+          "href": "/alquiler-coche-por-meses/valencia",
+          "text": "Машина в Валенсии на месяц"
+        }
+      ]
+    }
+  }
+}

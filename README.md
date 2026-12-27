@@ -22,7 +22,9 @@ npm run start
 | `public/media/cars/<number>/` | The original pictures of the car. The site sends smaller copies |
 | `lib/cars/` | Record check, reading the records, price calculation |
 | `lib/routing.ts`, `proxy.ts` | Languages, permanent redirects, missing and removed cars |
-| `lib/i18n/translations.ts` | All texts of the site except the car texts |
+| `lib/i18n/translations.ts` | All texts of the site except the car texts and the texts of the next line. Every page gets them |
+| `content/pages.json`, `lib/pages/` | Texts of the guide, `/suscripcion`, the Valencia page and the home page. They stay on the server |
+| `scripts/texts.mjs` | Writes `content/pages.json` and a part of `public/llms.txt` from the writer's TSV files |
 | `app/[locale]/` | The pages |
 | `scripts/car.mjs` | Add, change, check, preview, publish and remove cars |
 | `ops/` | Release, way back, web server settings |
@@ -53,6 +55,10 @@ The number of a removed car is never used again.
 Covers are square pictures without a price. The site writes the price of the record on top of subscription and rental covers, above "Valencia" (`components/CoverPrice.tsx`). The daily rental price is written without VAT, as on the car page, with "+21% IVA" beside it. One picture can therefore serve all three offers. The old covers with a painted price stay in `public/media/cars/` and are listed in `tests/fixtures/old-priced-covers.txt`; no page uses them.
 
 Rules for prices are in `lib/cars/prices.ts`. `tests/prices.test.ts` compares them with the prices the site showed in December 2026.
+
+## Texts of the four pages
+
+`node scripts/texts.mjs <folder>` reads the writer's TSV files and `llms-addition.txt` from that folder. Never edit `content/pages.json` by hand: change the TSV file and run the script again. A missing or unknown text stops the script and the build. Each page and language keeps the day of its last text change, which goes into the sitemap.
 
 ## Environment variables
 

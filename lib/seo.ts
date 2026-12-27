@@ -3,6 +3,7 @@ import type { Car, Offer } from '@/lib/cars/types';
 import { pictureUrl } from '@/lib/cars/catalogue';
 import { dailyPrice } from '@/lib/cars/prices';
 import { defaultLocale, locales, localizedPath, type Locale } from '@/lib/i18n/locales';
+import type { Section } from '@/lib/pages/texts';
 
 export const SITE_URL = 'https://autovibe.es';
 export const SITE_NAME = 'AutoVibe';
@@ -82,6 +83,35 @@ export const organizationJsonLd = JSON.stringify({
       publisher: { '@id': `${SITE_URL}/#organization` },
     },
   ],
+});
+
+/** One step of the way to a page: its name and its address without the language. */
+export type Crumb = { name: string; path: string };
+
+export const breadcrumbData = (trail: Crumb[], locale: Locale) => ({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: trail.map(({ name, path }, n) => ({ '@type': 'ListItem', position: n + 1, name, item: SITE_URL + localizedPath(path, locale) })),
+});
+
+/** The sections whose heading is a question, with the first answer and the driver rule in the words of the page. */
+export const faqData = (sections: Section[], locale: Locale) => ({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  inLanguage: locale,
+  mainEntity: sections
+    .filter(({ heading }) => heading.endsWith('?'))
+    .map(({ heading, answer, rule }) => ({ '@type': 'Question', name: heading, acceptedAnswer: { '@type': 'Answer', text: rule ? `${answer} ${rule}` : answer } })),
+});
+
+/** What the company does in a city. No price and no street address: the page names neither here. */
+export const serviceData = ({ name, path, city }: { name: string; path: string; city: string }, locale: Locale) => ({
+  '@context': 'https://schema.org',
+  '@type': 'Service',
+  name,
+  url: SITE_URL + localizedPath(path, locale),
+  provider: { '@id': `${SITE_URL}/#organization` },
+  areaServed: { '@type': 'City', name: city },
 });
 
 const CAR_TITLE: Record<Locale, Record<Offer, (n: string) => string>> = {

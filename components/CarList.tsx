@@ -15,6 +15,12 @@ interface CarListProps {
   cars: CarCardData[];
   /** Upper end of the price filter. */
   maximum: number;
+  /** First heading, where it is not the general one of the offer. */
+  heading?: string;
+  /** Short text between the second line and the buttons. */
+  intro?: React.ReactNode;
+  /** What follows below the cars. */
+  children?: React.ReactNode;
 }
 
 /** The three offers as buttons above the list, in the same order on every list. */
@@ -35,7 +41,7 @@ const COMPARE: Record<SortType, (a: CarCardData, b: CarCardData) => number> = {
 };
 
 /** List of the cars of one offer with price filter and sorting. All cars are in the first HTML. */
-export default function CarList({ offer, cars, maximum }: CarListProps) {
+export default function CarList({ offer, cars, maximum, heading, intro, children }: CarListProps) {
   const { t: translate } = useI18n();
   const t = (key: string) => translate(`pages.${offer}.${key}`);
   const [minPrice, setMinPrice] = useState(0);
@@ -71,14 +77,15 @@ export default function CarList({ offer, cars, maximum }: CarListProps) {
       </section>
 
       {/* Text Section */}
-      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mb-12">
+      <section className={`mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 ${intro ? 'mb-5 md:mb-12' : 'mb-12'}`}>
         <div className="text-center">
           <h1 className="mb-4 text-2xl md:text-[40px] font-medium text-gray-900" style={{ fontFamily: 'Inter', fontWeight: 500, lineHeight: '100%', letterSpacing: '0%' }}>
-            {t('title')}
+            {heading ?? t('title')}
           </h1>
           <p className="text-base md:text-[30px] text-black" style={{ fontFamily: 'Inter', fontWeight: 200, lineHeight: '100%', letterSpacing: '0%' }}>
             {t('subtitle')}
           </p>
+          {intro}
         </div>
       </section>
 
@@ -167,6 +174,7 @@ export default function CarList({ offer, cars, maximum }: CarListProps) {
           </div>
         )}
       </section>
+      {children}
     </main>
   );
 }

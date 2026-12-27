@@ -150,8 +150,9 @@ export default function Footer() {
               {t('footer.ciudades.title')}
             </h3>
             <div className="space-y-1.5 sm:space-y-2">
-              <span
-                className="block font-light leading-[100%] tracking-[0%] transition-opacity hover:opacity-80 cursor-default"
+              <Link
+                href="/alquiler-coche-por-meses/valencia"
+                className="block font-light leading-[100%] tracking-[0%] transition-opacity hover:opacity-80"
                 style={{
                   fontFamily: 'Inter, sans-serif',
                   fontSize: 'clamp(14px, 2.5vw, 20px)',
@@ -159,7 +160,7 @@ export default function Footer() {
                 }}
               >
                 {t('footer.ciudades.valencia')}
-              </span>
+              </Link>
               <span
                 className="block font-light leading-[100%] tracking-[0%] transition-opacity hover:opacity-80 cursor-default"
                 style={{
@@ -206,6 +207,17 @@ export default function Footer() {
               {t('footer.conocenos.title')}
             </h3>
             <div className="space-y-1.5 sm:space-y-2">
+              <Link
+                href="/suscripcion/requisitos"
+                className="block font-light leading-[100%] tracking-[0%] transition-opacity hover:opacity-80"
+                style={{
+                  fontFamily: 'Inter, sans-serif',
+                  fontSize: 'clamp(14px, 2.5vw, 20px)',
+                  color: '#DFDBC8',
+                }}
+              >
+                {t('footer.conocenos.requisitos')}
+              </Link>
               <span
                 className="block font-light leading-[100%] tracking-[0%] transition-opacity hover:opacity-80 cursor-default"
                 style={{

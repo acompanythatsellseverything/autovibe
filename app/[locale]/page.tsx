@@ -6,24 +6,20 @@ import FAQ from '@/components/FAQ';
 import FeatureCards from '@/components/FeatureCards';
 import FeaturedCarsSection from '@/components/FeaturedCarsSection';
 import Footer from '@/components/Footer';
+import HomeFacts from '@/components/HomeFacts';
 import HomeHero from '@/components/HomeHero';
 import HowItWorks from '@/components/HowItWorks';
 import PageHero from '@/components/PageHero';
 import TestimonialsSection from '@/components/TestimonialsSection';
 import { cardData, carsFor } from '@/lib/cars/catalogue';
 import { currentLocale } from '@/lib/i18n/current';
-import { translator } from '@/lib/i18n/messages';
+import { pageTexts } from '@/lib/pages/texts';
 import { pageMetadata } from '@/lib/seo';
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await currentLocale();
-  const t = translator(locale);
-  return pageMetadata({
-    path: '/',
-    locale,
-    title: `${t('home.hero.title')} | AutoVibe`,
-    description: t('home.hero.subtitle'),
-  });
+  const { title, description } = pageTexts('home', locale);
+  return pageMetadata({ path: '/', locale, title, description });
 }
 
 export default async function Home() {
@@ -44,6 +40,9 @@ export default async function Home() {
 
         {/* Featured cars, subscription only */}
         <FeaturedCarsSection cars={cars} sectionKey="featuredCars" />
+
+        {/* The offer in short */}
+        <HomeFacts texts={pageTexts('home', locale)} />
 
         {/* Feature Cards Section with Images */}
         <FeatureCards />

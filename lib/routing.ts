@@ -13,6 +13,8 @@ export type Route =
 
 const OFFERS: readonly string[] = ['suscripcion', 'compra', 'empresas'];
 const PAGES = [...OFFERS, 'cars', 'el-club', 'privacy-policy', 'terms-and-conditions', 'success'];
+/** Fixed pages with a two-part address. The first part alone needs no page of its own. */
+const TWO_PART_PAGES = ['suscripcion/requisitos', 'alquiler-coche-por-meses/valencia'];
 
 const isOnOffer = (car: RouteCar | undefined, offer: Offer) => car?.status === 'published' && car.offers[offer];
 
@@ -42,6 +44,8 @@ export function route(pathname: string, cars: RouteCar[], preview = false): Rout
   const servedAt = (path: string): Route => (path === pathname ? { kind: 'pass' } : { kind: 'redirect', to: path, status: 308 });
 
   if (!section) return servedAt(localizedPath('/', locale));
+  const page = [section, ...rest].join('/');
+  if (TWO_PART_PAGES.includes(page)) return servedAt(`/${locale}/${page}`);
   if (!PAGES.includes(section)) return missing('page');
   if (rest.length === 0) return servedAt(`/${locale}/${section}`);
 

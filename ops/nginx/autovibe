@@ -10,6 +10,7 @@ map $autovibe_path $autovibe_address {
     "~^/(?<l>es|en|uk|ru)/cars/(?<n>[^/]+)$"                                 /$l/suscripcion/cars/$n;
     "~^/cars/(?<n>[^/]+)$"                                                   /es/suscripcion/cars/$n;
     "~^/(?<p>(?:suscripcion|compra|empresas)(?:/cars/[^/]+)?)$"              /es/$p;
+    "~^/(?<p>suscripcion/requisitos|alquiler-coche-por-meses/valencia)$"     /es/$p;
     "~^/(?<p>cars|el-club|privacy-policy|terms-and-conditions|success)$"     /es/$p;
 }
 

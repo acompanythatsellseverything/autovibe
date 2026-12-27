@@ -19,6 +19,10 @@ describe('pages', () => {
   it.each(['/en', '/uk', '/ru', '/es/compra', '/en/suscripcion', '/ru/el-club', '/uk/cars', '/es/privacy-policy', '/es/terms-and-conditions', '/es/success', '/es/suscripcion/cars/18'])('%s is served as it is', (path) => {
     expect(to(path)).toEqual({ kind: 'pass' });
   });
+  it.each(['es', 'en', 'uk', 'ru'])('the two-part pages are served in %s', (locale) => {
+    expect(to(`/${locale}/suscripcion/requisitos`)).toEqual({ kind: 'pass' });
+    expect(to(`/${locale}/alquiler-coche-por-meses/valencia`)).toEqual({ kind: 'pass' });
+  });
   it('/ is the Spanish home page', () => {
     expect(to('/')).toEqual({ kind: 'rewrite', to: '/es' });
   });
@@ -29,6 +33,8 @@ describe('address variants reach their page with one permanent redirect', () => 
     ['/es', '/'], ['/es/', '/'], ['/en/', '/en'],
     ['/compra', '/es/compra'], ['/compra/', '/es/compra'], ['/es//compra', '/es/compra'],
     ['/suscripcion/cars/18', '/es/suscripcion/cars/18'],
+    ['/suscripcion/requisitos', '/es/suscripcion/requisitos'], ['/suscripcion/requisitos/', '/es/suscripcion/requisitos'], ['/ru/suscripcion/requisitos/', '/ru/suscripcion/requisitos'],
+    ['/alquiler-coche-por-meses/valencia', '/es/alquiler-coche-por-meses/valencia'], ['/uk/alquiler-coche-por-meses/valencia/', '/uk/alquiler-coche-por-meses/valencia'],
     ['/cars/18', '/es/suscripcion/cars/18'], ['/en/cars/18', '/en/suscripcion/cars/18'], ['/cars/18/', '/es/suscripcion/cars/18'],
   ])('%s to %s', (from, target) => {
     expect(to(from)).toEqual({ kind: 'redirect', to: target, status: 308 });
@@ -41,6 +47,7 @@ describe('missing', () => {
     ['/es/compra/cars/999', '/es/missing/car'], ['/en/suscripcion/cars/018', '/en/missing/car'], ['/uk/empresas/cars/18.5', '/uk/missing/car'], ['/ru/cars/999', '/ru/missing/car'], ['/compra/cars/999', '/es/missing/car'],
     ['/en/empresas/cars/20', '/en/missing/offer'],
     ['/en/nothing', '/en/missing/page'], ['/nothing', '/es/missing/page'], ['/es/en', '/es/missing/page'], ['/es/missing/car', '/es/missing/page'], ['/es/gone/compra/30', '/es/missing/page'], ['/es/compra/cars', '/es/missing/page'], ['/es/compra/cars/18/more', '/es/missing/page'], ['/es/__proto__', '/es/missing/page'],
+    ['/es/alquiler-coche-por-meses', '/es/missing/page'], ['/es/suscripcion/other', '/es/missing/page'], ['/es/suscripcion/requisitos/x', '/es/missing/page'], ['/es/alquiler-coche-por-meses/valencia/x', '/es/missing/page'], ['/es/compra/requisitos', '/es/missing/page'],
   ])('%s shows %s', (path, page) => {
     expect(to(path)).toEqual({ kind: 'missing', to: page });
   });

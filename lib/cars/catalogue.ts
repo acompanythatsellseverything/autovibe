@@ -2,7 +2,7 @@ import path from 'node:path';
 import type { Locale } from '@/lib/i18n/locales';
 import { loadCars } from './load.mjs';
 import { previewToken } from './preview.mjs';
-import { dailyPrice } from './prices';
+import { dailyPrice, monthlyPrice } from './prices';
 import type { Car, Offer } from './types';
 
 /** All cars of this version of the site. A faulty record stops the build with the number of the car. */
@@ -39,6 +39,13 @@ export const cardData = (car: Car, offer: Offer, locale: Locale): CarCardData =>
 });
 
 export const cardsFor = (offer: Offer, locale: Locale) => carsFor(offer).map((car) => cardData(car, offer, locale));
+
+/** Subscription cars of a city that can be taken from one month, cheapest first, with the price for one to three months. */
+export const monthlyCardsIn = (city: string, locale: Locale): CarCardData[] =>
+  carsFor('suscripcion')
+    .filter((car) => car.location === city && car.prices.minMonths === 1)
+    .map((car) => ({ ...cardData(car, 'suscripcion', locale), price: monthlyPrice(car.prices, '1-3', 800) }))
+    .sort((a, b) => a.price - b.price);
 
 /** What a car page shows, in one language. */
 export type CarPageData = {
