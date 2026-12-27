@@ -57,13 +57,15 @@ for (const language of LANGUAGES) for (const offer of OFFERS) {
   const linked = new Set(all(list, /href="([^"]+)"/g).filter((href) => href.includes('/cars/')));
   for (const path of offered) if (!linked.has(path)) problem(`/${language}/${offer} does not link ${path}`);
   for (const path of linked) if (!offered.includes(path)) problem(`/${language}/${offer} links ${path}, which is not on offer`);
-  // The price on a cover is the price of the car page: per month the same, per day with VAT on the cover and without it on the page
+  // The price on a cover is the price of the car page. Per day it is without VAT, and the cover says so in the words of the page
   const cards = all(list, /(<a [^>]*href="[^"]*\/cars\/\d+"[^]*?<\/a>)/g);
   for (const card of offer === 'compra' ? [] : cards) {
     const path = card.match(/href="([^"]+)"/)[1];
     const onCover = Number(card.match(/class="cover-price-amount"[^>]*>€(\d+)\//)?.[1]);
     const onPage = Number(pages.get(path)?.match(/"offers":\{[^}]*?"price":(\d+)/)?.[1]);
-    if (!onCover || (offer === 'empresas' ? Math.round(onCover / 1.21) : onCover) !== onPage) problem(`${path}: the cover says ${onCover}, the page ${onPage}`);
+    if (!onCover || onCover !== onPage) problem(`${path}: the cover says ${onCover}, the page ${onPage}`);
+    const tax = card.match(/class="cover-price-tax"[^>]*>([^<]+)</)?.[1];
+    if (offer === 'empresas' ? !tax || !pages.get(path)?.includes(`>${tax}<`) : tax) problem(`${path}: the cover says "${tax ?? 'nothing'}" about VAT, unlike the page`);
   }
   const missing = await get(`/${language}/${offer}/cars/999999`);
   const text = await missing.text();

@@ -29,7 +29,10 @@ export default function CoverPrice({ price, offer, decorative = false, className
   return (
     <span className={`cover-price ${zenDots.variable} ${unbounded.variable} ${className}`} aria-hidden={decorative || undefined}>
       <span className="cover-price-from" {...words(text.from)} />{' '}
-      <span className="cover-price-amount" style={{ fontSize: `${text.size}cqw` }} {...words(text.amount)} />
+      <span className="cover-price-line" style={{ fontSize: `${text.size}cqw` }}>
+        <span className="cover-price-amount" {...words(text.amount)} />
+        {text.tax && <> <span className="cover-price-tax" {...words(text.tax)} /></>}
+      </span>
     </span>
   );
 }

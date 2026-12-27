@@ -2,6 +2,7 @@ import path from 'node:path';
 import type { Locale } from '@/lib/i18n/locales';
 import { loadCars } from './load.mjs';
 import { previewToken } from './preview.mjs';
+import { dailyPrice } from './prices';
 import type { Car, Offer } from './types';
 
 /** All cars of this version of the site. A faulty record stops the build with the number of the car. */
@@ -17,10 +18,10 @@ export const findCar = (id: string) => publishedCars().find((car) => String(car.
 /** Pictures of a draft are not public yet: their address needs the key of the preview. */
 export const pictureUrl = (car: Car, file: string) => (car.status === 'draft' ? `/api/preview/${car.id}/${previewToken(car.id)}/${file}` : `/media/cars/${car.id}/${file}`);
 
-/** The price a list filters and sorts by, in euros with VAT. */
+/** The price a list shows, filters and sorts by: the number of the car page, so per day without VAT, otherwise with VAT. */
 function listPrice(car: Car, offer: Offer) {
   const { subscriptionBase = 0, subscriptionDiscount, purchase = 0, dailyInclVat = 0 } = car.prices;
-  return { suscripcion: subscriptionBase - subscriptionDiscount, compra: purchase, empresas: dailyInclVat }[offer];
+  return { suscripcion: subscriptionBase - subscriptionDiscount, compra: purchase, empresas: dailyPrice(dailyInclVat) }[offer];
 }
 
 /** Upper end of the price filter: the dearest car, at least 1000. */

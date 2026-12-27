@@ -5,7 +5,7 @@ import { describe, expect, it, vi } from 'vitest';
 import sitemap from '@/app/sitemap';
 import CarCard from '@/components/CarCard';
 import CarDisplayCard from '@/components/CarDisplayCard';
-import { cardData, carsFor, publishedCars } from '@/lib/cars/catalogue';
+import { cardData, cardsFor, carsFor, findCar, publishedCars } from '@/lib/cars/catalogue';
 import { coverPrice } from '@/lib/cars/cover-price';
 import { dailyPrice, monthlyPrice } from '@/lib/cars/prices';
 import { OFFERS } from '@/lib/cars/schema.mjs';
@@ -36,13 +36,22 @@ describe('price on the covers', () => {
       expect(jsonLdPrice(car, 'suscripcion'), `car ${car.id}`).toBe(monthlyPrice(car.prices, '12+', 800));
     }
   });
-  it('is the daily price with VAT, as in the price filter; the business page shows the same price without VAT', () => {
-    for (const car of carsFor('empresas')) {
-      const [onCover, ...more] = euros(listCard(car, 'empresas'));
-      expect(more).toEqual([]);
-      expect(onCover, `car ${car.id}`).toBe(car.prices.dailyInclVat);
-      expect(jsonLdPrice(car, 'empresas'), `car ${car.id}`).toBe(dailyPrice(onCover));
+  it('is the daily price of the business page, without VAT, and says so in the words of that page', () => {
+    for (const locale of locales) for (const car of carsFor('empresas')) {
+      const html = listCard(car, 'empresas', locale);
+      expect(euros(html), `car ${car.id}`).toEqual([dailyPrice(car.prices.dailyInclVat!)]);
+      expect(euros(html), `car ${car.id}`).toEqual([jsonLdPrice(car, 'empresas')]);
+      expect(textOf(html)).toContain(translator(locale)('carPage.masIva'));
     }
+    expect(euros(listCard(findCar('2')!, 'empresas'))).toEqual([99]);
+  });
+  it('is the number that the business list filters and sorts by', () => {
+    for (const card of cardsFor('empresas', 'es')) {
+      expect(card.price, `car ${card.id}`).toBe(euros(listCard(findCar(String(card.id))!, 'empresas'))[0]);
+    }
+  });
+  it('says nothing about VAT on subscription covers', () => {
+    for (const locale of locales) for (const car of carsFor('suscripcion')) expect(listCard(car, 'suscripcion', locale)).not.toMatch(/21%|cover-price-tax/);
   });
   it('is not on the covers of cars for sale', () => {
     for (const car of carsFor('compra')) expect(listCard(car, 'compra')).not.toMatch(/€|cover-price/);
@@ -52,18 +61,18 @@ describe('price on the covers', () => {
     car.prices = { ...car.prices, subscriptionBase: 1234, subscriptionDiscount: 34, dailyInclVat: 77 };
     expect(euros(listCard(car, 'suscripcion'))).toEqual([1200]);
     expect(jsonLdPrice(car, 'suscripcion')).toBe(1200);
-    expect(euros(listCard(car, 'empresas'))).toEqual([77]);
+    expect(euros(listCard(car, 'empresas'))).toEqual([64]);
     expect(jsonLdPrice(car, 'empresas')).toBe(64);
   });
   it.each([
-    ['es', 'desde', '€859/mes', '€120/día'],
-    ['en', 'from', '€859/month', '€120/day'],
-    ['uk', 'від', '€859/місяць', '€120/день'],
-    ['ru', 'от', '€859/месяц', '€120/день'],
-  ] as const)('is written in the language of the page: %s', (locale, from, month, day) => {
+    ['es', 'desde', '€859/mes', '€120/día', '+21% IVA'],
+    ['en', 'from', '€859/month', '€120/day', '+21% VAT'],
+    ['uk', 'від', '€859/місяць', '€120/день', '+21% ПДВ'],
+    ['ru', 'от', '€859/месяц', '€120/день', '+21% НДС'],
+  ] as const)('is written in the language of the page: %s', (locale, from, month, day, tax) => {
     const t = translator(locale);
     expect(coverPrice(859, 'suscripcion', t)).toMatchObject({ from, amount: month });
-    expect(coverPrice(120, 'empresas', t)).toMatchObject({ from, amount: day });
+    expect(coverPrice(120, 'empresas', t)).toMatchObject({ from, amount: day, tax });
   });
   it('gets smaller letters when it is long, so that it stays inside the picture', () => {
     const t = translator('uk');
@@ -74,7 +83,8 @@ describe('price on the covers', () => {
     // 0.85 em is the widest average letter measured in the browser
     for (const locale of locales) for (const offer of ['suscripcion', 'empresas'] as const) for (const price of [45, 120, 9999]) {
       const { amount, size } = coverPrice(price, offer, translator(locale))!;
-      expect(amount.length * 0.85 * size, amount).toBeLessThan(82);
+      // The tax words stand beside the price in two short lines, 17 % of the width with the gap
+      expect(amount.length * 0.85 * size + (offer === 'empresas' ? 17 : 0), amount).toBeLessThan(82);
     }
   });
   it('is read once on the page with all cars, where the card names it below the picture', () => {

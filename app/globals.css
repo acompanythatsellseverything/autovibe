@@ -126,10 +126,21 @@ header.transparent-header {
   font-size: 4.6cqw;
 }
 
-.cover-price > .cover-price-amount {
+.cover-price > .cover-price-line {
   bottom: 13.9%;
 }
 
-.cover-price > [data-text]::before {
+/* "+21% IVA" beside the price, in two short lines */
+.cover-price-tax {
+  display: inline-block;
+  width: min-content;
+  font-size: 3.9cqw;
+  line-height: 1.12;
+  text-align: left;
+  white-space: normal;
+  -webkit-text-stroke-width: 0.8cqw;
+}
+
+.cover-price [data-text]::before {
   content: attr(data-text);
 }
