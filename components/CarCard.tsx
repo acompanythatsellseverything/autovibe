@@ -44,7 +44,7 @@ export default function CarCard({ car }: { car: CarCardData & { location: string
             <div className="flex items-baseline space-x-2">
               <span className="text-sm font-medium text-orange-500">{t('carPage.desde')}</span>
               <span className="text-3xl font-bold text-orange-500">
-                €{car.price}/{t('carPage.mes')}
+                €{car.price}{`/${t('carPage.mes')}`}
               </span>
             </div>
             <div className="text-lg font-semibold text-blue-500">

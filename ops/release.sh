@@ -47,7 +47,7 @@ back() {
 }
 
 release() { # commit
-  local commit new check_pid ok
+  local commit new check_pid ok older
   [ -r "$SOURCE/.env.production" ] || fail "$SOURCE/.env.production is missing"
   git -C "$SOURCE" fetch --quiet origin || say "could not fetch, using what is here"
   commit=$(git -C "$SOURCE" rev-parse --verify --quiet "origin/$1^{commit}" || git -C "$SOURCE" rev-parse --verify --quiet "$1^{commit}") || fail "unknown commit $1"
@@ -80,10 +80,14 @@ release() { # commit
   [ "$ok" = yes ] || { rm -rf "$new"; fail "the check. The live site is unchanged"; }
 
   say "switching"
+  older=$(target previous)
   if ! switch_to "$new" || ! (cd "$new" && node ops/check-site.mjs "http://127.0.0.1:$PORT"); then
     say "the new version has a problem on the live port, switching back"
     back
-    fail "the new version. The version before is on again"
+    # "back" must never lead to the broken version
+    if [ -n "$older" ]; then ln -sfn "$older" "$RELEASES/previous"; else rm -f "$RELEASES/previous"; fi
+    rm -rf "$new"
+    fail "the new version, it was deleted. The version before is on again"
   fi
   say "on: $new"
 
