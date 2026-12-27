@@ -32,7 +32,8 @@ check_old_pictures() { # every file by its public address
   while IFS= read -r file; do
     total=$((total + 1))
     curl -fs -o /dev/null --max-time 20 "$MEDIA_SITE/uploads/$file" || { echo "- $MEDIA_SITE/uploads/$file does not answer" >&2; bad=$((bad + 1)); }
-  done < <(cd "$MEDIA/uploads" && find . -type f ! -name '.*' | sed 's#^\./##')
+  done < <(cd "$MEDIA/uploads" && find . -type f ! -name '.*' | sed 's#^\./##' | node -e '
+    require("fs").readFileSync(0, "utf8").split("\n").filter(Boolean).forEach((f) => console.log(f.split("/").map(encodeURIComponent).join("/")))')
   say "$total old picture addresses, $bad without answer"
   [ "$total" -gt 0 ] && [ "$bad" = 0 ]
 }
