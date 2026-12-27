@@ -2,24 +2,26 @@
 
 import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
+import CoverPrice from '@/components/CoverPrice';
 import type { CarCardData } from '@/lib/cars/catalogue';
+import type { Offer } from '@/lib/cars/types';
 
 interface CarDisplayCardProps {
   car: CarCardData;
-  /** Offer the card leads to, for example /compra. */
-  basePath: string;
+  /** Offer the card leads to. Subscription and daily rental have their price on the cover. */
+  offer: Offer;
   /** True for cards that are visible at once: their pictures load without waiting. */
   first?: boolean;
 }
 
 /** Card of a car: cover of the offer, name and one line of text. */
-export default function CarDisplayCard({ car, basePath, first = false }: CarDisplayCardProps) {
+export default function CarDisplayCard({ car, offer, first = false }: CarDisplayCardProps) {
   return (
-    <Link href={`${basePath}/cars/${car.id}`} className="flex flex-col w-full h-full cursor-pointer">
+    <Link href={`/${offer}/cars/${car.id}`} className="flex flex-col w-full h-full cursor-pointer">
       {/* Картинка машины - квадратная, полностью видна */}
       <div className="relative w-full aspect-square mb-4 rounded-xl overflow-hidden flex-shrink-0">
-        <div className="w-full h-full p-2 box-border flex items-center justify-center rounded-xl overflow-hidden">
-          {/* The requested width is well above the shown one (342 to 384 px), so that the text in the covers stays sharp */}
+        <div className="absolute inset-2">
+          {/* The requested width is well above the shown one (342 to 384 px), so that "Valencia" in the covers stays sharp */}
           <Image
             src={car.cover}
             alt={car.name}
@@ -33,6 +35,7 @@ export default function CarDisplayCard({ car, basePath, first = false }: CarDisp
               e.currentTarget.style.display = 'none';
             }}
           />
+          <CoverPrice price={car.price} offer={offer} />
         </div>
       </div>
 

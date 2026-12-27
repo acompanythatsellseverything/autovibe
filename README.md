@@ -50,6 +50,8 @@ What an address answers:
 
 The number of a removed car is never used again.
 
+Covers are square pictures without a price. The site writes the price of the record on top of subscription and rental covers, above "Valencia" (`components/CoverPrice.tsx`), so one picture can serve all three offers. The old covers with a painted price stay in `public/media/cars/` and are listed in `tests/fixtures/old-priced-covers.txt`; no page uses them.
+
 Rules for prices are in `lib/cars/prices.ts`. `tests/prices.test.ts` compares them with the prices the site showed in December 2026.
 
 ## Environment variables

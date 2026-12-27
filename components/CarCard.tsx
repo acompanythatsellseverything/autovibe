@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import CoverPrice from '@/components/CoverPrice';
 import Link from '@/components/LocalizedLink';
 import type { CarCardData } from '@/lib/cars/catalogue';
 import { useI18n } from '@/lib/i18n/context';
@@ -28,6 +29,8 @@ export default function CarCard({ car }: { car: CarCardData & { location: string
               e.currentTarget.style.display = 'none';
             }}
           />
+          {/* The picture is a square, cut off above and below */}
+          <CoverPrice price={car.price} offer="suscripcion" decorative className="inset-x-0 top-1/2 aspect-square -translate-y-1/2" />
         </div>
 
         {/* Content */}

@@ -38,7 +38,7 @@ export default async function MissingPage({ reason, offer, cars }: MissingPagePr
         </div>
         <div className="grid grid-cols-1 justify-items-center gap-6 sm:grid-cols-2 sm:justify-items-stretch sm:gap-8 lg:grid-cols-3">
           {cars.map((car) => (
-            <CarDisplayCard key={car.id} car={cardData(car, offer, locale)} basePath={`/${offer}`} />
+            <CarDisplayCard key={car.id} car={cardData(car, offer, locale)} offer={offer} />
           ))}
         </div>
       </main>

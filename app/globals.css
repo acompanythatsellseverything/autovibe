@@ -98,3 +98,38 @@ header.transparent-header {
     height: calc(100vw * 0.48) !important; /* 48% от ширины на 2xl */
   }
 }
+
+/* Price on a cover. All sizes are parts of the width of the picture (cqw), so it scales with it. */
+.cover-price {
+  position: absolute;
+  container-type: inline-size;
+  pointer-events: none;
+}
+
+.cover-price > span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  font-family: var(--font-zen-dots), var(--font-unbounded), sans-serif;
+  font-weight: 500;
+  font-synthesis: none;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  color: #ffe1e4;
+  -webkit-text-stroke: 0.95cqw #ff6a00;
+  paint-order: stroke fill;
+}
+
+.cover-price > .cover-price-from {
+  bottom: 22.8%;
+  font-size: 4.6cqw;
+}
+
+.cover-price > .cover-price-amount {
+  bottom: 13.9%;
+}
+
+.cover-price > [data-text]::before {
+  content: attr(data-text);
+}

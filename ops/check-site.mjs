@@ -1,5 +1,7 @@
 // Checks a running site from the outside, without a browser: node ops/check-site.mjs http://127.0.0.1:3002
 // Used by release.sh before and after switching. Ends with 1 when something is wrong.
+import { readFileSync } from 'node:fs';
+
 const base = (process.argv[2] ?? 'http://127.0.0.1:3001').replace(/\/$/, '');
 const PUBLIC = 'https://autovibe.es';
 const LANGUAGES = ['es', 'en', 'uk', 'ru'];
@@ -46,12 +48,23 @@ await inGroups(addresses, 8, async (address) => {
   }
 });
 
+const oldCovers = readFileSync(new URL('../tests/fixtures/old-priced-covers.txt', import.meta.url), 'utf8').trim().split('\n').map((file) => file.split('/').at(-1));
+for (const [path, html] of pages) for (const file of oldCovers) if (html.includes(file)) problem(`${path}: names ${file}, a cover with an old painted price`);
+
 for (const language of LANGUAGES) for (const offer of OFFERS) {
   const list = pages.get(`/${language}/${offer}`) ?? '';
   const offered = [...pages.keys()].filter((path) => path.startsWith(`/${language}/${offer}/cars/`));
   const linked = new Set(all(list, /href="([^"]+)"/g).filter((href) => href.includes('/cars/')));
   for (const path of offered) if (!linked.has(path)) problem(`/${language}/${offer} does not link ${path}`);
   for (const path of linked) if (!offered.includes(path)) problem(`/${language}/${offer} links ${path}, which is not on offer`);
+  // The price on a cover is the price of the car page: per month the same, per day with VAT on the cover and without it on the page
+  const cards = all(list, /(<a [^>]*href="[^"]*\/cars\/\d+"[^]*?<\/a>)/g);
+  for (const card of offer === 'compra' ? [] : cards) {
+    const path = card.match(/href="([^"]+)"/)[1];
+    const onCover = Number(card.match(/class="cover-price-amount"[^>]*>€(\d+)\//)?.[1]);
+    const onPage = Number(pages.get(path)?.match(/"offers":\{[^}]*?"price":(\d+)/)?.[1]);
+    if (!onCover || (offer === 'empresas' ? Math.round(onCover / 1.21) : onCover) !== onPage) problem(`${path}: the cover says ${onCover}, the page ${onPage}`);
+  }
   const missing = await get(`/${language}/${offer}/cars/999999`);
   const text = await missing.text();
   if (missing.status !== 404 || !text.includes(`<html lang="${language}"`) || !/<h1/.test(text)) problem(`missing car, ${language} ${offer}: answers ${missing.status} or without a page in its language`);

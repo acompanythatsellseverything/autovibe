@@ -5,6 +5,7 @@ import Link from '@/components/LocalizedLink';
 import Image from 'next/image';
 import CarDisplayCard from '@/components/CarDisplayCard';
 import type { CarCardData } from '@/lib/cars/catalogue';
+import type { Offer } from '@/lib/cars/types';
 import { useI18n } from '@/lib/i18n/context';
 
 type HomeSectionKey = 'featuredCars' | 'carsForSale' | 'shortTermRental';
@@ -13,26 +14,24 @@ interface FeaturedCarsSectionProps {
   cars: CarCardData[];
   /** Section for title/verMas and link. Default: long-term (suscripcion). */
   sectionKey?: HomeSectionKey;
-  /** Base path for cards and "ver más" link. Determines which cover image is shown (image / image_compra / image_empresas). */
-  basePath?: string;
 }
 
-const SECTION_DEFAULTS: Record<HomeSectionKey, string> = {
-  featuredCars: '/suscripcion',
-  carsForSale: '/compra',
-  shortTermRental: '/empresas',
+/** Offer of a section: its cards and its "ver más" link lead there. */
+const SECTION_OFFERS: Record<HomeSectionKey, Offer> = {
+  featuredCars: 'suscripcion',
+  carsForSale: 'compra',
+  shortTermRental: 'empresas',
 };
 
 /**
  * Галерея машин на главной: долгосрочная (suscripcion), покупка (compra) или короткосрочная аренда (empresas).
- * Для каждой секции показывается своя обложка (image / image_compra / image_empresas).
  */
 export default function FeaturedCarsSection({
   cars,
   sectionKey = 'featuredCars',
-  basePath = SECTION_DEFAULTS[sectionKey],
 }: FeaturedCarsSectionProps) {
   const { t } = useI18n();
+  const offer = SECTION_OFFERS[sectionKey];
   const scrollContainerRef = useRef<HTMLDivElement>(null);
   const [currentIndex, setCurrentIndex] = useState(0);
 
@@ -91,7 +90,7 @@ export default function FeaturedCarsSection({
             {t(`home.${sectionKey}.title`)}
           </h2>
           <Link
-            href={basePath}
+            href={`/${offer}`}
             className="text-[#FB3B55] hover:text-[#FB3B55]/80 no-underline md:underline text-lg md:text-[20px] font-normal whitespace-nowrap"
             style={{ fontFamily: 'Inter', fontWeight: 400, lineHeight: '100%', letterSpacing: '0%' }}
           >
@@ -129,7 +128,7 @@ export default function FeaturedCarsSection({
                   flexShrink: 0,
                 }}
               >
-                <CarDisplayCard car={car} basePath={basePath} />
+                <CarDisplayCard car={car} offer={offer} />
               </div>
             ))}
           </div>

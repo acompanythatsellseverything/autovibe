@@ -43,7 +43,7 @@ export default async function Home() {
         <HomeHero />
 
         {/* Featured cars, subscription only */}
-        <FeaturedCarsSection cars={cars} sectionKey="featuredCars" basePath="/suscripcion" />
+        <FeaturedCarsSection cars={cars} sectionKey="featuredCars" />
 
         {/* Feature Cards Section with Images */}
         <FeatureCards />

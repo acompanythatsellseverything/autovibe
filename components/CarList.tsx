@@ -158,7 +158,7 @@ export default function CarList({ offer, cars, maximum }: CarListProps) {
         {shownCars.length > 0 ? (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 justify-items-center sm:justify-items-stretch">
             {shownCars.map((car, index) => (
-              <CarDisplayCard key={car.id} car={car} basePath={`/${offer}`} first={index < 3} />
+              <CarDisplayCard key={car.id} car={car} offer={offer} first={index < 3} />
             ))}
           </div>
         ) : (
