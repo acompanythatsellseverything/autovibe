@@ -58,7 +58,7 @@ Rules for prices are in `lib/cars/prices.ts`. `tests/prices.test.ts` compares th
 
 ## Texts of the four pages
 
-`node scripts/texts.mjs <folder>` reads the writer's TSV files and `llms-addition.txt` from that folder. Never edit `content/pages.json` by hand: change the TSV file and run the script again. A missing or unknown text stops the script and the build. Each page and language keeps the day of its last text change, which goes into the sitemap.
+`node scripts/texts.mjs <folder>` reads the writer's TSV files and `llms-addition.txt` from that folder. Never edit `content/pages.json` by hand: change the TSV file and run the script again. A missing or unknown text stops the script and the build. Rows with `.cta.` are the calls to action at the end of a section: a line with a button, a sentence with a linked part, or three cars with a button. Each page and language keeps the day of its last text change, which goes into the sitemap.
 
 ## Environment variables
 

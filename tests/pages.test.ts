@@ -3,12 +3,13 @@ import { createElement, type ReactElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it, vi } from 'vitest';
 import type { Metadata } from 'next';
-import { carsFor } from '@/lib/cars/catalogue';
+import { cardsFor, carsFor, cheapestCards } from '@/lib/cars/catalogue';
 import { monthlyPrice } from '@/lib/cars/prices';
 import { I18nProvider } from '@/lib/i18n/context';
 import { locales, type Locale } from '@/lib/i18n/locales';
 import { browserMessages, translator } from '@/lib/i18n/messages';
-import { pageTexts, type PageName } from '@/lib/pages/texts';
+import { CAR_LIST_ID, toCars } from '@/lib/pages/car-links';
+import { pageTexts, type PageName, type Section } from '@/lib/pages/texts';
 
 const now = vi.hoisted(() => ({ locale: 'es' }));
 vi.mock('next/root-params', () => ({ locale: async () => now.locale }));
@@ -86,11 +87,11 @@ describe.each(each)('page %s in %s', (page, locale) => {
     const { sections, links, opening, jump, crumb, button } = texts;
     const all = [opening, jump, crumb, button, texts.list?.note, ...links.map((l) => l.text), ...sections.flatMap((s) => [s.heading, s.answer, s.rule, ...s.blocks.flatMap((b) => ('list' in b ? b.list : [b.text]))])];
     for (const part of all) if (part) expect(text).toContain(part);
-    for (const { href } of links) expect(html).toContain(`href="/${locale}${href}"`);
+    for (const { href } of links) expect(html).toContain(`href="/${locale}${page === 'requisitos' ? toCars(href) : href}"`);
   });
   it('differs from the Spanish texts', () => {
     if (locale === 'es') return;
-    const strings = (value: unknown): string[] => (typeof value === 'string' ? [value] : value && typeof value === 'object' ? Object.entries(value).flatMap(([k, v]) => (['href', 'id', 'updated'].includes(k) ? [] : strings(v))) : []);
+    const strings = (value: unknown): string[] => (typeof value === 'string' ? (/\p{L}/u.test(value) ? [value] : []) : value && typeof value === 'object' ? Object.entries(value).flatMap(([k, v]) => (['href', 'id', 'updated'].includes(k) ? [] : strings(v))) : []);
     const spanish = new Set(strings(pageTexts(page, 'es')));
     expect(strings(texts).filter((s) => spanish.has(s))).toEqual([]);
   });
@@ -190,4 +191,71 @@ it('the new texts are not sent to the browser with every page', () => {
 it('llms.txt names the new pages in four languages', () => {
   const llms = fs.readFileSync('public/llms.txt', 'utf8');
   for (const l of locales) for (const page of ['requisitos', 'suscripcion', 'valencia'] as const) expect(llms).toContain(`https://autovibe.es/${l}${PATHS[page]}`);
+});
+
+describe('calls to action in the guide', () => {
+  const button = { href: '/suscripcion', text: 'All cars' };
+  const FORMS: Record<string, NonNullable<Section['cta']>> = {
+    line: { line: 'Which car?', button },
+    whatsapp: { line: 'A question?', button: { href: 'whatsapp', text: 'Ask' } },
+    inline: { before: 'First ', link: { href: '/alquiler-coche-por-meses/valencia', text: 'see the cars' }, after: ', then write.' },
+    heading: { heading: 'Which one?', button },
+  };
+  async function show(form: keyof typeof FORMS, locale: Locale = 'ru', cars = cheapestCards('suscripcion', locale, 3)) {
+    const { default: TextSections } = await import('@/components/TextSections');
+    const sections = [{ heading: 'Section', answer: 'Answer.', blocks: [{ text: 'Last paragraph.' }], cta: FORMS[form] }];
+    return renderToStaticMarkup(createElement(I18nProvider, { locale, messages: browserMessages(locale) } as React.ComponentProps<typeof I18nProvider>, createElement(TextSections, { sections, cars })));
+  }
+
+  it.each(locales)('leads to the car list in the language of the page, below the last paragraph: %s', async (locale) => {
+    const html = await show('line', locale);
+    expect(html).toMatch(new RegExp(`<a [^>]*href="/${locale}/suscripcion#${CAR_LIST_ID}"[^>]*>All cars</a>`));
+    expect(html.indexOf('Which car?')).toBeGreaterThan(html.indexOf('Last paragraph.'));
+    expect(html).not.toContain('/cars/');
+  });
+  it('links the marked part of a sentence and nothing else', async () => {
+    const html = await show('inline');
+    expect(html).toMatch(new RegExp(`First <a [^>]*href="/ru/alquiler-coche-por-meses/valencia#${CAR_LIST_ID}"[^>]*>see the cars</a>, then write\\.`));
+  });
+  it('opens WhatsApp with the number of the site', async () => {
+    expect(await show('whatsapp')).toMatch(/<a [^>]*href="https:\/\/api\.whatsapp\.com\/send\?phone=34613295610"[^>]*>Ask<\/a>/);
+  });
+  it('shows the three cheapest cars with the prices of the subscription list, and a line that is no heading', async () => {
+    const html = await show('heading');
+    const list = cardsFor('suscripcion', 'ru').sort((a, b) => a.price - b.price);
+    const cards = html.match(/<a [^>]*\/cars\/\d+"[^]*?<\/a>/g)!;
+    expect(cards).toHaveLength(3);
+    cards.forEach((card, n) => {
+      const car = list.find((c) => card.includes(`"/ru/suscripcion/cars/${c.id}"`))!;
+      expect(car.price).toBe(list[n].price);
+      expect(textOf(card)).toContain(`€${car.price}`);
+    });
+    expect(html).toMatch(/<p[^>]*>Which one\?<\/p>/);
+    expect(html).toContain(`/suscripcion#${CAR_LIST_ID}"`);
+  });
+  it('without a car keeps only the button', async () => {
+    const html = await show('heading', 'ru', []);
+    expect(html).not.toContain('Which one?');
+    expect(html).not.toContain('/cars/');
+    expect(html).toContain('All cars');
+  });
+  it('the lists it leads to have the address', async () => {
+    for (const page of ['suscripcion', 'valencia'] as const) {
+      const { html } = await open(page, 'es');
+      expect(html.split(`id="${CAR_LIST_ID}"`)).toHaveLength(2);
+      expect(html.indexOf(`id="${CAR_LIST_ID}"`)).toBeLessThan(html.indexOf('href="/es/suscripcion/cars/'));
+    }
+  });
+  it.each(locales)('every one of the delivered texts is on the page and none in the page data: %s', async (locale) => {
+    const { html, text, data } = await open('requisitos', locale);
+    for (const { cta } of pageTexts('requisitos', locale).sections) {
+      if (!cta) continue;
+      const parts = 'link' in cta ? [`${cta.before}${cta.link.text}${cta.after}`] : ['line' in cta ? cta.line : cta.heading, cta.button.text];
+      for (const part of parts) {
+        expect(textOf(html.replace(/<\/?a[^>]*>/g, ''))).toContain(part);
+        expect(JSON.stringify(data)).not.toContain(part);
+      }
+    }
+    expect(text).not.toMatch(/[[\]]/);
+  });
 });

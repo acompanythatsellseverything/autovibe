@@ -8,6 +8,7 @@ import CarDisplayCard from './CarDisplayCard';
 import DoubleRangeSlider from './DoubleRangeSlider';
 import Link from '@/components/LocalizedLink';
 import { RightArr } from './icons/RightArr';
+import { CAR_LIST_ID } from '@/lib/pages/car-links';
 import { useI18n } from '@/lib/i18n/context';
 
 interface CarListProps {
@@ -125,8 +126,8 @@ export default function CarList({ offer, cars, maximum, heading, intro, children
           })}
         </div>
 
-        {/* Price Slider and Sort Filter below */}
-        <div className="flex flex-col md:flex-row gap-8 items-end">
+        {/* Price Slider and Sort Filter below. Links to the cars lead here: filter and first cars are visible together */}
+        <div id={CAR_LIST_ID} className="scroll-mt-24 sm:scroll-mt-28 md:scroll-mt-32 flex flex-col md:flex-row gap-8 items-end">
           {/* Price Slider - Left - размером с одну колонку машин (ширина одной карточки из сетки 3 колонки) */}
           <div className="w-full md:max-w-[calc((100%-4rem)/3)]">
             <DoubleRangeSlider

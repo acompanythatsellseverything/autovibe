@@ -6,8 +6,10 @@ import JsonLd from '@/components/JsonLd';
 import Link from '@/components/LocalizedLink';
 import TextSections, { TextLinks } from '@/components/TextSections';
 import WhatsAppButton from '@/components/WhatsAppButton';
+import { cheapestCards } from '@/lib/cars/catalogue';
 import { currentLocale } from '@/lib/i18n/current';
 import { translator } from '@/lib/i18n/messages';
+import { toCars } from '@/lib/pages/car-links';
 import { pageTexts } from '@/lib/pages/texts';
 import { breadcrumbData, faqData, pageMetadata } from '@/lib/seo';
 
@@ -40,11 +42,11 @@ export default async function RequisitosPage() {
           <p className="mb-6 text-lg font-light leading-relaxed text-black md:text-[22px] md:leading-relaxed">{opening}</p>
           <div className="mb-4 flex flex-col gap-3 sm:flex-row">
             <WhatsAppButton placement="guide">{button}</WhatsAppButton>
-            {cars && <Link href={cars.href} className="rounded-2xl border-2 border-[#603361] px-6 py-2.5 text-center text-[#603361] transition-colors hover:bg-[#603361] hover:text-white">{cars.text}</Link>}
+            {cars && <Link href={toCars(cars.href)} className="rounded-2xl border-2 border-[#603361] px-6 py-2.5 text-center text-[#603361] transition-colors hover:bg-[#603361] hover:text-white">{cars.text}</Link>}
           </div>
         </div>
-        <TextSections sections={sections} />
-        <TextLinks links={links} />
+        <TextSections sections={sections} cars={cheapestCards('suscripcion', locale, 3)} />
+        <TextLinks links={links.map(({ href, text }) => ({ href: toCars(href), text }))} />
       </main>
       <div className="h-8"></div>
       <Footer />

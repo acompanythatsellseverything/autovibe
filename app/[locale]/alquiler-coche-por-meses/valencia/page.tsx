@@ -8,6 +8,7 @@ import TextSections, { TextLinks } from '@/components/TextSections';
 import { monthlyCardsIn } from '@/lib/cars/catalogue';
 import { currentLocale } from '@/lib/i18n/current';
 import { translator } from '@/lib/i18n/messages';
+import { CAR_LIST_ID } from '@/lib/pages/car-links';
 import { pageTexts } from '@/lib/pages/texts';
 import { breadcrumbData, faqData, pageMetadata, serviceData } from '@/lib/seo';
 
@@ -37,7 +38,9 @@ export default async function ValenciaPage() {
           <h1 className="mb-4 text-balance text-[28px] font-medium leading-tight text-gray-900 md:text-[40px]">{h1}</h1>
           <p className="text-base font-light leading-relaxed text-black md:text-[22px] md:leading-relaxed">{opening}</p>
         </div>
-        <MonthlyCars cars={monthlyCardsIn('Valencia', locale)} {...list} />
+        <div id={CAR_LIST_ID} className="scroll-mt-24 sm:scroll-mt-28 md:scroll-mt-32">
+          <MonthlyCars cars={monthlyCardsIn('Valencia', locale)} {...list} />
+        </div>
         <div className="pt-8">
           <TextSections sections={sections} />
           <TextLinks links={links} />

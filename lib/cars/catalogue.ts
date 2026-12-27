@@ -40,6 +40,9 @@ export const cardData = (car: Car, offer: Offer, locale: Locale): CarCardData =>
 
 export const cardsFor = (offer: Offer, locale: Locale) => carsFor(offer).map((car) => cardData(car, offer, locale));
 
+/** The cars with the lowest price in the list of an offer, cheapest first. */
+export const cheapestCards = (offer: Offer, locale: Locale, count: number) => cardsFor(offer, locale).sort((a, b) => a.price - b.price).slice(0, count);
+
 /** Subscription cars of a city that can be taken from one month, cheapest first, with the price for one to three months. */
 export const monthlyCardsIn = (city: string, locale: Locale): CarCardData[] =>
   carsFor('suscripcion')

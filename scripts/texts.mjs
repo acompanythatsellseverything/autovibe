@@ -36,6 +36,17 @@ function rowsOf(/** @type {string} */ file) {
   return languages;
 }
 
+/** The part of a call to action that one row holds. */
+function ctaPart(/** @type {string} */ key, /** @type {string} */ text) {
+  const [kind, href] = key.split(/:(.*)/);
+  if (kind === 'button' && href) return { button: { href, text } };
+  if (kind === 'inline' && href) {
+    const parts = text.match(/^([^[\]]*)\[([^[\]]+)\]([^[\]]*)$/);
+    if (parts) return { before: parts[1], link: { href, text: parts[2] }, after: parts[3] };
+  }
+  return ['line', 'heading'].includes(key) ? { [key]: text } : { [`cta.${key}`]: text };
+}
+
 /** One page in one language. */
 function pageOf(/** @type {Map<string, string>} */ texts, /** @type {string} */ name) {
   /** @type {Record<string, any>} */
@@ -43,6 +54,14 @@ function pageOf(/** @type {Map<string, string>} */ texts, /** @type {string} */ 
   /** @type {Map<string, any>} */
   const sections = new Map();
   for (const [key, text] of texts) {
+    const [, ctaSection, ctaKey] = key.match(/^(s\d+)\.cta\.(.+)$/) ?? [];
+    if (sections.has(ctaSection)) {
+      const section = sections.get(ctaSection);
+      const more = ctaPart(ctaKey, text);
+      if (section.cta && Object.keys(more).some((k) => k in section.cta)) throw new Error(`${name} ${ctaSection}: two calls to action`);
+      section.cta = { ...section.cta, ...more };
+      continue;
+    }
     const part = key.match(/^(s\d+)\.(h|answer|rule|p\d+|li\d+)$/);
     if (part) {
       const [, number, kind] = part;
@@ -62,6 +81,10 @@ function pageOf(/** @type {Map<string, string>} */ texts, /** @type {string} */ 
   return page;
 }
 
+const ctaTarget = (/** @type {NonNullable<import('../lib/pages/schema.mjs').Section['cta']>} */ cta) => ('link' in cta ? cta.link : cta.button).href;
+/** Which call to action stands in which section: the same in all languages. */
+const ctaKeys = (/** @type {import('../lib/pages/schema.mjs').Section[]} */ sections) => sections.map(({ cta }, n) => (cta ? `s${n + 1} ${Object.keys(cta)} ${ctaTarget(cta)}` : '')).filter(Boolean).join('\n');
+
 /** All texts, checked. `updated` is still the same day for all. */
 export function readTexts(/** @type {string} */ folder, day = '2000-01-01') {
   const pages = checkPages(
@@ -72,11 +95,15 @@ export function readTexts(/** @type {string} */ folder, day = '2000-01-01') {
       }),
     ),
   );
-  for (const [name, languages] of Object.entries(pages)) for (const [language, { links }] of Object.entries(languages)) for (const { href } of links) {
-    const [address, id] = href.split('#');
-    const target = /** @type {PageName | undefined} */ (Object.keys(PATHS).find((page) => PATHS[/** @type {PageName} */ (page)] === address));
-    if (!target) throw new Error(`${name} ${language}: the link to ${href} leads to none of the four pages`);
-    if (id && !pages[target][/** @type {'es'} */ (language)].sections.some((s) => s.id === id)) throw new Error(`${name} ${language}: ${href} leads to a section that is not there`);
+  for (const [name, languages] of Object.entries(pages)) for (const [language, { links, sections }] of Object.entries(languages)) {
+    if (ctaKeys(sections) !== ctaKeys(languages.es.sections)) throw new Error(`${name} ${language}: other calls to action than in Spanish`);
+    const targets = sections.flatMap(({ cta }) => (cta ? [ctaTarget(cta)] : [])).filter((href) => href !== 'whatsapp');
+    for (const href of [...links.map((l) => l.href), ...targets]) {
+      const [address, id] = href.split('#');
+      const target = /** @type {PageName | undefined} */ (Object.keys(PATHS).find((page) => PATHS[/** @type {PageName} */ (page)] === address));
+      if (!target) throw new Error(`${name} ${language}: the link to ${href} leads to none of the four pages`);
+      if (id && !pages[target][/** @type {'es'} */ (language)].sections.some((s) => s.id === id)) throw new Error(`${name} ${language}: ${href} leads to a section that is not there`);
+    }
   }
   return pages;
 }

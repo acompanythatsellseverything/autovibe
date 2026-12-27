@@ -67,6 +67,47 @@ describe('reading the texts', () => {
     write({ '1-requisitos': ['link:/suscripcion#sin-fianza\tes\tNo deposit\t-'] });
     expect(() => readTexts(folder)).toThrow(/sin-fianza/);
   });
+
+  describe('calls to action', () => {
+    const inAll = (...rows: [key: string, text: string][]) => ({ '1-requisitos': LANGUAGES.flatMap((l) => rows.map(([key, text]) => `${key}\t${l}\t${text}\t-`)) });
+    const cta = () => readTexts(folder).requisitos.es.sections[0].cta;
+
+    it('reads a line with a button, to a page or to WhatsApp', () => {
+      write(inAll(['s1.cta.line', 'Which car?'], ['s1.cta.button:/suscripcion', 'Choose']));
+      expect(cta()).toEqual({ line: 'Which car?', button: { href: '/suscripcion', text: 'Choose' } });
+      write(inAll(['s1.cta.line', 'A question?'], ['s1.cta.button:whatsapp', 'Ask']));
+      expect(cta()).toEqual({ line: 'A question?', button: { href: 'whatsapp', text: 'Ask' } });
+    });
+    it('reads a sentence with a linked part and drops the brackets', () => {
+      write(inAll(['s1.cta.inline:/suscripcion', 'First [see the cars], then write.']));
+      expect(cta()).toEqual({ before: 'First ', link: { href: '/suscripcion', text: 'see the cars' }, after: ', then write.' });
+    });
+    it('reads a heading for the cars with a button', () => {
+      write(inAll(['s1.cta.heading', 'Which one?'], ['s1.cta.button:/suscripcion', 'All cars']));
+      expect(cta()).toEqual({ heading: 'Which one?', button: { href: '/suscripcion', text: 'All cars' } });
+    });
+    it('keeps them out of the paragraphs', () => {
+      write(inAll(['s1.p1', 'Text.'], ['s1.cta.line', 'Which car?'], ['s1.cta.button:/suscripcion', 'Choose']));
+      expect(readTexts(folder).requisitos.es.sections[0].blocks).toEqual([{ text: 'Text.' }]);
+    });
+    it.each<[string, [string, string][]]>([
+      ['a line without a button', [['s1.cta.line', 'Which car?']]],
+      ['a button without a line', [['s1.cta.button:/suscripcion', 'Choose']]],
+      ['a line and a heading', [['s1.cta.line', 'a'], ['s1.cta.heading', 'b'], ['s1.cta.button:/suscripcion', 'c']]],
+      ['a sentence without a linked part', [['s1.cta.inline:/suscripcion', 'See the cars.']]],
+      ['a sentence with two linked parts', [['s1.cta.inline:/suscripcion', '[See] the [cars].']]],
+      ['two buttons', [['s1.cta.line', 'a'], ['s1.cta.button:/suscripcion', 'b'], ['s1.cta.button:whatsapp', 'c']]],
+      ['an unknown address', [['s1.cta.line', 'a'], ['s1.cta.button:/coches', 'b']]],
+    ])('stops at %s', (_, rows) => {
+      write(inAll(...rows));
+      expect(() => readTexts(folder)).toThrow(/requisitos/);
+    });
+    it('stops when one language has another call to action than the others', () => {
+      const rows = inAll(['s1.cta.line', 'Which car?'], ['s1.cta.button:/suscripcion', 'Choose']);
+      write({ '1-requisitos': rows['1-requisitos'].filter((r) => r.split('\t')[1] !== 'uk') });
+      expect(() => readTexts(folder)).toThrow(/uk/);
+    });
+  });
 });
 
 describe('importing the texts', () => {
