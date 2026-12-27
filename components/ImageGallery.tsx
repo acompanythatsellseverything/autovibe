@@ -17,11 +17,13 @@ export default function ImageGallery({ images, alt, initialIndex = 0, isOpen, on
   const touchStartX = useRef<number | null>(null);
   const touchEndX = useRef<number | null>(null);
 
-  useEffect(() => {
-    if (isOpen) {
-      setCurrentIndex(initialIndex);
-    }
-  }, [isOpen, initialIndex]);
+  // Opening the gallery starts at the picture that was clicked
+  const [openedAt, setOpenedAt] = useState<number | null>(null);
+  const opensAt = isOpen ? initialIndex : null;
+  if (openedAt !== opensAt) {
+    setOpenedAt(opensAt);
+    if (opensAt !== null) setCurrentIndex(opensAt);
+  }
 
   useEffect(() => {
     if (isOpen) {

@@ -17,12 +17,15 @@ export default function CallbackRequestForm({ isOpen, onClose }: Props) {
   const [errorText, setErrorText] = useState('');
   const overlayRef = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
+  // Closing the form clears its result, the typed name and number stay
+  const [wasOpen, setWasOpen] = useState(isOpen);
+  if (wasOpen !== isOpen) {
+    setWasOpen(isOpen);
     if (!isOpen) {
       setStatus('idle');
       setErrorText('');
     }
-  }, [isOpen]);
+  }
 
   useEffect(() => {
     const handleEscape = (e: KeyboardEvent) => {

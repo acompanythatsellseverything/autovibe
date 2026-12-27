@@ -38,8 +38,31 @@ async function sendTelegramMessage(message: string): Promise<boolean> {
   }
 }
 
+/** What the three enquiry forms send. Only car, name and phone are required. */
+interface Enquiry {
+  type?: 'suscripcion' | 'empresas' | 'compra';
+  carName: string;
+  name: string;
+  phone: string;
+  email?: string;
+  permanence?: string | number;
+  mileage?: number;
+  finalPrice?: number;
+  rentalDays?: number;
+  pricePerDay?: number;
+  totalPrice?: number;
+  purchaseOption?: 'fixed' | 'installment';
+  price?: number;
+  installmentMonths?: number;
+  monthlyPayment?: number;
+  event_id?: string;
+  event_source_url?: string;
+  fbp?: string;
+  fbc?: string;
+}
+
 // Helper function to format message based on type
-function formatMessage(data: any): string {
+function formatMessage(data: Enquiry): string {
   const { type, carName, name, phone, email } = data;
   const date = new Date().toLocaleString('es-ES', { timeZone: 'Europe/Madrid' });
 
@@ -80,7 +103,7 @@ function formatMessage(data: any): string {
 
 export async function POST(request: NextRequest) {
   try {
-    const data = await request.json();
+    const data: Enquiry = await request.json();
     const { carName, name, phone, email, type } = data;
 
     // Validate required fields (email is optional)
@@ -262,10 +285,10 @@ export async function POST(request: NextRequest) {
       { status: 200 }
     );
 
-  } catch (error: any) {
+  } catch (error) {
     console.error('Error sending email:', error);
     return NextResponse.json(
-      { error: error.message || 'Error al enviar el email' },
+      { error: (error instanceof Error && error.message) || 'Error al enviar el email' },
       { status: 500 }
     );
   }

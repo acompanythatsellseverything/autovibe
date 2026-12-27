@@ -1,6 +1,7 @@
 'use client';
 
 import { useMemo, useState } from 'react';
+import Image from 'next/image';
 import type { CarCardData } from '@/lib/cars/catalogue';
 import type { Offer } from '@/lib/cars/types';
 import CarDisplayCard from './CarDisplayCard';
@@ -100,7 +101,7 @@ export default function CarList({ offer, cars, maximum }: CarListProps) {
                 )}
                 <div className="flex items-center justify-between w-full">
                   <div className="flex items-center gap-3">
-                    <img src={button.icon} alt={button.iconAlt} className="w-6 h-6" />
+                    <Image src={button.icon} alt={button.iconAlt} width={24} height={24} className="w-6 h-6" />
                     <div className="text-left">
                       <div className="text-gray-900 font-medium">{t(button.title)}</div>
                       <div className={`text-sm ${button.offer === 'compra' ? 'text-gray-900' : 'text-black'}`}>{t(button.text)}</div>

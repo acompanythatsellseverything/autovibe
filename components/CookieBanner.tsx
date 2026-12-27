@@ -1,38 +1,37 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useSyncExternalStore } from 'react';
 import Link from '@/components/LocalizedLink';
 import { getConsent, setConsent } from '@/lib/cookies/consent';
 import { updateConsent } from '@/lib/analytics/dataLayer';
 import { useI18n } from '@/lib/i18n/context';
 
+const noSubscription = () => () => {};
+
 export default function CookieBanner() {
   const { t } = useI18n();
-  const [visible, setVisible] = useState(false);
+  // The first HTML is the same for everybody, so the server never shows the banner
+  const undecided = useSyncExternalStore(noSubscription, () => getConsent() === null, () => false);
+  const [answered, setAnswered] = useState(false);
   const [showDetails, setShowDetails] = useState(false);
 
   useEffect(() => {
-    const consent = getConsent();
-    if (consent === null) {
-      setVisible(true);
-    } else if (consent === 'all') {
-      updateConsent(true);
-    }
+    if (getConsent() === 'all') updateConsent(true);
   }, []);
 
   const handleAcceptAll = () => {
     setConsent('all');
-    setVisible(false);
+    setAnswered(true);
     updateConsent(true);
   };
 
   const handleEssentialOnly = () => {
     setConsent('essential');
-    setVisible(false);
+    setAnswered(true);
     updateConsent(false);
   };
 
-  if (!visible) return null;
+  if (!undecided || answered) return null;
 
   return (
     <div className="fixed bottom-0 inset-x-0 z-[150]">

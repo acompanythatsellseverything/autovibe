@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState, Suspense } from 'react';
+import { Suspense } from 'react';
 import { useSearchParams } from 'next/navigation';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -9,17 +9,8 @@ import { CheckCircle } from 'lucide-react';
 
 function SuccessContent() {
   const searchParams = useSearchParams();
-  const sessionId = searchParams.get('session_id');
-  const [loading, setLoading] = useState(true);
 
-  useEffect(() => {
-    // Here you could verify the session with your backend
-    if (sessionId) {
-      setLoading(false);
-    }
-  }, [sessionId]);
-
-  if (loading) {
+  if (!searchParams.get('session_id')) {
     return (
       <div className="min-h-screen bg-[#DFDBC8]">
         <Header />
