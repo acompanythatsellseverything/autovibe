@@ -1,26 +1,13 @@
 'use client';
 
+import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
-import { Car } from '@/types';
-import { getStrapiImageUrl } from '@/lib/strapi/config';
+import type { CarCardData } from '@/lib/cars/catalogue';
+import { useI18n } from '@/lib/i18n/context';
 
-interface CarCardProps {
-  car: Car;
-}
-
-export default function CarCard({ car }: CarCardProps) {
-  if (!car) {
-    return null;
-  }
-
-  const imageUrl = car.image ? getStrapiImageUrl(car.image, 'large') : '';
-  const carName = car.name || 'Car';
-  const carDescription = car.description || '';
-  const shortDescription = carDescription.length > 150 
-    ? carDescription.substring(0, 150) + '...' 
-    : carDescription;
-  
-  const gradientId = `neonGradient-${car.id || car._id || Math.random()}`;
+/** Card on the page with all cars: cover, text, monthly price and city. */
+export default function CarCard({ car }: { car: CarCardData & { location: string } }) {
+  const { t } = useI18n();
 
   return (
     <div className="group relative overflow-hidden rounded-2xl bg-white shadow-lg transition-transform hover:scale-105">
@@ -30,55 +17,49 @@ export default function CarCard({ car }: CarCardProps) {
       <div className="relative">
         {/* Car Image with Neon Ring Frame */}
         <div className="relative aspect-[4/3] overflow-hidden rounded-xl">
-          
-          {imageUrl ? (
-            <img
-              src={imageUrl}
-              alt={carName || 'Car image'}
-              className="absolute inset-0 h-full w-full object-cover rounded-xl"
-              onError={(e) => {
-                const target = e.target as HTMLImageElement;
-                target.style.display = 'none';
-              }}
-            />
-          ) : (
-            <div className="flex h-full items-center justify-center bg-gray-200">
-              <p className="text-gray-400">Image placeholder</p>
-            </div>
-          )}
+          <Image
+            src={car.cover}
+            alt={car.name}
+            fill
+            sizes="(max-width: 768px) 100vw, 540px"
+            quality={80}
+            className="object-cover rounded-xl"
+            onError={(e) => {
+              e.currentTarget.style.display = 'none';
+            }}
+          />
         </div>
 
         {/* Content */}
         <div className="pl-2 pt-6 pb-6">
           <h3 className="mb-2 text-xl font-bold text-gray-900 line-clamp-2">
-            {carName}
+            {car.name}
           </h3>
           <p className="mb-4 text-sm text-gray-600 line-clamp-3">
-            {shortDescription}
+            {car.summary}
           </p>
           
           {/* Price and Location */}
           <div className="mb-4 space-y-2">
             <div className="flex items-baseline space-x-2">
-              <span className="text-sm font-medium text-orange-500">desde</span>
+              <span className="text-sm font-medium text-orange-500">{t('carPage.desde')}</span>
               <span className="text-3xl font-bold text-orange-500">
-                €{car.pricePerMonthSuscripcion || car.pricePerMonth || 0}/mes
+                €{car.price}/{t('carPage.mes')}
               </span>
             </div>
             <div className="text-lg font-semibold text-blue-500">
-              {car.location || ''}
+              {car.location}
             </div>
           </div>
 
           <Link
-            href={`/suscripcion/cars/${car.id || car._id}`}
+            href={`/suscripcion/cars/${car.id}`}
             className="block w-full rounded-lg bg-purple-600 px-4 py-3 text-center font-semibold text-white transition-colors hover:bg-purple-700"
           >
-            Ver detalles
+            {t('allCars.details')}
           </Link>
         </div>
       </div>
     </div>
   );
 }
-

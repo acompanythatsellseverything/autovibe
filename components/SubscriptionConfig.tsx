@@ -1,29 +1,14 @@
 'use client';
 
-import { useState, useMemo } from 'react';
+import { useState } from 'react';
 import Image from 'next/image';
-import { Car } from '@/types';
 import { useI18n } from '@/lib/i18n/context';
 import { trackLead } from '@/lib/analytics/events';
-
-// Duration ranges from Strapi: 1-3 +20%, 3-6 +10%, 6-12 (12 not inclusive) +5%, 12+ (12 inclusive) +0%
-const DURATION_RANGES = [
-  { range: '1-3', multiplier: 1.20 },
-  { range: '3-6', multiplier: 1.10 },
-  { range: '6-12', multiplier: 1.05 },
-  { range: '12+', multiplier: 1.00 },
-] as const;
-
-// Mileage: 800 no change, 1250 +10€/mes, 1500 +6%, 2500 +25%
-const MILEAGE_OPTIONS = [
-  { km: 800, monthlyAddEuro: 0, percentAdd: 0 },
-  { km: 1250, monthlyAddEuro: 10, percentAdd: 0 },
-  { km: 1500, monthlyAddEuro: 0, percentAdd: 6 },
-  { km: 2500, monthlyAddEuro: 0, percentAdd: 25 },
-] as const;
+import type { CarPageData } from '@/lib/cars/catalogue';
+import { DURATION_RANGES, MILEAGE_OPTIONS, monthlyPriceParts } from '@/lib/cars/prices';
 
 interface SubscriptionConfigProps {
-  car: Car;
+  car: CarPageData;
 }
 
 export default function SubscriptionConfig({ car }: SubscriptionConfigProps) {
@@ -34,41 +19,10 @@ export default function SubscriptionConfig({ car }: SubscriptionConfigProps) {
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [formData, setFormData] = useState({ name: '', phone: '', email: '' });
 
-  // Strapi: pricePerMonthSuscripcion = price with discount for 12+, priceOriginalSuscripcion = original (full) price for 12+
-  const originalPrice12 = car.priceOriginalSuscripcion ?? car.pricePerMonth ?? 0;
-  const discountedBase12 = car.pricePerMonthSuscripcion;
-  const discountAmount = (typeof discountedBase12 === 'number' && discountedBase12 < originalPrice12)
-    ? originalPrice12 - discountedBase12
-    : 0;
-
-  // Available ranges from Strapi permanenceOptions ["1-3", "3-6", "6-12", "12+"] or default all
-  const availableRanges = useMemo(() => {
-    const fromStrapi = car.subscriptionRangeOptions?.length
-      ? car.subscriptionRangeOptions
-      : ['1-3', '3-6', '6-12', '12+'];
-    return DURATION_RANGES.filter((r) => fromStrapi.includes(r.range));
-  }, [car.subscriptionRangeOptions]);
-
-  const [selectedRange, setSelectedRange] = useState<string>(() => availableRanges[availableRanges.length - 1]?.range ?? '12+');
+  const [selectedRange, setSelectedRange] = useState<string>('12+');
   const [selectedMileage, setSelectedMileage] = useState(800);
 
-  // All calculations from original price: range → then mileage → then subtract discount
-  const rangeConfig = DURATION_RANGES.find((r) => r.range === selectedRange);
-  const priceAfterRange = rangeConfig ? Math.round(originalPrice12 * rangeConfig.multiplier) : originalPrice12;
-
-  const mileageConfig = MILEAGE_OPTIONS.find((m) => m.km === selectedMileage);
-  const mileageAddEuro = mileageConfig?.monthlyAddEuro ?? 0;
-  const mileageAddPercent = mileageConfig?.percentAdd ?? 0;
-  const mileageAddOn = mileageAddEuro + Math.round(priceAfterRange * (mileageAddPercent / 100));
-
-  const subtotalBeforeDiscount = priceAfterRange + mileageAddOn;
-  const finalPrice = subtotalBeforeDiscount - discountAmount;
-  const displayMileageAddOn = mileageAddOn > 0;
-
-  const priceForRangeOption = (range: string) => {
-    const cfg = DURATION_RANGES.find((r) => r.range === range);
-    return cfg ? Math.round(originalPrice12 * cfg.multiplier) : originalPrice12;
-  };
+  const { afterRange, mileage: mileageAddOn, discount, total: finalPrice } = monthlyPriceParts(car.prices, selectedRange, selectedMileage);
 
   // Handle Continue button click - flip the card
   const handleContinue = () => {
@@ -188,8 +142,8 @@ export default function SubscriptionConfig({ car }: SubscriptionConfigProps) {
                 </h3>
                 <div className={`bg-[#EAEAEA] rounded-lg shadow-sm ${locale === 'ru' ? 'p-2 sm:p-3' : 'p-2.5 sm:p-3'}`}>
                   <div className={`grid grid-cols-4 sm:gap-2 ${locale === 'ru' ? 'gap-1.5' : 'gap-2'}`}>
-                    {availableRanges.map(({ range }) => {
-                      const price = priceForRangeOption(range);
+                    {DURATION_RANGES.map(({ range }) => {
+                      const price = monthlyPriceParts(car.prices, range, 800).afterRange;
                       const isSelected = selectedRange === range;
                       return (
                         <button
@@ -241,18 +195,18 @@ export default function SubscriptionConfig({ car }: SubscriptionConfigProps) {
               <div className="space-y-2 text-gray-700 mb-4">
                 <div className="flex justify-between">
                   <span>{t('carPage.precioMes')}:</span>
-                  <span className="font-semibold">{priceAfterRange}€</span>
+                  <span className="font-semibold">{afterRange}€</span>
                 </div>
-                {displayMileageAddOn && (
+                {mileageAddOn > 0 && (
                   <div className="flex justify-between">
                     <span>{t('carPage.kmAdicionales')} ({selectedMileage} km):</span>
                     <span className="font-semibold">+{mileageAddOn}€</span>
                   </div>
                 )}
-                {discountAmount > 0 && (
+                {discount > 0 && (
                   <div className="flex justify-between">
                     <span className="text-gray-700">{t('carPage.descuentoOferta')}:</span>
-                    <span className="font-semibold" style={{ color: '#E10000' }}>-{discountAmount}€</span>
+                    <span className="font-semibold" style={{ color: '#E10000' }}>-{discount}€</span>
                   </div>
                 )}
               </div>
@@ -445,18 +399,18 @@ export default function SubscriptionConfig({ car }: SubscriptionConfigProps) {
               <div className="space-y-2 text-gray-700 mb-4">
                 <div className="flex justify-between">
                   <span>{t('carPage.precioMes')}:</span>
-                  <span className="font-semibold">{priceAfterRange}€</span>
+                  <span className="font-semibold">{afterRange}€</span>
                 </div>
-                {displayMileageAddOn && (
+                {mileageAddOn > 0 && (
                   <div className="flex justify-between">
                     <span>{t('carPage.kmAdicionales')} ({selectedMileage} km):</span>
                     <span className="font-semibold">+{mileageAddOn}€</span>
                   </div>
                 )}
-                {discountAmount > 0 && (
+                {discount > 0 && (
                   <div className="flex justify-between">
                     <span className="text-gray-700">{t('carPage.descuentoOferta')}:</span>
-                    <span className="font-semibold" style={{ color: '#E10000' }}>-{discountAmount}€</span>
+                    <span className="font-semibold" style={{ color: '#E10000' }}>-{discount}€</span>
                   </div>
                 )}
               </div>

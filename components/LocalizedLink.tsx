@@ -1,24 +1,12 @@
 'use client';
 
 import Link, { LinkProps } from 'next/link';
-import { usePathname } from 'next/navigation';
 import React from 'react';
-import { locales, defaultLocale, Locale } from '@/lib/i18n/translations';
-
-function currentLocale(pathname: string): Locale {
-  const first = pathname.split('/')[1];
-  return (locales as readonly string[]).includes(first) ? (first as Locale) : defaultLocale;
-}
-
-export function localizeHref(href: string, locale: Locale): string {
-  if (!href.startsWith('/')) return href;
-  if (href.startsWith('//')) return href;
-  const first = href.split('/')[1];
-  if ((locales as readonly string[]).includes(first)) return href;
-  return `/${locale}${href === '/' ? '' : href}`;
-}
+import { useI18n } from '@/lib/i18n/context';
+import { localizedPath } from '@/lib/i18n/locales';
 
 type Props = Omit<LinkProps, 'href'> & {
+  /** Address of a page without its language, for example /compra. */
   href: string;
   children?: React.ReactNode;
   className?: string;
@@ -29,8 +17,8 @@ type Props = Omit<LinkProps, 'href'> & {
   rel?: string;
 };
 
+/** Link to a page of the site in the language of the current page. */
 export default function LocalizedLink({ href, ...rest }: Props) {
-  const pathname = usePathname() || '/';
-  const locale = currentLocale(pathname);
-  return <Link href={localizeHref(href, locale)} {...rest} />;
+  const { locale } = useI18n();
+  return <Link href={localizedPath(href, locale)} {...rest} />;
 }

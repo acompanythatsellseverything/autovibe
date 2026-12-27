@@ -1,8 +1,9 @@
 'use client';
 
-import React, { createContext, useContext, useEffect, useMemo } from 'react';
+import React, { createContext, useContext, useMemo } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
-import { Locale, locales, translations, defaultLocale } from './translations';
+import { isLocale, localizedPath, type Locale } from './locales';
+import { lookUp, type Messages } from './look-up';
 
 interface I18nContextType {
   locale: Locale;
@@ -12,70 +13,25 @@ interface I18nContextType {
 
 const I18nContext = createContext<I18nContextType | undefined>(undefined);
 
-function isLocale(value: string | undefined): value is Locale {
-  return !!value && (locales as readonly string[]).includes(value);
-}
-
-function extractLocale(pathname: string): Locale {
-  const first = pathname.split('/')[1];
-  return isLocale(first) ? first : defaultLocale;
-}
-
-export function I18nProvider({ children }: { children: React.ReactNode }) {
+/** Gives the components the language of the page and its texts, which the server sends for this language only. */
+export function I18nProvider({ locale, messages, children }: { locale: Locale; messages: Messages; children: React.ReactNode }) {
   const pathname = usePathname() || '/';
   const router = useRouter();
 
-  const locale: Locale = extractLocale(pathname);
-
-  useEffect(() => {
-    if (typeof document !== 'undefined') {
-      document.documentElement.lang = locale;
-    }
-  }, [locale]);
-
-  const setLocale = (newLocale: Locale) => {
-    const segments = pathname.split('/');
-    if (isLocale(segments[1])) {
-      segments[1] = newLocale;
-    } else {
-      segments.splice(1, 0, newLocale);
-    }
-    const newPath = segments.join('/') || `/${newLocale}`;
-    const search = typeof window !== 'undefined' ? window.location.search : '';
-    const hash = typeof window !== 'undefined' ? window.location.hash : '';
-    router.push(`${newPath}${search}${hash}`);
-  };
-
-  const t = useMemo(() => {
-    return (key: string): string => {
-      const keys = key.split('.');
-      let value: unknown = translations[locale];
-
-      for (const k of keys) {
-        if (value && typeof value === 'object' && k in (value as Record<string, unknown>)) {
-          value = (value as Record<string, unknown>)[k];
-        } else {
-          let fallback: unknown = translations.es;
-          for (const fk of keys) {
-            if (fallback && typeof fallback === 'object' && fk in (fallback as Record<string, unknown>)) {
-              fallback = (fallback as Record<string, unknown>)[fk];
-            } else {
-              return key;
-            }
-          }
-          return typeof fallback === 'string' ? fallback : key;
-        }
-      }
-
-      return typeof value === 'string' ? value : key;
-    };
-  }, [locale]);
-
-  return (
-    <I18nContext.Provider value={{ locale, setLocale, t }}>
-      {children}
-    </I18nContext.Provider>
+  const value = useMemo(
+    () => ({
+      locale,
+      setLocale: (newLocale: Locale) => {
+        const segments = pathname.split('/').filter(Boolean);
+        const path = `/${(isLocale(segments[0]) ? segments.slice(1) : segments).join('/')}`;
+        router.push(`${localizedPath(path, newLocale)}${window.location.search}${window.location.hash}`);
+      },
+      t: (key: string) => lookUp(messages, key) ?? key,
+    }),
+    [locale, messages, pathname, router],
   );
+
+  return <I18nContext.Provider value={value}>{children}</I18nContext.Provider>;
 }
 
 export function useI18n() {

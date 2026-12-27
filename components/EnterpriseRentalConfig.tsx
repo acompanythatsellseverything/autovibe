@@ -1,15 +1,14 @@
 'use client';
 
-import { useState, useMemo } from 'react';
+import { useState } from 'react';
 import Image from 'next/image';
-import { Car } from '@/types';
 import { useI18n } from '@/lib/i18n/context';
 import { trackLead } from '@/lib/analytics/events';
-
-const VAT_RATE = 1.21; // Strapi prices are with IVA; display without: price / 1.21
+import type { CarPageData } from '@/lib/cars/catalogue';
+import { dailyPrice, rentalTotal } from '@/lib/cars/prices';
 
 interface EnterpriseRentalConfigProps {
-  car: Car;
+  car: CarPageData;
 }
 
 export default function EnterpriseRentalConfig({ car }: EnterpriseRentalConfigProps) {
@@ -32,28 +31,9 @@ export default function EnterpriseRentalConfig({ car }: EnterpriseRentalConfigPr
   const maxDays = 31;
   const [selectedDays, setSelectedDays] = useState(minDays);
 
-  // Calculate price based on selected days
-  const selectedPrice = useMemo(() => {
-    if (car.rentalPrices && car.rentalPrices.length > 0) {
-      // Find exact match or closest lower price
-      const exactMatch = car.rentalPrices.find(p => p.months === selectedDays);
-      if (exactMatch) return exactMatch.price;
-
-      // Find closest lower price
-      const sortedPrices = [...car.rentalPrices].sort((a, b) => b.months - a.months);
-      const closest = sortedPrices.find(p => p.months <= selectedDays);
-      if (closest) return closest.price;
-
-      // Use first price as fallback
-      return sortedPrices[0]?.price || car.pricePerMonthEmpresas || car.pricePerMonth;
-    }
-    return car.pricePerMonthEmpresas || car.pricePerMonth;
-  }, [selectedDays, car.rentalPrices, car.pricePerMonth]);
-
-  const totalPrice = selectedPrice * selectedDays;
-  // Display prices without IVA (Strapi stores with tax), rounded to whole euros
-  const selectedPriceDisplay = Math.round(selectedPrice / VAT_RATE);
-  const totalPriceDisplay = Math.round(totalPrice / VAT_RATE);
+  // The page shows prices without VAT, the enquiry carries them with VAT
+  const pricePerDay = car.prices.dailyInclVat ?? 0;
+  const { inclVat: totalPrice, shown: totalPriceDisplay } = rentalTotal(pricePerDay, selectedDays);
 
   const handleDaysChange = (delta: number) => {
     const newDays = selectedDays + delta;
@@ -103,8 +83,8 @@ export default function EnterpriseRentalConfig({ car }: EnterpriseRentalConfigPr
         body: JSON.stringify({
           carName: car.name,
           rentalDays: selectedDays,
-          pricePerDay: selectedPrice,
-          totalPrice: totalPrice,
+          pricePerDay,
+          totalPrice,
           name: formData.name,
           phone: `+34 ${formData.phone.trim()}`,
           email: formData.email.trim() || undefined,
@@ -211,7 +191,7 @@ export default function EnterpriseRentalConfig({ car }: EnterpriseRentalConfigPr
               <div className="space-y-2 text-gray-700 mb-4">
                 <div className="flex justify-between">
                   <span>{t('carPage.precioDia')}:</span>
-                  <span className="font-semibold">{selectedPriceDisplay}€</span>
+                  <span className="font-semibold">{dailyPrice(pricePerDay)}€</span>
                 </div>
                 <div className="flex justify-between">
                   <span>{t('carPage.duracion')}:</span>
@@ -365,7 +345,7 @@ export default function EnterpriseRentalConfig({ car }: EnterpriseRentalConfigPr
               <div className="space-y-2 text-gray-700 mb-4">
                 <div className="flex justify-between">
                   <span>{t('carPage.precioDia')}:</span>
-                  <span className="font-semibold">{selectedPriceDisplay}€</span>
+                  <span className="font-semibold">{dailyPrice(pricePerDay)}€</span>
                 </div>
                 <div className="flex justify-between">
                   <span>{t('carPage.duracion')}:</span>

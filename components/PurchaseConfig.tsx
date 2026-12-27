@@ -2,12 +2,12 @@
 
 import { useState } from 'react';
 import Image from 'next/image';
-import { Car } from '@/types';
 import { useI18n } from '@/lib/i18n/context';
 import { trackLead } from '@/lib/analytics/events';
+import type { CarPageData } from '@/lib/cars/catalogue';
 
 interface PurchaseConfigProps {
-  car: Car;
+  car: CarPageData;
 }
 
 type PurchaseOption = 'fixed' | 'installment';
@@ -27,34 +27,19 @@ export default function PurchaseConfig({ car }: PurchaseConfigProps) {
     email: '',
   });
 
-  // Normalize months from API (can be number or string) to number
-  const toMonthsNumber = (m: number | string | undefined): number =>
-    typeof m === 'number' && !isNaN(m) ? m : (parseInt(String(m ?? ''), 10) || 12);
-
   // Purchase option state
+  const { financing, purchase: fixedPrice = 0 } = car.prices;
   const [purchaseOption, setPurchaseOption] = useState<PurchaseOption>('fixed');
-  const [selectedInstallmentMonths, setSelectedInstallmentMonths] = useState<number>(
-    () => toMonthsNumber(car.installmentOptions?.[0]?.months)
-  );
+  const [selectedInstallmentMonths, setSelectedInstallmentMonths] = useState(financing[0]?.months);
 
   // Calculate prices
-  const fixedPrice = car.purchasePrice || 0;
-  const selectedInstallment = car.installmentOptions?.find(
-    opt => toMonthsNumber(opt.months) === selectedInstallmentMonths
-  );
-  const finalPrice = purchaseOption === 'fixed'
-    ? fixedPrice
-    : (selectedInstallment?.totalPrice || fixedPrice);
-  const monthlyPayment = purchaseOption === 'installment' && selectedInstallment
-    ? selectedInstallment.monthlyPayment
-    : undefined;
+  const selectedInstallment = purchaseOption === 'installment' ? financing.find((option) => option.months === selectedInstallmentMonths) : undefined;
+  const finalPrice = selectedInstallment?.total ?? fixedPrice;
+  const monthlyPayment = selectedInstallment?.monthly;
 
-  // Handle Continue button click - flip the card and dispatch event
+  // Handle Continue button click - flip the card
   const handleContinue = () => {
     setIsFlipped(true);
-    // Dispatch custom event to notify parent component
-    const event = new CustomEvent('cardFlip', { detail: { isFlipped: true } });
-    window.dispatchEvent(event);
   };
 
   // Handle phone input change
@@ -185,8 +170,8 @@ export default function PurchaseConfig({ car }: PurchaseConfigProps) {
 
                     <button
                       onClick={() => setPurchaseOption('installment')}
-                      disabled={!car.installmentOptions?.length}
-                      className={`p-4 rounded-lg text-sm font-medium transition-all ${!car.installmentOptions?.length
+                      disabled={!financing.length}
+                      className={`p-4 rounded-lg text-sm font-medium transition-all ${!financing.length
                         ? 'bg-[#C3C3C3] text-gray-500 cursor-not-allowed'
                         : purchaseOption === 'installment'
                           ? 'bg-[#603361] text-white'
@@ -195,7 +180,7 @@ export default function PurchaseConfig({ car }: PurchaseConfigProps) {
                     >
                       <div className="font-bold mb-1">{t('carPage.financiacion')}</div>
                       <div className="text-xs">
-                        {t('carPage.desde')} {car.installmentOptions?.[0]?.monthlyPayment}€/mes
+                        {financing.length > 0 && <>{t('carPage.desde')} {financing[0].monthly}€/{t('carPage.mes')}</>}
                       </div>
                     </button>
                   </div>
@@ -203,7 +188,7 @@ export default function PurchaseConfig({ car }: PurchaseConfigProps) {
               </div>
 
               {/* Installments */}
-              {purchaseOption === 'installment' && (car.installmentOptions?.length ?? 0) > 0 && (
+              {purchaseOption === 'installment' && financing.length > 0 && (
                 <div>
                   <h3 className="text-lg font-medium mb-3 text-gray-900">
                     {t('carPage.plazoFinanciacion')}
@@ -211,18 +196,18 @@ export default function PurchaseConfig({ car }: PurchaseConfigProps) {
 
                   <div className="bg-[#EAEAEA] rounded-lg p-3 shadow-sm">
                     <div className="grid grid-cols-3 gap-2">
-                      {car.installmentOptions?.map((option, index) => (
+                      {financing.map((option) => (
                         <button
-                          key={index}
-                          onClick={() => setSelectedInstallmentMonths(toMonthsNumber(option.months))}
-                          className={`p-3 rounded-lg text-xs font-medium transition-all ${selectedInstallmentMonths === toMonthsNumber(option.months)
+                          key={option.months}
+                          onClick={() => setSelectedInstallmentMonths(option.months)}
+                          className={`p-3 rounded-lg text-xs font-medium transition-all ${selectedInstallmentMonths === option.months
                             ? 'bg-[#603361] text-white'
                             : 'bg-[#F3F2EC] text-gray-900 hover:opacity-90'
                             }`}
                         >
                           <div>{option.months} {option.months === 1 ? t('carPage.mes') : t('carPage.meses')}</div>
                           <div className="text-[10px] mt-1">
-                            {option.monthlyPayment}€/mes
+                            {option.monthly}€/{t('carPage.mes')}
                           </div>
                         </button>
                       ))}

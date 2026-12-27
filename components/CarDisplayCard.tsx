@@ -1,62 +1,48 @@
 'use client';
 
-import { Car } from '@/types';
-import { getStrapiImageUrl, getCarCoverImage, type CarImageMode } from '@/lib/strapi/config';
+import Image from 'next/image';
 import Link from '@/components/LocalizedLink';
+import type { CarCardData } from '@/lib/cars/catalogue';
 
 interface CarDisplayCardProps {
-  car: Car;
-  basePath?: string; // e.g., '/empresas', '/suscripcion', '/compra', '/cars'
+  car: CarCardData;
+  /** Offer the card leads to, for example /compra. */
+  basePath: string;
+  /** True for cards that are visible at once: their pictures load without waiting. */
+  first?: boolean;
 }
 
-function basePathToMode(basePath: string): CarImageMode {
-  if (basePath === '/compra') return 'compra';
-  if (basePath === '/empresas') return 'empresas';
-  return 'suscripcion';
-}
-
-/**
- * Простой универсальный компонент карточки машины.
- * Показывает обложку в зависимости от раздела: suscripcion / compra / empresas.
- */
-export default function CarDisplayCard({ car, basePath = '/cars' }: CarDisplayCardProps) {
-  if (!car) return null;
-
-  const coverImage = getCarCoverImage(car, basePathToMode(basePath));
-  const imageUrl = coverImage ? getStrapiImageUrl(coverImage, 'large') : '';
-  const carName = car.name || 'Car';
-  const carDescription = car.description || '';
-  const carId = car.id || car._id || '';
-
+/** Card of a car: cover of the offer, name and one line of text. */
+export default function CarDisplayCard({ car, basePath, first = false }: CarDisplayCardProps) {
   return (
-    <Link href={`${basePath}/cars/${carId}`} className="flex flex-col w-full h-full cursor-pointer">
+    <Link href={`${basePath}/cars/${car.id}`} className="flex flex-col w-full h-full cursor-pointer">
       {/* Картинка машины - квадратная, полностью видна */}
       <div className="relative w-full aspect-square mb-4 rounded-xl overflow-hidden flex-shrink-0">
-        {imageUrl ? (
-          <div className="w-full h-full p-2 box-border flex items-center justify-center rounded-xl overflow-hidden">
-            <img
-              src={imageUrl}
-              alt={carName}
-              className="object-contain w-full h-full rounded-xl img-skeleton"
-              onError={(e) => {
-                (e.target as HTMLImageElement).style.display = 'none';
-              }}
-            />
-          </div>
-        ) : (
-          <div className="flex h-full w-full items-center justify-center bg-gray-200">
-            <p className="text-gray-400">No image</p>
-          </div>
-        )}
+        <div className="w-full h-full p-2 box-border flex items-center justify-center rounded-xl overflow-hidden">
+          {/* The requested width is well above the shown one (342 to 384 px), so that the text in the covers stays sharp */}
+          <Image
+            src={car.cover}
+            alt={car.name}
+            width={1000}
+            height={1000}
+            sizes="(max-width: 640px) 100vw, 540px"
+            quality={80}
+            loading={first ? 'eager' : 'lazy'}
+            className="object-contain w-full h-full rounded-xl img-skeleton"
+            onError={(e) => {
+              e.currentTarget.style.display = 'none';
+            }}
+          />
+        </div>
       </div>
 
       {/* Текст под картинкой - фиксированная высота для одинакового размера */}
       <div className="pl-2 flex-1 flex flex-col">
         <h3 className="mb-2 text-lg font-semibold text-gray-900 flex-shrink-0" style={{ fontFamily: 'Inter', fontWeight: 600, fontSize: '18px', lineHeight: '100%', letterSpacing: '0%' }}>
-          {carName}
+          {car.name}
         </h3>
         <p className="text-lg text-gray-900 flex-1" style={{ fontFamily: 'Inter', fontWeight: 300, fontSize: '18px', lineHeight: '100%', letterSpacing: '0%' }}>
-          {carDescription}
+          {car.summary}
         </p>
       </div>
     </Link>

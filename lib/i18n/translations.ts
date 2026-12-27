@@ -1,4 +1,3 @@
-export type Locale = 'es' | 'en' | 'uk' | 'ru';
 
 export const translations = {
   es: {
@@ -140,6 +139,17 @@ export const translations = {
       copyright: '© Copyright AutoVibe 2026',
     },
     // Pages
+    allCars: {
+      title: 'Todos nuestros coches',
+      none: 'No hay coches disponibles en este momento.',
+      details: 'Ver detalles',
+    },
+    missing: {
+      page: { title: 'Página no encontrada', text: 'Esta dirección no existe. Puedes seguir por aquí:' },
+      car: { title: 'Coche no encontrado', text: 'Este coche no está en nuestra web. Mira los coches disponibles:' },
+      offer: { title: 'Esta opción no está disponible para este coche', text: 'Mira los coches disponibles:' },
+      gone: { title: 'Este coche ya no está disponible', text: 'Mira otros coches parecidos:' },
+    },
     pages: {
       suscripcion: {
         reviews: '104 reseñas',
@@ -169,7 +179,7 @@ export const translations = {
         comprarCoche: 'Comprar coche',
         comprarCocheDesc: 'Nuestros coches de ocasión',
         vamos: 'Vamos!!!',
-        cuotaMensual: 'Cuota mensual',
+        filterPrecio: 'Precio',
         ordenarPor: 'Ordenar por:',
         precio: 'Precio',
         nombre: 'Nombre',
@@ -241,6 +251,7 @@ export const translations = {
     carPage: {
       mesesPermanenciaMinima: 'meses permanencia mínima',
       cuotaMensualDe: 'cuota mensual de',
+      duracionDisponible: 'duración disponible',
       cuotaMensualDeShort: 'mensual',
       desde: 'desde',
       ivaIncl: 'IVA incl.',
@@ -592,6 +603,17 @@ export const translations = {
       copyright: '© Copyright AutoVibe 2026',
     },
     // Pages
+    allCars: {
+      title: 'All our cars',
+      none: 'No cars available at the moment.',
+      details: 'View details',
+    },
+    missing: {
+      page: { title: 'Page not found', text: 'This address does not exist. You can continue here:' },
+      car: { title: 'Car not found', text: 'This car is not on our website. See the available cars:' },
+      offer: { title: 'This option is not available for this car', text: 'See the available cars:' },
+      gone: { title: 'This car is no longer available', text: 'See similar cars:' },
+    },
     pages: {
       suscripcion: {
         reviews: '104 reviews',
@@ -621,7 +643,7 @@ export const translations = {
         comprarCoche: 'Buy car',
         comprarCocheDesc: 'Our used cars',
         vamos: 'Let\'s go!!!',
-        cuotaMensual: 'Monthly fee',
+        filterPrecio: 'Price',
         ordenarPor: 'Sort by:',
         precio: 'Price',
         nombre: 'Name',
@@ -693,6 +715,7 @@ export const translations = {
     carPage: {
       mesesPermanenciaMinima: 'months minimum rental',
       cuotaMensualDe: 'monthly fee of',
+      duracionDisponible: 'available duration',
       cuotaMensualDeShort: 'monthly',
       desde: 'from',
       ivaIncl: 'VAT incl.',
@@ -1044,6 +1067,17 @@ export const translations = {
       copyright: '© Copyright AutoVibe 2026',
     },
     // Pages
+    allCars: {
+      title: 'Усі наші автомобілі',
+      none: 'Наразі немає доступних автомобілів.',
+      details: 'Докладніше',
+    },
+    missing: {
+      page: { title: 'Сторінку не знайдено', text: 'Такої адреси не існує. Ви можете продовжити тут:' },
+      car: { title: 'Автомобіль не знайдено', text: 'Цього автомобіля немає на нашому сайті. Перегляньте доступні автомобілі:' },
+      offer: { title: 'Ця опція недоступна для цього автомобіля', text: 'Перегляньте доступні автомобілі:' },
+      gone: { title: 'Цей автомобіль більше недоступний', text: 'Перегляньте схожі автомобілі:' },
+    },
     pages: {
       suscripcion: {
         reviews: '104 відгуки',
@@ -1073,7 +1107,7 @@ export const translations = {
         comprarCoche: 'Купити автомобіль',
         comprarCocheDesc: 'Наші вживані автомобілі',
         vamos: 'Поїхали!!!',
-        cuotaMensual: 'Щомісячна плата',
+        filterPrecio: 'Ціна',
         ordenarPor: 'Сортувати за:',
         precio: 'Ціною',
         nombre: 'Назвою',
@@ -1145,6 +1179,7 @@ export const translations = {
     carPage: {
       mesesPermanenciaMinima: 'місяців мінімальної оренди',
       cuotaMensualDe: 'щомісячна плата',
+      duracionDisponible: 'доступна тривалість',
       cuotaMensualDeShort: 'щомісячно',
       desde: 'від',
       ivaIncl: 'з ПДВ',
@@ -1496,6 +1531,17 @@ export const translations = {
       copyright: '© Copyright AutoVibe 2026',
     },
     // Pages
+    allCars: {
+      title: 'Все наши автомобили',
+      none: 'Сейчас нет доступных автомобилей.',
+      details: 'Подробнее',
+    },
+    missing: {
+      page: { title: 'Страница не найдена', text: 'Такого адреса не существует. Вы можете продолжить здесь:' },
+      car: { title: 'Автомобиль не найден', text: 'Этого автомобиля нет на нашем сайте. Посмотрите доступные автомобили:' },
+      offer: { title: 'Эта опция недоступна для этого автомобиля', text: 'Посмотрите доступные автомобили:' },
+      gone: { title: 'Этот автомобиль больше недоступен', text: 'Посмотрите похожие автомобили:' },
+    },
     pages: {
       suscripcion: {
         reviews: '104 отзыва',
@@ -1525,7 +1571,7 @@ export const translations = {
         comprarCoche: 'Купить автомобиль',
         comprarCocheDesc: 'Наши подержанные автомобили',
         vamos: 'Поехали!!!',
-        cuotaMensual: 'Ежемесячная плата',
+        filterPrecio: 'Цена',
         ordenarPor: 'Сортировать по:',
         precio: 'Цене',
         nombre: 'Названию',
@@ -1597,6 +1643,7 @@ export const translations = {
     carPage: {
       mesesPermanenciaMinima: 'месяцев минимальной аренды',
       cuotaMensualDe: 'ежемесячная плата',
+      duracionDisponible: 'доступная длительность',
       cuotaMensualDeShort: 'ежемесячно',
       desde: 'от',
       ivaIncl: 'с НДС',
@@ -1810,8 +1857,3 @@ export const translations = {
     },
   },
 } as const;
-
-export const defaultLocale: Locale = 'es';
-
-export const locales: Locale[] = ['es', 'en', 'uk', 'ru'];
-

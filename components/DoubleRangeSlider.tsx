@@ -56,7 +56,7 @@ export default function DoubleRangeSlider({ min, max, minValue, maxValue, onChan
     <div className="relative w-full">
       <div className="flex items-center justify-between mb-2">
         <span className="text-sm text-gray-900 font-medium">{label}</span>
-        <span className="text-sm text-gray-900">${minVal}-{maxVal}</span>
+        <span className="text-sm text-gray-900">{minVal}-{maxVal}€</span>
       </div>
       
       <div className="relative w-full px-2" style={{ paddingTop: '11px', paddingBottom: '7px' }}>

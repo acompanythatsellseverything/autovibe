@@ -1,38 +1,13 @@
 import type { Metadata } from 'next';
-import { headers } from 'next/headers';
-import { translations, locales, defaultLocale, type Locale } from '@/lib/i18n/translations';
-import type { Car } from '@/types';
+import type { Car, Offer } from '@/lib/cars/types';
+import { pictureUrl } from '@/lib/cars/catalogue';
+import { dailyPrice } from '@/lib/cars/prices';
+import { defaultLocale, locales, localizedPath, type Locale } from '@/lib/i18n/locales';
 
 export const SITE_URL = 'https://autovibe.es';
 export const SITE_NAME = 'AutoVibe';
 
 const OG_LOCALE: Record<Locale, string> = { es: 'es_ES', en: 'en_GB', uk: 'uk_UA', ru: 'ru_RU' };
-
-/** Locale of the current request, set by middleware.ts in the x-locale header. */
-export async function currentLocale(): Promise<Locale> {
-  const h = await headers();
-  const l = h.get('x-locale');
-  return l && (locales as readonly string[]).includes(l) ? (l as Locale) : defaultLocale;
-}
-
-/** Public URL path for a page in a locale. Spanish home lives at "/", everything else is prefixed. */
-export function localizedPath(path: string, locale: Locale): string {
-  if (path === '/') return locale === defaultLocale ? '/' : `/${locale}`;
-  return `/${locale}${path}`;
-}
-
-/** Dotted-key lookup in the translations table, falling back to Spanish. */
-export function tr(locale: Locale, key: string): string {
-  const lookup = (loc: Locale): string | undefined => {
-    let v: unknown = translations[loc];
-    for (const k of key.split('.')) {
-      if (v && typeof v === 'object' && k in (v as Record<string, unknown>)) v = (v as Record<string, unknown>)[k];
-      else return undefined;
-    }
-    return typeof v === 'string' ? v : undefined;
-  };
-  return lookup(locale) ?? lookup(defaultLocale) ?? key;
-}
 
 function hreflangAlternates(path: string): Record<string, string> {
   const out: Record<string, string> = {};
@@ -68,7 +43,6 @@ export function pageMetadata(opts: {
     ...(opts.noindex ? { robots: { index: false, follow: false } } : {}),
   };
 }
-
 /** Site-wide Organization + WebSite structured data. */
 export const organizationJsonLd = JSON.stringify({
   '@context': 'https://schema.org',
@@ -110,23 +84,14 @@ export const organizationJsonLd = JSON.stringify({
   ],
 });
 
-export type CarOfferMode = 'suscripcion' | 'compra' | 'empresas';
-
-/** False when the car is switched off for this offer type in Strapi. */
-export function carAvailableFor(car: Car, mode: CarOfferMode): boolean {
-  if (mode === 'compra') return car.availableForCompra !== false;
-  if (mode === 'empresas') return car.availableForEmpresas !== false;
-  return car.availableForSuscripcion !== false;
-}
-
-const CAR_TITLE: Record<Locale, Record<CarOfferMode, (n: string) => string>> = {
+const CAR_TITLE: Record<Locale, Record<Offer, (n: string) => string>> = {
   es: { suscripcion: (n) => `${n} por suscripción`, compra: (n) => `Comprar ${n}`, empresas: (n) => `${n} para empresas` },
   en: { suscripcion: (n) => `${n} subscription`, compra: (n) => `Buy ${n}`, empresas: (n) => `${n} for business` },
   ru: { suscripcion: (n) => `${n} по подписке`, compra: (n) => `Купить ${n}`, empresas: (n) => `${n} для бизнеса` },
   uk: { suscripcion: (n) => `${n} за підпискою`, compra: (n) => `Купити ${n}`, empresas: (n) => `${n} для бізнесу` },
 };
 
-const CAR_DESC: Record<Locale, Record<CarOfferMode, (n: string, price?: number) => string>> = {
+const CAR_DESC: Record<Locale, Record<Offer, (n: string, price?: number) => string>> = {
   es: {
     suscripcion: (n, p) => `${n} por suscripción${p ? ` desde ${p} €/mes` : ''}, todo incluido: seguro, mantenimiento e impuestos.`,
     compra: (n, p) => `${n} en venta${p ? ` por ${p} €` : ''}, con garantía incluida.`,
@@ -149,65 +114,61 @@ const CAR_DESC: Record<Locale, Record<CarOfferMode, (n: string, price?: number) 
   },
 };
 
+/** The price a car page shows first, in euros: per month or in total with VAT, per day without VAT. */
+function shownPrice({ prices }: Car, offer: Offer): number | undefined {
+  if (offer === 'compra') return prices.purchase;
+  if (offer === 'empresas') return prices.dailyInclVat && dailyPrice(prices.dailyInclVat);
+  return prices.subscriptionBase && prices.subscriptionBase - prices.subscriptionDiscount;
+}
+
+const coverUrl = (car: Car, offer: Offer) => SITE_URL + pictureUrl(car, car.pictures.covers[offer].file);
+
 /**
- * Metadata for a car detail page. Each offer type (subscription, purchase, business) and each
- * language gets its own title and description, so the three pages of one car are not duplicates.
- * A car that is switched off for the offer type is kept out of search results.
+ * Metadata of a car page. Each offer and each language has its own title and description,
+ * so the three pages of one car are not duplicates.
  */
-export function carPageMetadata(car: Car, mode: CarOfferMode, locale: Locale, image?: string): Metadata {
-  const price =
-    mode === 'compra'
-      ? car.purchasePrice ?? car.pricingConfig?.purchasePrice
-      : mode === 'empresas'
-        ? // Same figure the business page shows: per day, without VAT, whole euros.
-          Math.round((car.pricePerMonthEmpresas || car.pricePerMonth || 0) / 1.21)
-        : car.pricePerMonthSuscripcion;
-  const lead = CAR_DESC[locale][mode](car.name, typeof price === 'number' && price > 0 ? price : undefined);
-  // The Strapi description exists in Spanish only, so it is appended on the Spanish pages only.
-  const description = (locale === 'es' && car.description ? `${lead} ${car.description}` : lead).slice(0, 160);
+export function carPageMetadata(car: Car, offer: Offer, locale: Locale): Metadata {
+  const lead = CAR_DESC[locale][offer](car.name, shownPrice(car, offer));
   return pageMetadata({
-    path: `/${mode}/cars/${car.id}`,
+    path: `/${offer}/cars/${car.id}`,
     locale,
-    title: `${CAR_TITLE[locale][mode](car.name)} | AutoVibe`,
-    description,
-    image: image && image.startsWith('http') ? image : undefined,
-    noindex: !carAvailableFor(car, mode),
+    title: `${CAR_TITLE[locale][offer](car.name)} | AutoVibe`,
+    description: (locale === 'es' ? `${lead} ${car.texts.es.summary}` : lead).slice(0, 160),
+    image: coverUrl(car, offer),
+    noindex: car.status !== 'published',
   });
 }
 
-/** Product structured data for a car detail page. */
-export function carJsonLd(car: Car, mode: CarOfferMode, url: string, image?: string): string {
-  const offer: Record<string, unknown> = {
-    '@type': 'Offer',
-    url,
-    priceCurrency: 'EUR',
-    availability: 'https://schema.org/InStock',
-    seller: { '@id': `${SITE_URL}/#organization` },
-  };
-  if (mode === 'compra' && car.pricingConfig?.purchasePrice) {
-    offer.price = car.pricingConfig.purchasePrice;
-  } else {
-    // Business page shows a price per day without VAT (Strapi value / 1.21); keep the same figure here.
-    const monthly = mode === 'empresas' ? Math.round((car.pricePerMonthEmpresas || car.pricePerMonth || 0) / 1.21) : car.pricePerMonthSuscripcion;
-    if (monthly) {
-      offer.price = monthly;
-      offer.priceSpecification = {
-        '@type': 'UnitPriceSpecification',
-        price: monthly,
-        priceCurrency: 'EUR',
-        unitCode: mode === 'empresas' ? 'DAY' : 'MON',
-        referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode: mode === 'empresas' ? 'DAY' : 'MON' },
-      };
-    }
-  }
+/**
+ * Structured data of a car page. It states only what the page shows: the price with its unit and
+ * its VAT note. Without a price there is no offer, and nothing is said about stock.
+ */
+export function carJsonLd(car: Car, offer: Offer, locale: Locale): string {
+  const price = shownPrice(car, offer);
+  const unitCode = { suscripcion: 'MON', empresas: 'DAY', compra: undefined }[offer];
   return JSON.stringify({
     '@context': 'https://schema.org',
     '@type': ['Product', 'Car'],
     name: car.name,
     brand: { '@type': 'Brand', name: car.brand },
-    model: car.model,
-    description: car.description,
-    ...(image ? { image } : {}),
-    offers: offer,
+    model: car.texts[locale].model ?? car.model,
+    description: car.texts[locale].summary,
+    image: coverUrl(car, offer),
+    ...(price && {
+      offers: {
+        '@type': 'Offer',
+        url: SITE_URL + localizedPath(`/${offer}/cars/${car.id}`, locale),
+        price,
+        priceCurrency: 'EUR',
+        priceSpecification: {
+          '@type': unitCode ? 'UnitPriceSpecification' : 'PriceSpecification',
+          price,
+          priceCurrency: 'EUR',
+          valueAddedTaxIncluded: offer !== 'empresas',
+          ...(unitCode && { unitCode, referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode } }),
+        },
+        seller: { '@id': `${SITE_URL}/#organization` },
+      },
+    }),
   });
 }

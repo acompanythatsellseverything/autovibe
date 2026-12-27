@@ -4,12 +4,13 @@ import { useState, useRef, useEffect } from 'react';
 import Link from '@/components/LocalizedLink';
 import Image from 'next/image';
 import CarDisplayCard from '@/components/CarDisplayCard';
+import type { CarCardData } from '@/lib/cars/catalogue';
 import { useI18n } from '@/lib/i18n/context';
 
 type HomeSectionKey = 'featuredCars' | 'carsForSale' | 'shortTermRental';
 
 interface FeaturedCarsSectionProps {
-  cars: any[];
+  cars: CarCardData[];
   /** Section for title/verMas and link. Default: long-term (suscripcion). */
   sectionKey?: HomeSectionKey;
   /** Base path for cards and "ver más" link. Determines which cover image is shown (image / image_compra / image_empresas). */
@@ -45,7 +46,7 @@ export default function FeaturedCarsSection({
     }
   }, [cars]);
 
-  if (!cars || !Array.isArray(cars) || cars.length === 0) {
+  if (cars.length === 0) {
     return null;
   }
 
@@ -119,9 +120,9 @@ export default function FeaturedCarsSection({
               paddingRight: 'calc(100vw - 100%)',
             }}
           >
-            {cars.map((car: any) => (
+            {cars.map((car) => (
               <div
-                key={car.id || car._id}
+                key={car.id}
                 style={{
                   scrollSnapAlign: 'start',
                   width: `${CARD_WIDTH}px`,

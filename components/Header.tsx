@@ -2,12 +2,11 @@
 
 import Link from '@/components/LocalizedLink';
 import { usePathname } from 'next/navigation';
-import { locales } from '@/lib/i18n/translations';
 import { useState } from 'react';
 import Image from 'next/image';
 import { Phone } from 'lucide-react';
 import { useI18n } from '@/lib/i18n/context';
-import { Locale } from '@/lib/i18n/translations';
+import { isLocale } from '@/lib/i18n/locales';
 import CallbackRequestForm from '@/components/CallbackRequestForm';
 import { trackContactClick } from '@/lib/analytics/events';
 
@@ -15,7 +14,7 @@ export default function Header() {
   const pathname = usePathname() || '/';
   const pathWithoutLocale = (() => {
     const segs = pathname.split('/');
-    if ((locales as readonly string[]).includes(segs[1])) {
+    if (isLocale(segs[1])) {
       const rest = '/' + segs.slice(2).join('/');
       return rest === '/' ? '/' : rest.replace(/\/$/, '');
     }
