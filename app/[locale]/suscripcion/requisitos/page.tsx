@@ -41,7 +41,8 @@ export default async function RequisitosPage() {
           <Breadcrumb trail={trail} />
           <h1 className="mb-5 text-balance text-[28px] font-medium leading-tight text-gray-900 md:text-[40px]">{h1}</h1>
           <p className="mb-6 text-lg font-light leading-relaxed text-black md:text-[22px] md:leading-relaxed">{opening}</p>
-          <div className="mb-4 flex flex-col gap-3 sm:flex-row">
+          {/* Smaller letters on narrow phones keep the long Russian and Ukrainian words in one line */}
+          <div className="mb-4 flex flex-col gap-3 max-[410px]:text-sm sm:flex-row">
             {cars && <Link href={toCars(cars.href)} className={PRIMARY_BUTTON}>{cars.text}</Link>}
             <WhatsAppButton placement="guide" secondary>{button}</WhatsAppButton>
           </div>
