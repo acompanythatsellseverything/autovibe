@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { PRIMARY_BUTTON } from '@/components/buttons';
 import Breadcrumb from '@/components/Breadcrumb';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
@@ -41,8 +42,8 @@ export default async function RequisitosPage() {
           <h1 className="mb-5 text-balance text-[28px] font-medium leading-tight text-gray-900 md:text-[40px]">{h1}</h1>
           <p className="mb-6 text-lg font-light leading-relaxed text-black md:text-[22px] md:leading-relaxed">{opening}</p>
           <div className="mb-4 flex flex-col gap-3 sm:flex-row">
-            <WhatsAppButton placement="guide">{button}</WhatsAppButton>
-            {cars && <Link href={toCars(cars.href)} className="rounded-2xl border-2 border-[#603361] px-6 py-2.5 text-center text-[#603361] transition-colors hover:bg-[#603361] hover:text-white">{cars.text}</Link>}
+            {cars && <Link href={toCars(cars.href)} className={PRIMARY_BUTTON}>{cars.text}</Link>}
+            <WhatsAppButton placement="guide" secondary>{button}</WhatsAppButton>
           </div>
         </div>
         <TextSections sections={sections} cars={cheapestCards('suscripcion', locale, 3)} />
